@@ -98,8 +98,19 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "ECB officials signaled additional interest rate hikes to combat high inflation, maintaining pressure on global borrowing costs.",
+    "links": [
+     {
+      "title": "ECB officials signal further rate hikes as inflation remains elevated",
+      "url": "https://finance.yahoo.com/economy/policy/articles/ecb-officials-signal-further-rate-021011560.html",
+      "publisher": "Investing.com"
+     },
+     {
+      "title": "ECB rate hikes not enough to hit 2% inflation target, official says",
+      "url": "https://finance.yahoo.com/economy/policy/articles/ecb-rate-hikes-not-enough-133240799.html",
+      "publisher": "Investing.com"
+     }
+    ]
    }
   },
   {
@@ -165,12 +176,12 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "US crackdowns choked Nvidia chip supplies in China, driving market prices up to $3 million.",
+    "line": "New chip curbs targeting China pose potential revenue risks for US-listed tech company Applied Digital.",
     "links": [
      {
-      "title": "Nvidia chips on sale for $3M in China — as Jensen Huang scandal and US crackdown chokes supply",
-      "url": "https://finance.yahoo.com/technology/ai/articles/chinese-ads-selling-banned-nvidia-211840476.html",
-      "publisher": "NY Post"
+      "title": "What Could New China Chip Curbs Mean For Applied Digital (APLD)?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/could-china-chip-curbs-mean-151036208.html",
+      "publisher": "Simply Wall St."
      }
     ]
    }
@@ -238,12 +249,12 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "S&P upgraded CPKC to A-, driven by growth along the Mexico-US freight corridor.",
+    "line": "Mexico requested oversight of US-based SpaceX launch trajectories after rocket debris allegedly washed up on Mexican shores.",
     "links": [
      {
-      "title": "S&P upgrades CPKC to A- on diversified growth, Mexico-US corridor",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-upgrades-cpkc-diversified-growth-140148979.html",
-      "publisher": "FreightWaves"
+      "title": "Mexico wants a say in where SpaceX flies — says harmful rocket debris keeps washing up on its shores",
+      "url": "https://finance.yahoo.com/economy/policy/articles/mexico-wants-where-spacex-flies-003000153.html",
+      "publisher": "Moneywise"
      }
     ]
    }
@@ -377,7 +388,7 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "US tech giants Meta, Microsoft, and Anthropic are in talks to build AI data centers in Japan.",
+    "line": "US tech giants including Meta, Microsoft, and Anthropic are in discussions to construct AI data centers in Japan.",
     "links": [
      {
       "title": "Meta, Anthropic in Talks to Build AI Data Centers in Japan",
@@ -455,7 +466,7 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Proposed US tariffs spared semiconductor chips, boosting TSMC shares and benefiting US tech companies like Apple.",
+    "line": "Proposed US tariffs exempted semiconductor chips, boosting TSMC stock and benefiting major US technology customers including Apple.",
     "links": [
      {
       "title": "TSMC Stocks Climb 1.84% as U.S. Tariff Proposal Leaves Chips Off the List",
@@ -530,7 +541,7 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Higher UK taxes impacted US banking giant JPMorgan, drawing criticism from CEO Jamie Dimon.",
+    "line": "Tax hikes in the United Kingdom led to friction with major US financial institution JPMorgan Chase and CEO Jamie Dimon.",
     "links": [
      {
       "title": "Jamie Dimon Loved Britain—Until It Raised Taxes on JPMorgan",
@@ -603,17 +614,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "A trade deal between India and the US is nearing completion, according to an Indian minister.",
+    "line": "Negotiations on an India-US trade deal are reportedly nearing completion, as US supermarket chain Albertsons shifts jobs to India.",
     "links": [
+     {
+      "title": "Albertsons laying off more Americans, replacing them in India",
+      "url": "https://finance.yahoo.com/economy/policy/articles/albertsons-laying-off-more-americans-170300822.html",
+      "publisher": "TheStreet"
+     },
      {
       "title": "India-US trade deal nearing completion, minister says",
       "url": "https://finance.yahoo.com/economy/policy/articles/india-us-trade-deal-nearing-195922762.html",
       "publisher": "NY Post"
-     },
-     {
-      "title": "India-US trade deal is nearing completion, minister says",
-      "url": "https://finance.yahoo.com/economy/policy/articles/india-us-trade-deal-nearing-052632979.html",
-      "publisher": "Reuters"
      }
     ]
    }
@@ -682,7 +693,7 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Chevron shares rose as Brent crude jumped 3.5% following claims of a Saudi refinery attack.",
+    "line": "A reported attack on a Saudi refinery raised oil prices, boosting shares of US energy major Chevron.",
     "links": [
      {
       "title": "Chevron Stocks Rise 1.06% as Brent Jumps 3.5% on Saudi Refinery Attack Claim",
@@ -754,8 +765,19 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "US defense contractor RTX landed a $2.5 billion Navy contract, while Starlink service restrictions influenced military operations in Ukraine.",
+    "links": [
+     {
+      "title": "How Starlink Limits Force Ukraine to Fight With the Brakes On",
+      "url": "https://finance.yahoo.com/m/51ba5822-a862-365c-b4fa-a30a9e72626e/how-starlink-limits-force.html",
+      "publisher": "The Wall Street Journal"
+     },
+     {
+      "title": "RTX Unit Pratt & Whitney Wins $2.5 Billion Navy Contract",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rtx-unit-pratt-whitney-wins-192101381.html",
+      "publisher": "Motley Fool"
+     }
+    ]
    }
   }
  ],
@@ -779,17 +801,17 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "US equities rallied led by technology and consumer discretionary sectors, while long-end Treasury yields reached 5.29%.",
+   "line": "US equities rallied led by the Nasdaq as long-term Treasury yields reached 5.29%, while new tariff proposals created uncertainty.",
    "links": [
+    {
+     "title": "Trump Just Proposed Another Round of Tariffs. Why the Timing Couldn't Be Worse for Wall Street.",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-just-proposed-another-round-193217599.html",
+     "publisher": "Motley Fool"
+    },
     {
      "title": "Nasdaq Leads Market Rebound as Treasury Yields Hit 5.29% at the Long End",
      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-leads-market-rebound-treasury-195242969.html",
      "publisher": "GuruFocus.com"
-    },
-    {
-     "title": "Update: US Equity Indexes Jump With Treasury Yields as Consumer Discretionary, Technology Top Sector Charts",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-treasury-182226162.html",
-     "publisher": "MT Newswires"
     }
    ]
   }
@@ -806,15 +828,15 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-11-28T05:31:51Z",
- "week_updated_at": "2026-11-28T05:31:51Z",
- "generated_at": "2026-11-28T05:31:51Z",
+ "week_updated_at": "2026-11-29T05:20:17Z",
+ "generated_at": "2026-11-29T05:20:17Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.6-flash": 4
+   "gemini-3.6-flash": 1
   },
   "errors": {
-   "gemini-3.8-flash": "no answer within 150s",
-   "gemini-3.7-flash": "429 quota=GenerateRequestsPerDayPerProjectPerModel-FreeTier limit=20 retry=9132s msg=You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https:/"
+   "gemini-3.8-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+   "gemini-3.7-flash": "no answer within 150s"
   }
  },
  "raw": {
