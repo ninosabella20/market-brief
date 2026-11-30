@@ -3,7 +3,7 @@
  "debug": {
   "census": {
    "key": "set",
-   "2026-10": "exports 204 '' | imports 204 ''",
+   "2026-10": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
    "2026-09": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"1847530728674\",\"2026-09\"], [\"0003\",\"EUROPEAN UNION\",\"344184157103\",\"2026-09\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"41980632'",
    "rows": "249 export rows / 249 names"
   },
@@ -98,16 +98,16 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "ECB officials signaled additional interest rate hikes to combat high inflation, maintaining pressure on global borrowing costs.",
+    "line": "Tesla posted quiet gains in Europe, while ECB officials signaled further interest rate hikes amid elevated inflation.",
     "links": [
+     {
+      "title": "Tesla Is Making Quiet Gains in Europe—But the Bigger Payoff Could Take Years",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-making-quiet-gains-europe-123500047.html",
+      "publisher": "MarketBeat"
+     },
      {
       "title": "ECB officials signal further rate hikes as inflation remains elevated",
       "url": "https://finance.yahoo.com/economy/policy/articles/ecb-officials-signal-further-rate-021011560.html",
-      "publisher": "Investing.com"
-     },
-     {
-      "title": "ECB rate hikes not enough to hit 2% inflation target, official says",
-      "url": "https://finance.yahoo.com/economy/policy/articles/ecb-rate-hikes-not-enough-133240799.html",
       "publisher": "Investing.com"
      }
     ]
@@ -176,12 +176,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "New chip curbs targeting China pose potential revenue risks for US-listed tech company Applied Digital.",
+    "line": "A row over banned Nvidia AI chips impacted tech suppliers, while China's factory sector experienced continued contraction.",
     "links": [
      {
-      "title": "What Could New China Chip Curbs Mean For Applied Digital (APLD)?",
-      "url": "https://finance.yahoo.com/technology/ai/articles/could-china-chip-curbs-mean-151036208.html",
-      "publisher": "Simply Wall St."
+      "title": "Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China",
+      "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-gigabyte-slides-amid-row-050742216.html",
+      "publisher": "Investing.com"
+     },
+     {
+      "title": "China's factory sector stays in reverse, contracts for fourth time in five months",
+      "url": "https://finance.yahoo.com/economy/articles/chinas-factory-activity-remains-contraction-013810151.html",
+      "publisher": "Reuters"
      }
     ]
    }
@@ -249,12 +254,12 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Mexico requested oversight of US-based SpaceX launch trajectories after rocket debris allegedly washed up on Mexican shores.",
+    "line": "Proposed tariffs squeeze North American automakers in Mexico as Chinese competitors gain market share.",
     "links": [
      {
-      "title": "Mexico wants a say in where SpaceX flies — says harmful rocket debris keeps washing up on its shores",
-      "url": "https://finance.yahoo.com/economy/policy/articles/mexico-wants-where-spacex-flies-003000153.html",
-      "publisher": "Moneywise"
+      "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+      "url": "https://finance.yahoo.com/economy/policy/articles/borderlands-mexico-tariffs-squeeze-north-120000733.html",
+      "publisher": "FreightWaves"
      }
     ]
    }
@@ -388,17 +393,12 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "US tech giants including Meta, Microsoft, and Anthropic are in discussions to construct AI data centers in Japan.",
+    "line": "Japan Tobacco is looking to acquire Imperial's US business to replace lost Russian profits.",
     "links": [
      {
-      "title": "Meta, Anthropic in Talks to Build AI Data Centers in Japan",
-      "url": "https://finance.yahoo.com/technology/ai/articles/meta-anthropic-talks-build-ai-170949948.html",
-      "publisher": "GuruFocus.com"
-     },
-     {
-      "title": "Anthropic, Meta and Microsoft Join AI Data Center Talks in Japan",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-meta-microsoft-join-ai-143801446.html",
-      "publisher": "GuruFocus.com"
+      "title": "Japan Tobacco eyes Imperial's US business to replace lost Russian profits",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/japan-tobacco-eyes-imperials-us-235210394.html",
+      "publisher": "IntelliNews"
      }
     ]
    }
@@ -466,7 +466,7 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Proposed US tariffs exempted semiconductor chips, boosting TSMC stock and benefiting major US technology customers including Apple.",
+    "line": "TSMC stock rose after U.S. tariff proposals excluded semiconductors, while plans advance for its new Arizona plant.",
     "links": [
      {
       "title": "TSMC Stocks Climb 1.84% as U.S. Tariff Proposal Leaves Chips Off the List",
@@ -474,9 +474,9 @@
       "publisher": "GuruFocus.com"
      },
      {
-      "title": "Trump’s New Tariffs Hit Taiwan but Spare Its Chips. That’s Good News for TSMC and Apple",
-      "url": "https://finance.yahoo.com/economy/policy/articles/trump-tariffs-hit-taiwan-spare-134036384.html",
-      "publisher": "TIKR"
+      "title": "Trump Is Heading to Arizona to Break Ground on TSMC’s Newest Chip Plant",
+      "url": "https://finance.yahoo.com/technology/articles/trump-heading-arizona-break-ground-154835652.html",
+      "publisher": "24/7 Wall St."
      }
     ]
    }
@@ -541,12 +541,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Tax hikes in the United Kingdom led to friction with major US financial institution JPMorgan Chase and CEO Jamie Dimon.",
+    "line": "JPMorgan CEO Jamie Dimon criticized UK tax increases, while the Bank of England warned of rising AI borrowing risks.",
     "links": [
      {
       "title": "Jamie Dimon Loved Britain—Until It Raised Taxes on JPMorgan",
       "url": "https://finance.yahoo.com/m/1894eda5-8c04-3156-ac60-152e6305696f/jamie-dimon-loved.html",
       "publisher": "The Wall Street Journal"
+     },
+     {
+      "title": "Bank of England sees growing financial risks as AI borrowing surges",
+      "url": "https://finance.yahoo.com/economy/policy/articles/bank-england-sees-growing-financial-153906001.html",
+      "publisher": "Reuters"
      }
     ]
    }
@@ -614,17 +619,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Negotiations on an India-US trade deal are reportedly nearing completion, as US supermarket chain Albertsons shifts jobs to India.",
+    "line": "An India-US trade deal is reportedly nearing completion, while Meta Platforms expanded Instagram for TV to India.",
     "links": [
-     {
-      "title": "Albertsons laying off more Americans, replacing them in India",
-      "url": "https://finance.yahoo.com/economy/policy/articles/albertsons-laying-off-more-americans-170300822.html",
-      "publisher": "TheStreet"
-     },
      {
       "title": "India-US trade deal nearing completion, minister says",
       "url": "https://finance.yahoo.com/economy/policy/articles/india-us-trade-deal-nearing-195922762.html",
       "publisher": "NY Post"
+     },
+     {
+      "title": "Meta Platforms Brings Instagram for TV to India",
+      "url": "https://finance.yahoo.com/media-advertising/articles/meta-platforms-brings-instagram-tv-131746003.html",
+      "publisher": "MT Newswires"
      }
     ]
    }
@@ -693,12 +698,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "A reported attack on a Saudi refinery raised oil prices, boosting shares of US energy major Chevron.",
+    "line": "OPEC+ agreed to keep oil quotas flat in early 2027 while delaying long-term production decisions, impacting oil markets.",
     "links": [
      {
-      "title": "Chevron Stocks Rise 1.06% as Brent Jumps 3.5% on Saudi Refinery Attack Claim",
-      "url": "https://finance.yahoo.com/energy/articles/chevron-stocks-rise-1-06-184046291.html",
-      "publisher": "GuruFocus.com"
+      "title": "Oil Prices Climb Overnight: OPEC Delays 2027 Output Goals Amid Iran War Uncertainty",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-climb-overnight-opec-045340555.html",
+      "publisher": "Stocktwits"
+     },
+     {
+      "title": "OPEC+ to Keep Oil Quotas Flat in Early 2027, Delegates Say",
+      "url": "https://finance.yahoo.com/energy/articles/opec-keep-oil-quotas-flat-100233264.html",
+      "publisher": "Bloomberg"
      }
     ]
    }
@@ -765,19 +775,8 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "US defense contractor RTX landed a $2.5 billion Navy contract, while Starlink service restrictions influenced military operations in Ukraine.",
-    "links": [
-     {
-      "title": "How Starlink Limits Force Ukraine to Fight With the Brakes On",
-      "url": "https://finance.yahoo.com/m/51ba5822-a862-365c-b4fa-a30a9e72626e/how-starlink-limits-force.html",
-      "publisher": "The Wall Street Journal"
-     },
-     {
-      "title": "RTX Unit Pratt & Whitney Wins $2.5 Billion Navy Contract",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/rtx-unit-pratt-whitney-wins-192101381.html",
-      "publisher": "Motley Fool"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   }
  ],
@@ -801,7 +800,7 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "US equities rallied led by the Nasdaq as long-term Treasury yields reached 5.29%, while new tariff proposals created uncertainty.",
+   "line": "Proposed new tariffs threaten Wall Street and supply chain stocks, while Federal Reserve warnings raise concerns for S&P 500 investors.",
    "links": [
     {
      "title": "Trump Just Proposed Another Round of Tariffs. Why the Timing Couldn't Be Worse for Wall Street.",
@@ -809,9 +808,9 @@
      "publisher": "Motley Fool"
     },
     {
-     "title": "Nasdaq Leads Market Rebound as Treasury Yields Hit 5.29% at the Long End",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-leads-market-rebound-treasury-195242969.html",
-     "publisher": "GuruFocus.com"
+     "title": "The Federal Reserve sends a troubling signal to S&P 500 investors",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/federal-sends-troubling-signal-p-023700278.html",
+     "publisher": "TheStreet"
     }
    ]
   }
@@ -828,15 +827,15 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-11-28T05:31:51Z",
- "week_updated_at": "2026-11-29T05:20:17Z",
- "generated_at": "2026-11-29T05:20:17Z",
+ "week_updated_at": "2026-11-30T05:24:40Z",
+ "generated_at": "2026-11-30T05:24:40Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.6-flash": 1
   },
   "errors": {
    "gemini-3.8-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-   "gemini-3.7-flash": "no answer within 150s"
+   "gemini-3.7-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   }
  },
  "raw": {
