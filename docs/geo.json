@@ -3,7 +3,8 @@
  "debug": {
   "census": {
    "key": "set",
-   "2026-10": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
+   "2026-11": "exports 204 '' | imports 204 ''",
+   "2026-10": "exports 204 '' | imports 204 ''",
    "2026-09": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"1847530728674\",\"2026-09\"], [\"0003\",\"EUROPEAN UNION\",\"344184157103\",\"2026-09\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"41980632'",
    "rows": "249 export rows / 249 names"
   },
@@ -98,17 +99,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Tesla posted quiet gains in Europe, while ECB officials signaled further interest rate hikes amid elevated inflation.",
+    "line": "Wall Street futures gained pre-bell on chip stocks while EU officials claimed Europe could challenge the U.S. in industrial AI.",
     "links": [
      {
-      "title": "Tesla Is Making Quiet Gains in Europe—But the Bigger Payoff Could Take Years",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-making-quiet-gains-europe-123500047.html",
-      "publisher": "MarketBeat"
+      "title": "Chip Still Hip on Wall Street Pre-Bell; Asia, Europe Up",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/chip-still-hip-wall-street-111906913.html",
+      "publisher": "MT Newswires"
      },
      {
-      "title": "ECB officials signal further rate hikes as inflation remains elevated",
-      "url": "https://finance.yahoo.com/economy/policy/articles/ecb-officials-signal-further-rate-021011560.html",
-      "publisher": "Investing.com"
+      "title": "Europe can beat US and China in industrial AI race, says EU envoy",
+      "url": "https://finance.yahoo.com/technology/ai/articles/europe-beat-us-china-industrial-100003694.html",
+      "publisher": "Financial Times"
      }
     ]
    }
@@ -176,17 +177,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "A row over banned Nvidia AI chips impacted tech suppliers, while China's factory sector experienced continued contraction.",
+    "line": "Rising U.S.-China supply chain risks prompt battery strategy shifts, as trade tensions persist around Nvidia's advanced AI chips.",
     "links": [
      {
-      "title": "Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China",
-      "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-gigabyte-slides-amid-row-050742216.html",
-      "publisher": "Investing.com"
+      "title": "3 Critical Materials Stocks As US China Supply Chain Risks Reset Battery Investing",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-critical-materials-stocks-us-031225902.html",
+      "publisher": "Simply Wall St."
      },
      {
-      "title": "China's factory sector stays in reverse, contracts for fourth time in five months",
-      "url": "https://finance.yahoo.com/economy/articles/chinas-factory-activity-remains-contraction-013810151.html",
-      "publisher": "Reuters"
+      "title": "Trump Says Jensen Huang Has ‘Other Chips in His Brain’ Nobody Knows About, Calls Nvidia Blackwell AI Chips ‘Impossible to Pirate’: ‘China Can’t Copy’",
+      "url": "https://finance.yahoo.com/technology/ai/articles/trump-says-jensen-huang-other-023006859.html",
+      "publisher": "Benzinga"
      }
     ]
    }
@@ -254,14 +255,8 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Proposed tariffs squeeze North American automakers in Mexico as Chinese competitors gain market share.",
-    "links": [
-     {
-      "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
-      "url": "https://finance.yahoo.com/economy/policy/articles/borderlands-mexico-tariffs-squeeze-north-120000733.html",
-      "publisher": "FreightWaves"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -393,14 +388,8 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Japan Tobacco is looking to acquire Imperial's US business to replace lost Russian profits.",
-    "links": [
-     {
-      "title": "Japan Tobacco eyes Imperial's US business to replace lost Russian profits",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/japan-tobacco-eyes-imperials-us-235210394.html",
-      "publisher": "IntelliNews"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -466,17 +455,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "TSMC stock rose after U.S. tariff proposals excluded semiconductors, while plans advance for its new Arizona plant.",
+    "line": "TSMC stock rose after U.S. tariff proposals omitted chips, despite warnings that U.S. rules on Chinese designers could freeze orders.",
     "links": [
+     {
+      "title": "Warning for TSMC: SemiAnalysis Sees “Order Cancellations and Freezes” After a US Rule on Chinese Chip Designers",
+      "url": "https://finance.yahoo.com/technology/articles/warning-tsmc-semianalysis-sees-order-030801482.html",
+      "publisher": "TIKR"
+     },
      {
       "title": "TSMC Stocks Climb 1.84% as U.S. Tariff Proposal Leaves Chips Off the List",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-climb-1-84-194609822.html",
       "publisher": "GuruFocus.com"
-     },
-     {
-      "title": "Trump Is Heading to Arizona to Break Ground on TSMC’s Newest Chip Plant",
-      "url": "https://finance.yahoo.com/technology/articles/trump-heading-arizona-break-ground-154835652.html",
-      "publisher": "24/7 Wall St."
      }
     ]
    }
@@ -541,17 +530,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "JPMorgan CEO Jamie Dimon criticized UK tax increases, while the Bank of England warned of rising AI borrowing risks.",
+    "line": "The Bank of England warned of rising risks from AI borrowing, while Jamie Dimon criticized U.K. tax hikes affecting JPMorgan.",
     "links": [
-     {
-      "title": "Jamie Dimon Loved Britain—Until It Raised Taxes on JPMorgan",
-      "url": "https://finance.yahoo.com/m/1894eda5-8c04-3156-ac60-152e6305696f/jamie-dimon-loved.html",
-      "publisher": "The Wall Street Journal"
-     },
      {
       "title": "Bank of England sees growing financial risks as AI borrowing surges",
       "url": "https://finance.yahoo.com/economy/policy/articles/bank-england-sees-growing-financial-153906001.html",
       "publisher": "Reuters"
+     },
+     {
+      "title": "Jamie Dimon Loved Britain—Until It Raised Taxes on JPMorgan",
+      "url": "https://finance.yahoo.com/m/1894eda5-8c04-3156-ac60-152e6305696f/jamie-dimon-loved.html",
+      "publisher": "The Wall Street Journal"
      }
     ]
    }
@@ -619,17 +608,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "An India-US trade deal is reportedly nearing completion, while Meta Platforms expanded Instagram for TV to India.",
+    "line": "Microsoft-backed OpenAI challenged an AI copyright ruling in India, where stronger-than-expected GDP growth was reported.",
     "links": [
      {
-      "title": "India-US trade deal nearing completion, minister says",
-      "url": "https://finance.yahoo.com/economy/policy/articles/india-us-trade-deal-nearing-195922762.html",
-      "publisher": "NY Post"
+      "title": "Microsoft-Backed OpenAI Challenges India's AI Copyright Ruling",
+      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-backed-openai-challenges-indias-180004819.html",
+      "publisher": "GuruFocus.com"
      },
      {
-      "title": "Meta Platforms Brings Instagram for TV to India",
-      "url": "https://finance.yahoo.com/media-advertising/articles/meta-platforms-brings-instagram-tv-131746003.html",
-      "publisher": "MT Newswires"
+      "title": "India's GDP growth beats forecasts as consumers keep spending",
+      "url": "https://finance.yahoo.com/economy/articles/indias-gdp-grows-7-9-104548799.html",
+      "publisher": "Reuters"
      }
     ]
    }
@@ -698,17 +687,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "OPEC+ agreed to keep oil quotas flat in early 2027 while delaying long-term production decisions, impacting oil markets.",
+    "line": "Oil prices edged up after major OPEC+ members failed to agree on 2027 production targets.",
     "links": [
      {
-      "title": "Oil Prices Climb Overnight: OPEC Delays 2027 Output Goals Amid Iran War Uncertainty",
-      "url": "https://finance.yahoo.com/energy/articles/oil-prices-climb-overnight-opec-045340555.html",
-      "publisher": "Stocktwits"
+      "title": "Seven OPEC+ Producers End Meeting Without Disclosing 2027 Targets",
+      "url": "https://finance.yahoo.com/energy/articles/seven-opec-producers-end-meeting-160500251.html",
+      "publisher": "CNW Group"
      },
      {
-      "title": "OPEC+ to Keep Oil Quotas Flat in Early 2027, Delegates Say",
-      "url": "https://finance.yahoo.com/energy/articles/opec-keep-oil-quotas-flat-100233264.html",
-      "publisher": "Bloomberg"
+      "title": "Major OPEC+ Members Fail to Agree on 2027 Production Targets Amid the Iran War. Oil Prices are Edging Up.",
+      "url": "https://finance.yahoo.com/energy/articles/major-opec-members-fail-agree-125233524.html",
+      "publisher": "International Business Times"
      }
     ]
    }
@@ -775,8 +764,19 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "U.S. defense contractors including Boeing and Redwire report growing defense opportunities linked to Ukraine supply needs.",
+    "links": [
+     {
+      "title": "Redwire Qualifies For Canada’s Defence Drone Marketplace After Supplying 300-Plus Drones To Ukraine – What Investors Need To Know",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/redwire-qualifies-canada-defence-drone-133927217.html",
+      "publisher": "Stocktwits"
+     },
+     {
+      "title": "Can Boeing's Growing Defense Business Support Its Turnaround?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/boeings-growing-defense-business-support-113900510.html",
+      "publisher": "Zacks"
+     }
+    ]
    }
   }
  ],
@@ -800,17 +800,17 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "Proposed new tariffs threaten Wall Street and supply chain stocks, while Federal Reserve warnings raise concerns for S&P 500 investors.",
+   "line": "New U.S. tariffs test the U.S.-China trade truce while Federal Reserve signals and rising Treasury yields impact U.S. stock indexes.",
    "links": [
     {
-     "title": "Trump Just Proposed Another Round of Tariffs. Why the Timing Couldn't Be Worse for Wall Street.",
-     "url": "https://finance.yahoo.com/economy/policy/articles/trump-just-proposed-another-round-193217599.html",
-     "publisher": "Motley Fool"
+     "title": "Federal Reserve sends strong signal to stock market investors",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/federal-sends-strong-signal-stock-171700913.html",
+     "publisher": "TheStreet"
     },
     {
-     "title": "The Federal Reserve sends a troubling signal to S&P 500 investors",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/federal-sends-troubling-signal-p-023700278.html",
-     "publisher": "TheStreet"
+     "title": "New Tariffs Test U.S.-China Trade Truce",
+     "url": "https://finance.yahoo.com/m/c5bb096b-2b14-3273-9c02-871792854451/new-tariffs-test-u.s.-china.html",
+     "publisher": "The Wall Street Journal"
     }
    ]
   }
@@ -827,8 +827,8 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-11-28T05:31:51Z",
- "week_updated_at": "2026-11-30T05:24:40Z",
- "generated_at": "2026-11-30T05:24:40Z",
+ "week_updated_at": "2026-12-01T05:16:27Z",
+ "generated_at": "2026-12-01T05:16:27Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.6-flash": 1
