@@ -1,8 +1,6 @@
 {
- "generated_at": "2026-12-02T05:01:09Z",
- "notices": [
-  "Stories not refreshed for: Energy, Utilities, Real Estate (showing previous stories where available)."
- ],
+ "generated_at": "2026-12-02T19:23:40Z",
+ "notices": [],
  "model": "gemini-3.5-flash-lite",
  "market": {
   "rows": [
@@ -10,390 +8,226 @@
     "ticker": "SPY",
     "name": "S&P 500",
     "is_index": true,
-    "last": 739.05,
-    "day": 0.84,
-    "week": 2.82,
-    "month": -2.21,
-    "ytd": 8.38,
-    "y1": 8.64,
-    "y5": 64.05,
-    "as_of": "2026-12-01"
+    "last": 740.22,
+    "day": 0.16,
+    "week": 3.28,
+    "month": -1.58,
+    "ytd": 8.55,
+    "y1": 8.61,
+    "y5": 61.83,
+    "as_of": "2026-12-02"
    },
    {
     "ticker": "XLK",
     "name": "Information Technology",
     "is_index": false,
-    "last": 165.54,
-    "day": 2.28,
-    "week": 5.38,
-    "month": -7.78,
-    "ytd": 14.98,
-    "y1": 15.62,
-    "y5": 98.95,
-    "as_of": "2026-12-01"
+    "last": 164.6,
+    "day": -0.57,
+    "week": 5.66,
+    "month": -5.52,
+    "ytd": 14.33,
+    "y1": 13.79,
+    "y5": 96.02,
+    "as_of": "2026-12-02"
    },
    {
     "ticker": "XLC",
     "name": "Communication Services",
     "is_index": false,
-    "last": 110.89,
-    "day": 1.49,
-    "week": 6.17,
-    "month": 11.0,
-    "ytd": -5.8,
-    "y1": -3.45,
-    "y5": 50.6,
-    "as_of": "2026-12-01"
+    "last": 110.38,
+    "day": -0.46,
+    "week": 4.74,
+    "month": 10.09,
+    "ytd": -6.24,
+    "y1": -4.21,
+    "y5": 47.43,
+    "as_of": "2026-12-02"
    },
    {
     "ticker": "XLY",
     "name": "Consumer Discretionary",
     "is_index": false,
-    "last": 121.41,
-    "day": 0.93,
-    "week": 3.13,
-    "month": 5.23,
-    "ytd": 1.67,
-    "y1": 2.63,
-    "y5": 20.96,
-    "as_of": "2026-12-01"
+    "last": 121.53,
+    "day": 0.09,
+    "week": 3.43,
+    "month": 2.85,
+    "ytd": 1.77,
+    "y1": 2.8,
+    "y5": 19.37,
+    "as_of": "2026-12-02"
    },
    {
     "ticker": "XLP",
     "name": "Consumer Staples",
     "is_index": false,
-    "last": 90.52,
-    "day": -0.76,
-    "week": -1.48,
-    "month": 1.23,
-    "ytd": 16.53,
-    "y1": 14.16,
-    "y5": 29.41,
-    "as_of": "2026-12-01"
+    "last": 91.88,
+    "day": 1.5,
+    "week": -0.46,
+    "month": 1.15,
+    "ytd": 18.27,
+    "y1": 16.64,
+    "y5": 29.97,
+    "as_of": "2026-12-02"
    },
    {
     "ticker": "XLF",
     "name": "Financials",
     "is_index": false,
-    "last": 56.84,
-    "day": -0.05,
-    "week": 1.3,
-    "month": 0.58,
-    "ytd": 3.78,
-    "y1": 7.47,
-    "y5": 51.41,
-    "as_of": "2026-12-01"
+    "last": 57.38,
+    "day": 0.94,
+    "week": 1.53,
+    "month": -0.32,
+    "ytd": 4.76,
+    "y1": 8.58,
+    "y5": 48.41,
+    "as_of": "2026-12-02"
    },
    {
     "ticker": "XLV",
     "name": "Health Care",
     "is_index": false,
-    "last": 180.79,
-    "day": -1.37,
-    "week": -2.13,
-    "month": -2.21,
-    "ytd": 16.79,
-    "y1": 16.42,
-    "y5": 39.61,
-    "as_of": "2026-12-01"
+    "last": 184.04,
+    "day": 1.8,
+    "week": 0.2,
+    "month": -0.3,
+    "ytd": 18.89,
+    "y1": 19.23,
+    "y5": 41.43,
+    "as_of": "2026-12-02"
    },
    {
     "ticker": "XLI",
     "name": "Industrials",
     "is_index": false,
-    "last": 170.02,
-    "day": 1.84,
-    "week": 5.2,
-    "month": 1.57,
-    "ytd": 9.61,
-    "y1": 12.27,
-    "y5": 71.1,
-    "as_of": "2026-12-01"
+    "last": 170.93,
+    "day": 0.54,
+    "week": 4.9,
+    "month": 0.72,
+    "ytd": 10.2,
+    "y1": 11.9,
+    "y5": 67.06,
+    "as_of": "2026-12-02"
    },
    {
     "ticker": "XLB",
     "name": "Materials",
     "is_index": false,
-    "last": 51.7,
-    "day": -0.27,
-    "week": 3.05,
-    "month": -1.97,
-    "ytd": 14.0,
-    "y1": 15.95,
-    "y5": 23.4,
-    "as_of": "2026-12-01"
+    "last": 51.69,
+    "day": -0.01,
+    "week": 0.95,
+    "month": -3.68,
+    "ytd": 13.99,
+    "y1": 17.0,
+    "y5": 20.92,
+    "as_of": "2026-12-02"
    },
    {
     "ticker": "XLE",
     "name": "Energy",
     "is_index": false,
-    "last": 63.09,
-    "day": 1.4,
-    "week": 4.37,
-    "month": -9.9,
-    "ytd": 41.11,
-    "y1": 38.17,
-    "y5": 133.62,
-    "as_of": "2026-12-01"
+    "last": 63.76,
+    "day": 1.07,
+    "week": 4.7,
+    "month": -5.19,
+    "ytd": 42.61,
+    "y1": 41.47,
+    "y5": 129.44,
+    "as_of": "2026-12-02"
    },
    {
     "ticker": "XLU",
     "name": "Utilities",
     "is_index": false,
-    "last": 43.89,
-    "day": 0.76,
-    "week": 1.13,
-    "month": 1.06,
-    "ytd": 2.81,
-    "y1": -0.82,
-    "y5": 33.22,
-    "as_of": "2026-12-01"
+    "last": 44.65,
+    "day": 1.72,
+    "week": 2.37,
+    "month": 2.23,
+    "ytd": 4.58,
+    "y1": 1.6,
+    "y5": 33.81,
+    "as_of": "2026-12-02"
    },
    {
     "ticker": "XLRE",
     "name": "Real Estate",
     "is_index": false,
-    "last": 43.56,
-    "day": -0.3,
-    "week": 0.23,
-    "month": 0.9,
-    "ytd": 7.96,
-    "y1": 6.01,
-    "y5": -6.86,
-    "as_of": "2026-12-01"
+    "last": 43.75,
+    "day": 0.44,
+    "week": -0.25,
+    "month": 0.25,
+    "ytd": 8.43,
+    "y1": 6.73,
+    "y5": -8.95,
+    "as_of": "2026-12-02"
    }
   ],
-  "as_of": "2026-12-01",
-  "intraday": false,
-  "as_of_label": "Close Tue 01 Dec 2026",
+  "as_of": "2026-12-02",
+  "intraday": true,
+  "as_of_label": "Intraday, 14:23 ET",
   "missing": [],
-  "updated_at": "2026-12-02T05:01:14Z"
+  "updated_at": "2026-12-02T19:23:43Z"
  },
  "recap": {
-  "text": "The S&P 500 (SPY) gained +0.84% (+2.82% week) on Tuesday, rebounding strongly to start December after putting a difficult November behind it. Growth and cyclical sectors led the charge, with Information Technology (+2.28%) and Industrials (+1.84%) advancing on renewed enthusiasm for AI infrastructure names and market bottom-seeking. Energy (+1.40%) also surged as crude oil prices spiked following shipping attacks in the Strait of Hormuz, while defensive sectors like Health Care (-1.37%) and Consumer Staples (-0.76%) lagged in the risk-on move.",
-  "updated_at": "2026-12-02T05:12:52Z"
+  "text": "U.S. equity indexes are mixed today as investors rotate out of technology stocks—pressured by a sinking Nasdaq and Nvidia shares—and into defensive sectors amid rising Treasury yields and crude oil. The S&P 500 managed a slight gain of +0.16%, supported by strong performances in defensive and energy sectors such as Health Care, Consumer Staples, and Utilities. This comes alongside rising oil prices driven by shipping attacks in the Strait of Hormuz and ongoing macro concerns regarding interest rates and Fed policy expectations.",
+  "updated_at": "2026-12-02T19:26:59Z"
  },
  "reasons": {
-  "updated_at": "2026-12-02T05:12:52Z",
+  "updated_at": "2026-12-02T19:26:59Z",
   "items": {
-   "SPY": "The S&P 500 rose +0.84% (+2.82% week) as stocks roared back to kick off December, recovering from November's selloff behind strong gains in tech, industrials, and energy.",
-   "XLK": "Information Technology surged +2.28% (+5.38% week) as buyers returned to AI infrastructure and semiconductor names like Nvidia and Marvell Technology.",
-   "XLC": "Communication Services advanced +1.49% (+6.17% week) alongside broader growth equity momentum and positive sentiment in media and interactive software stocks.",
-   "XLY": "Consumer Discretionary rose +0.93% (+3.13% week) supported by general market risk-on sentiment and strength across consumer growth equities.",
-   "XLP": "Consumer Staples fell -0.76% (-1.48% week) as investors rotated out of defensive non-cyclical holdings and into high-beta growth sectors.",
-   "XLF": "Financials dipped -0.05% (+1.30% week), ending nearly flat as treasury yield moves and broader sector rotation kept bank shares subdued.",
-   "XLV": "Health Care sank -1.37% (-2.13% week) as the worst-performing sector of the day, reflecting capital outflows from defensive healthcare names into cyclical growth assets.",
-   "XLI": "Industrials jumped +1.84% (+5.20% week) on broad cyclical buying and strength in manufacturing and commercial supply chain equities.",
-   "XLB": "Materials slipped -0.27% (+3.05% week) as commodity cost pressures and supply chain reset risks weighed slightly on basic material stocks.",
-   "XLE": "Energy surged +1.40% (+4.37% week) as crude oil prices soared on global supply disruption fears following Iranian attacks on tankers in the Strait of Hormuz.",
-   "XLU": "Utilities gained +0.76% (+1.13% week), advancing modestly as power and energy grid demand offset general rotation away from traditional defensive yield plays.",
-   "XLRE": "Real Estate fell -0.30% (+0.23% week) as rate-sensitive property trusts lagged during the market-wide shift toward higher-growth equities."
+   "SPY": "The S&P 500 rose +0.16% as gains in defensive and energy sectors offset a sliding Nasdaq and weakness in technology.",
+   "XLK": "Information Technology fell -0.57% as investors fled tech stocks, the Nasdaq slid, and Nvidia shares sank amid an AI rally taking a breather.",
+   "XLC": "Communication Services dropped -0.46%, reflecting the broader tech and growth sector rotation and investor caution.",
+   "XLY": "Consumer Discretionary ticked up +0.09%, showing resilience despite sector headwinds and lagging performance year-to-date.",
+   "XLP": "Consumer Staples outperformed with a +1.50% gain as investors rotated into defensive sectors amid market volatility.",
+   "XLF": "Financials rose +0.94%, benefiting from rising Treasury yields and a broader rotation into value and cyclical names.",
+   "XLV": "Health Care led the sectors with a +1.80% gain, acting as a primary safe-haven destination during today's rotation into defensives.",
+   "XLI": "Industrials advanced +0.54%, participating in the broader market's mixed rotation and steady gains outside of tech.",
+   "XLB": "Materials slipped -0.01%, essentially flat as investors weighed supply chain risks and mixed commodity trends.",
+   "XLE": "Energy advanced +1.07% as crude oil prices climbed due to supply concerns and shipping attacks in the Strait of Hormuz.",
+   "XLU": "Utilities rose +1.72%, drawing strong defensive interest alongside Health Care and Staples as Treasury yields pushed higher.",
+   "XLRE": "Real Estate gained +0.44%, holding positive ground despite the pressure of rising Treasury yields."
   }
  },
  "stories": {
-  "updated_at": "2026-12-02T05:29:51Z",
+  "updated_at": "2026-12-02T19:28:25Z",
   "sectors": {
    "XLK": {
     "name": "Information Technology",
-    "updated_at": "2026-12-02T05:18:53Z",
+    "updated_at": "2026-12-02T19:27:50Z",
     "items": [
      {
-      "headline": "Chinese Tech Giants Shift Budgets From Nvidia to Domestic Chips",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "country": "USA",
-      "profile": "Nvidia is the world's leading designer of graphics processing units (GPUs) and AI-accelerating hardware and software.",
-      "why_it_matters": "This represents a material loss of future revenue from the world's second-largest economy and signals a permanent shift toward domestic semiconductor self-sufficiency in China.",
-      "what_happened": {
-       "strategy": "Nvidia has dominated the AI chip market globally while navigating increasingly stringent U.S. export controls on high-end silicon to China.",
-       "event": "Tencent, Alibaba, and ByteDance are redirecting 2027 budgets to domestic alternatives as CEO Jensen Huang testifies before Congress regarding potential export control violations.",
-       "why": "The shift is driven by new U.S. restrictions and allegations that Nvidia overlooked warning signs of chip smuggling to China."
-      },
-      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html",
-      "source": "Reuters",
-      "image": "https://media.zenfs.com/en/reuters.com/c44cd5e1d9533fda3ab9bd7622dc6991.jpg_up.jpg",
-      "published": "2026-12-02",
-      "related": [
-       "NVDA",
-       "0700.HK",
-       "BABA",
-       "2513.HK"
-      ],
-      "link_verified": true,
-      "symbol": "NVDA",
-      "growth": {
-       "w1": 0.83,
-       "y1": -12.92,
-       "y5": 398.39,
-       "as_of": "2026-12-01"
-      },
-      "facts": {
-       "name": "NVIDIA Corporation",
-       "currency": "USD",
-       "price": 156.67,
-       "market_cap": 3783110426624,
-       "country": "United States",
-       "industry": "Semiconductors",
-       "website": "https://www.nvidia.com",
-       "logo": "https://www.google.com/s2/favicons?domain=nvidia.com&sz=128",
-       "exchange": "NasdaqGS",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 1.67,
-        "analysts": 58,
-        "target_mean": 239.11,
-        "upside": 52.6,
-        "breakdown": {
-         "buy": 49,
-         "hold": 12,
-         "sell": 2
-        }
-       },
-       "ratings_ticker": "NVDA",
-       "ratings": [
-        {
-         "firm": "Melius Research",
-         "grade": "Hold",
-         "rating": "hold",
-         "action": "down",
-         "date": "2026-11-12",
-         "target": 185.0
-        },
-        {
-         "firm": "DA Davidson",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-12",
-         "target": 200.0
-        },
-        {
-         "firm": "Craig-Hallum",
-         "grade": "Hold",
-         "rating": "hold",
-         "action": "down",
-         "date": "2026-11-12",
-         "target": 180.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Micron Authorizes $35 Billion Buyback and $250 Billion U.S. Investment",
-      "company": "Micron Technology",
-      "ticker": "MU",
-      "country": "USA",
-      "profile": "Micron is a global leader in memory and storage solutions, specializing in DRAM and NAND technologies for data centers and consumer electronics.",
-      "why_it_matters": "The massive scale of the investment and buyback underscores the long-term growth conviction in the memory sector, despite current analyst splits on near-term demand.",
-      "what_happened": {
-       "strategy": "The company aims to lead the AI memory market while balancing capital expenditures for domestic manufacturing with shareholder returns.",
-       "event": "Micron announced a $250 billion U.S. manufacturing investment and a $35 billion share buyback authorization effective December 9.",
-       "why": "The move is supported by 'insatiable' AI demand and a strategic push to secure domestic supply chains for high-bandwidth memory (HBM)."
-      },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-says-micron-put-over-004049744.html",
-      "source": "TIKR",
-      "image": "https://media.zenfs.com/en/tikr_258/5bed6443be19c379f2663942190c498e",
-      "published": "2026-12-02",
-      "related": [
-       "MU",
-       "NVDA",
-       "TXN",
-       "AMAT",
-       "LRCX"
-      ],
-      "link_verified": true,
-      "symbol": "MU",
-      "growth": {
-       "w1": 16.16,
-       "y1": 204.24,
-       "y5": 759.17,
-       "as_of": "2026-12-01"
-      },
-      "facts": {
-       "name": "Micron Technology, Inc.",
-       "currency": "USD",
-       "price": 731.58,
-       "market_cap": 830295244800,
-       "country": "United States",
-       "industry": "Semiconductors",
-       "website": "https://www.micron.com",
-       "logo": "https://www.google.com/s2/favicons?domain=micron.com&sz=128",
-       "exchange": "NasdaqGS",
-       "partial": false,
-       "consensus": {
-        "rating": "Strong Buy",
-        "mean": 1.37,
-        "analysts": 45,
-        "target_mean": 1503.02,
-        "upside": 105.4,
-        "breakdown": {
-         "buy": 44,
-         "hold": 5,
-         "sell": 0
-        }
-       },
-       "ratings_ticker": "MU",
-       "ratings": [
-        {
-         "firm": "Rosenblatt",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-22",
-         "target": 1900.0
-        },
-        {
-         "firm": "Needham",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "reit",
-         "date": "2026-10-22",
-         "target": 1650.0
-        },
-        {
-         "firm": "DA Davidson",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-07",
-         "target": 3000.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "AMD Forecasts 80% Growth for 2027 but Warns of Memory Crunch",
+      "headline": "Waymo Signs Multiyear AMD Autonomous Driving Compute Deal",
       "company": "Advanced Micro Devices",
       "ticker": "AMD",
-      "country": "USA",
-      "profile": "AMD is a major semiconductor firm producing high-performance computing, graphics, and visualization products for the data center and PC markets.",
-      "why_it_matters": "The guidance highlights a divergence in the sector where AI-driven data center growth is robust, but supply chain constraints are limiting the recovery of the PC market.",
+      "country": "United States",
+      "profile": "Advanced Micro Devices is a major global semiconductor company designing high-performance processors and graphics cards, headquartered in the United States.",
+      "why_it_matters": "This multiyear supply agreement validates AMD's competitive positioning in the lucrative autonomous driving and automotive edge-computing markets against incumbent rivals.",
       "what_happened": {
-       "strategy": "AMD is aggressively scaling its data center and AI accelerator business to challenge market leaders while maintaining its PC market share.",
-       "event": "The company forecast over 80% revenue growth for 2027 but warned that a memory crunch will negatively impact PC sales.",
-       "why": "Growth is driven by 'insatiable' computing demand, while supply chain bottlenecks in memory components are creating headwinds for the consumer segment."
+       "strategy": "AMD aims to expand its footprint in high-growth automotive and autonomous driving compute markets.",
+       "event": "Waymo signed a multiyear deal to use AMD technologies, including high-performance x86 embedded processor cores, across its autonomous vehicle platform.",
+       "why": "Waymo required robust embedded compute solutions to power its expanding autonomous driving platform, driving selection of AMD."
       },
-      "url": "https://finance.yahoo.com/technology/articles/amd-warns-memory-crunch-hit-040022300.html",
-      "source": "Stocktwits",
-      "image": "https://media.zenfs.com/en/stocktwits_383/5c78f07c2d97c49d564541eef30ee0ca.jpg",
+      "url": "https://finance.yahoo.com/technology/ai/articles/waymo-signs-multiyear-amd-deal-183512610.html",
+      "source": "Just Auto",
+      "image": "https://media.zenfs.com/en/just_auto_187/eccfb8fb22d81609c8de5e1944c33b42.jpg",
       "published": "2026-12-02",
       "related": [
-       "AMD"
+       "AMD",
+       "GOOGN"
       ],
       "link_verified": true,
       "symbol": "AMD",
       "growth": {
-       "w1": 12.2,
-       "y1": 111.0,
-       "y5": 210.98,
-       "as_of": "2026-12-01"
+       "w1": 14.33,
+       "y1": 115.67,
+       "y5": 208.07,
+       "as_of": "2026-12-02"
       },
       "facts": {
        "name": "Advanced Micro Devices, Inc.",
        "currency": "USD",
-       "price": 463.7,
-       "market_cap": 767453954048,
+       "price": 464.13,
+       "market_cap": 768160956416,
        "country": "United States",
        "industry": "Semiconductors",
        "website": "https://www.amd.com",
@@ -405,7 +239,7 @@
         "mean": 1.33,
         "analysts": 49,
         "target_mean": 646.82,
-        "upside": 39.5,
+        "upside": 39.4,
         "breakdown": {
          "buy": 48,
          "hold": 6,
@@ -442,163 +276,153 @@
       }
      },
      {
-      "headline": "Marvell Reports 52% Growth Amid $115 Billion Lumentum Acquisition",
-      "company": "Marvell Technology",
-      "ticker": "MRVL",
-      "country": "USA",
-      "profile": "Marvell provides essential semiconductor infrastructure solutions for data centers, carrier infrastructure, and automotive markets.",
-      "why_it_matters": "The $115 billion deal is one of the largest in semiconductor history, signaling intense consolidation in the optical networking space to meet AI infrastructure needs.",
+      "headline": "AMD and HPE Expand AI Infrastructure Partnership with Helios Rack",
+      "company": "Advanced Micro Devices",
+      "ticker": "AMD",
+      "country": "United States",
+      "profile": "Advanced Micro Devices is a major global semiconductor company designing high-performance processors and graphics cards, headquartered in the United States.",
+      "why_it_matters": "Deepening integration with tier-1 enterprise server vendors like HPE is crucial for AMD to capture broader market share in corporate AI data center deployments.",
       "what_happened": {
-       "strategy": "Marvell is pivoting toward AI-centric networking and optical connectivity through aggressive organic growth and large-scale M&A.",
-       "event": "The company reported 52% year-over-year revenue growth as details emerged regarding its $115 billion acquisition of Lumentum.",
-       "why": "The growth and acquisition are fueled by the massive demand for optical interconnects required to link AI data centers."
+       "strategy": "AMD continues to scale its enterprise artificial intelligence hardware ecosystem through strategic server vendor partnerships.",
+       "event": "AMD and Hewlett Packard Enterprise announced the expanded AI infrastructure partnership featuring the new AMD Helios AI Rack and 6th Gen EPYC processors.",
+       "why": "Growing enterprise demand for modular AI software and high-density server infrastructure prompted the joint hardware release."
       },
-      "url": "https://finance.yahoo.com/m/0c785892-a461-33a3-960b-ac15d115bfaf/marvell-stock-falls-after.html",
-      "source": "Barrons.com",
-      "image": "https://media.zenfs.com/en/Barrons.com/427e1f75dc0384f094de9d143fa6576f.jpg_up.jpg",
-      "published": "2026-12-01",
+      "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-expands-171339512.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/f1716bae095cc56d6b753ec29493a67a.jpg",
+      "published": "2026-12-02",
       "related": [
-       "MRVL",
-       "LITE",
-       "AMZN",
-       "MSFT",
-       "NVDA"
+       "AMD",
+       "HPE"
       ],
       "link_verified": true,
-      "symbol": "MRVL",
+      "symbol": "AMD",
       "growth": {
-       "w1": 16.8,
-       "y1": 68.68,
-       "y5": 116.59,
-       "as_of": "2026-12-01"
+       "w1": 14.33,
+       "y1": 115.67,
+       "y5": 208.07,
+       "as_of": "2026-12-02"
       },
       "facts": {
-       "name": "Marvell Technology, Inc.",
+       "name": "Advanced Micro Devices, Inc.",
        "currency": "USD",
-       "price": 153.67,
-       "market_cap": 138267017216,
+       "price": 464.13,
+       "market_cap": 768160956416,
        "country": "United States",
        "industry": "Semiconductors",
-       "website": "https://www.marvell.com",
-       "logo": "https://www.google.com/s2/favicons?domain=marvell.com&sz=128",
+       "website": "https://www.amd.com",
+       "logo": "https://www.google.com/s2/favicons?domain=amd.com&sz=128",
        "exchange": "NasdaqGS",
        "partial": false,
        "consensus": {
         "rating": "Strong Buy",
-        "mean": 1.4,
-        "analysts": 39,
-        "target_mean": 285.94,
-        "upside": 86.1,
+        "mean": 1.33,
+        "analysts": 49,
+        "target_mean": 646.82,
+        "upside": 39.4,
         "breakdown": {
-         "buy": 38,
-         "hold": 5,
+         "buy": 48,
+         "hold": 6,
          "sell": 0
         }
        },
-       "ratings_ticker": "MRVL",
+       "ratings_ticker": "AMD",
        "ratings": [
         {
-         "firm": "B. Riley Securities",
+         "firm": "B of A Securities",
          "grade": "Buy",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-09",
-         "target": 250.0
+         "date": "2026-11-12",
+         "target": 700.0
         },
         {
-         "firm": "Wells Fargo",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-03",
-         "target": 285.0
-        },
-        {
-         "firm": "TD Cowen",
-         "grade": "Hold",
+         "firm": "RBC Capital",
+         "grade": "Sector Perform",
          "rating": "hold",
-         "action": "down",
-         "date": "2026-11-03",
-         "target": 175.0
+         "action": "reit",
+         "date": "2026-11-12",
+         "target": 540.0
+        },
+        {
+         "firm": "William Blair",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "up",
+         "date": "2026-11-12",
+         "target": null
         }
        ]
       }
      },
      {
-      "headline": "Microsoft Offers Buyouts to 60,000 Employees Amid Outage Costs",
-      "company": "Microsoft",
-      "ticker": "MSFT",
-      "country": "USA",
-      "profile": "Microsoft is the world's largest software company, providing cloud services (Azure), productivity software, and AI solutions.",
-      "why_it_matters": "A buyout of this magnitude suggests a significant shift in corporate strategy and resource allocation, while the outage highlights the financial risks of cloud-based service dependency.",
+      "headline": "Apple Adds Support for Anterix Spectrum in iPhone 18",
+      "company": "Anterix",
+      "ticker": "ATEX",
+      "country": "United States",
+      "profile": "Anterix is a US-based wireless spectrum holder focused on delivering broadband communications for critical infrastructure sectors.",
+      "why_it_matters": "Mainstream device support from Apple is a significant validation for Anterix's 900 MHz spectrum assets, potentially accelerating commercial adoption for critical infrastructure.",
       "what_happened": {
-       "strategy": "Microsoft is restructuring its workforce to prioritize AI development while managing costs in its legacy software and services divisions.",
-       "event": "The company offered buyouts to 60,000 employees and faces a projected $500 million revenue loss from a daylong Outlook outage.",
-       "why": "The buyout aims to optimize headcount, while the revenue loss stems from technical failures in its core communication infrastructure."
+       "strategy": "Anterix focuses on monetizing its valuable 900 MHz spectrum through partnerships with major device and utility providers.",
+       "event": "Apple included support for Anterix Band 106 900 MHz spectrum in the iPhone 18, as Anterix reported Q2 spectrum revenue of $1.96 million and a net loss of $4.99 million.",
+       "why": "Device manufacturers are expanding carrier aggregation and frequency support to capture niche enterprise and utility-grade communications markets."
       },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/satya-nadella-microsoft-offered-60-021300316.html",
-      "source": "24/7 Wall St.",
-      "image": "https://media.zenfs.com/en/24_7_wall_st__718/7b293ab448f5dd2af74699c692db6e33.jpg",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/does-iphone-18-support-change-181242790.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/bc93dbd0f83ffcbf439bab64771db91c.jpg",
       "published": "2026-12-02",
       "related": [
-       "MSFT"
+       "ATEX",
+       "AAPL"
       ],
       "link_verified": true,
-      "symbol": "MSFT",
+      "symbol": "ATEX",
       "growth": {
-       "w1": -4.17,
-       "y1": -2.32,
-       "y5": 44.04,
-       "as_of": "2026-12-01"
+       "w1": 43.61,
+       "y1": 441.45,
+       "y5": 82.61,
+       "as_of": "2026-12-02"
       },
       "facts": {
-       "name": "Microsoft Corporation",
+       "name": "Anterix Inc.",
        "currency": "USD",
-       "price": 475.46,
-       "market_cap": 3530858430464,
+       "price": 109.0,
+       "market_cap": 2144219648,
        "country": "United States",
-       "industry": "Software - Infrastructure",
-       "website": "https://www.microsoft.com",
-       "logo": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=128",
-       "exchange": "NasdaqGS",
+       "industry": "Telecom Services",
+       "website": "https://www.anterix.com",
+       "logo": "https://www.google.com/s2/favicons?domain=anterix.com&sz=128",
+       "exchange": "NasdaqCM",
        "partial": false,
        "consensus": {
-        "rating": "Strong Buy",
-        "mean": 1.34,
-        "analysts": 54,
-        "target_mean": 636.18,
-        "upside": 33.8,
+        "rating": null,
+        "mean": null,
+        "analysts": 3,
+        "target_mean": 118.0,
+        "upside": 8.3,
         "breakdown": {
-         "buy": 55,
-         "hold": 3,
+         "buy": 3,
+         "hold": 0,
          "sell": 0
         }
        },
-       "ratings_ticker": "MSFT",
+       "ratings_ticker": "ATEX",
        "ratings": [
         {
-         "firm": "Bernstein",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-29",
-         "target": 722.0
-        },
-        {
-         "firm": "RBC Capital",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "reit",
-         "date": "2026-10-29",
-         "target": 640.0
-        },
-        {
-         "firm": "Citigroup",
+         "firm": "B. Riley Securities",
          "grade": "Buy",
          "rating": "buy",
+         "action": "up",
+         "date": "2026-11-12",
+         "target": 103.0
+        },
+        {
+         "firm": "JP Morgan",
+         "grade": "Overweight",
+         "rating": "buy",
          "action": "main",
-         "date": "2026-10-29",
-         "target": 680.0
+         "date": "2026-08-13",
+         "target": 130.0
         }
        ]
       }
@@ -3424,578 +3248,428 @@
    },
    "XLE": {
     "name": "Energy",
-    "updated_at": "2026-12-01T05:09:06Z",
+    "updated_at": "2026-12-02T19:27:13Z",
     "items": [
      {
-      "headline": "Targa Resources to Acquire Kinetik Holdings for $13.3 Billion",
-      "company": "Targa Resources Corp.",
-      "ticker": "TRGP",
+      "headline": "ExxonMobil Announces 10% Production Increase for 2027",
+      "company": "Exxon Mobil Corporation",
+      "ticker": "XOM",
       "country": "United States",
-      "profile": "Targa Resources Corp. is a leading North American midstream energy infrastructure provider headquartered in Houston, Texas.",
-      "why_it_matters": "The deal represents major midstream consolidation in the Permian Basin, enhancing Targa's operational scale and gas takeaway capacity while setting valuation benchmarks across the midstream sector.",
+      "profile": "Exxon Mobil is one of the world's largest publicly traded integrated oil and gas companies, headquartered in Spring, Texas.",
+      "why_it_matters": "A multi-million barrel output expansion by the industry leader signals strong confidence in long-term hydrocarbon demand and sets a high benchmark for sector-wide supply growth.",
       "what_happened": {
-       "strategy": "Targa aims to expand its midstream gathering, processing, and transportation network across the prolific Permian Basin.",
-       "event": "Targa agreed to acquire Kinetik Holdings in a cash-and-stock transaction valued at $13.3 billion, including $4.1 billion of net debt.",
-       "why": "The acquisition expands Targa's midstream scale and gas processing infrastructure across the Delaware and Permian basins."
+       "strategy": "The company aimed to expand upstream capacity and drive long-term cash flow and earnings growth.",
+       "event": "ExxonMobil announced plans to raise oil and gas production by about 10% in 2027 to roughly 5 million barrels of oil equivalent a day.",
+       "why": "Successful upstream investments and ongoing fleet expansions enabled the company to target its highest output in at least half a century."
       },
-      "url": "https://finance.yahoo.com/energy/articles/targa-buy-kinetik-13-3-014100954.html",
-      "source": "Oilprice.com",
-      "image": "https://media.zenfs.com/en/oilprice.com/0ed2cda78f6d0d3a85d7506dad0b2b43.jpg_up.jpg",
-      "published": "2026-12-01",
+      "url": "https://finance.yahoo.com/energy/articles/exxonmobil-plans-10-production-jump-084445555.html",
+      "source": "Investing.com",
+      "image": null,
+      "published": "2026-12-02",
       "related": [
-       "TRGP",
-       "NG=F",
-       "KNTK"
+       "XOM"
       ],
       "link_verified": true,
-      "symbol": "TRGP",
+      "symbol": "XOM",
       "growth": {
-       "w1": 4.53,
-       "y1": 65.32,
-       "y5": 461.36,
-       "as_of": "2026-11-30"
+       "w1": 3.37,
+       "y1": 41.63,
+       "y5": 166.67,
+       "as_of": "2026-12-02"
       },
       "facts": {
-       "name": "Targa Resources Corp.",
+       "name": "ExxonMobil Holdings Corporation",
        "currency": "USD",
-       "price": 289.83,
-       "market_cap": 62184185856,
+       "price": 163.41,
+       "market_cap": 666606108672,
        "country": "United States",
-       "industry": "Oil & Gas Midstream",
-       "website": "https://www.targaresources.com",
-       "logo": "https://www.google.com/s2/favicons?domain=targaresources.com&sz=128",
+       "industry": "Oil & Gas Integrated",
+       "website": "https://corporate.exxonmobil.com",
+       "logo": "https://www.google.com/s2/favicons?domain=corporate.exxonmobil.com&sz=128",
        "exchange": "NYSE",
        "partial": false,
        "consensus": {
-        "rating": "Strong Buy",
-        "mean": 1.27,
-        "analysts": 19,
-        "target_mean": 333.26,
-        "upside": 15.0,
+        "rating": "Buy",
+        "mean": 2.42,
+        "analysts": 22,
+        "target_mean": 184.41,
+        "upside": 12.9,
         "breakdown": {
-         "buy": 22,
-         "hold": 0,
+         "buy": 9,
+         "hold": 17,
          "sell": 0
         }
        },
-       "ratings_ticker": "TRGP",
+       "ratings_ticker": "XOM",
        "ratings": [
         {
-         "firm": "Morgan Stanley",
-         "grade": "Overweight",
+         "firm": "Bernstein",
+         "grade": "Outperform",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-10",
-         "target": 362.0
+         "date": "2026-11-12",
+         "target": 186.0
         },
         {
-         "firm": "Scotiabank",
-         "grade": "Sector Outperform",
-         "rating": "buy",
+         "firm": "Freedom Broker",
+         "grade": "Hold",
+         "rating": "hold",
          "action": "main",
-         "date": "2026-11-10",
-         "target": 325.0
+         "date": "2026-11-07",
+         "target": 162.0
         },
         {
-         "firm": "Wells Fargo",
-         "grade": "Overweight",
-         "rating": "buy",
+         "firm": "Citigroup",
+         "grade": "Neutral",
+         "rating": "hold",
          "action": "main",
-         "date": "2026-11-09",
-         "target": 330.0
+         "date": "2026-11-04",
+         "target": 175.0
         }
        ]
       }
      },
      {
-      "headline": "Vår Energi Completes NOK 10.46 Billion Share Offering",
-      "company": "Vår Energi ASA",
-      "ticker": "VAR.OL",
-      "country": "Norway",
-      "profile": "Vår Energi ASA is a major independent upstream oil and gas company operating on the Norwegian Continental Shelf.",
-      "why_it_matters": "The substantial capital raise strengthens Vår Energi's balance sheet for ongoing production growth, though issuing equity near recent share lows causes notable shareholder dilution.",
+      "headline": "Saipem-Subsea7 Merger Gains Momentum with Australian Approval",
+      "company": "Saipem S.p.A.",
+      "ticker": "SPM.MI",
+      "country": "Italy",
+      "profile": "Saipem is a global leader in engineering, drilling, and construction services for the energy and infrastructure sector, based in Italy.",
+      "why_it_matters": "Consolidation in oilfield services reshapes competitive dynamics for major offshore projects, potentially driving margin improvements and enhanced bidding power for the combined entity.",
       "what_happened": {
-       "strategy": "Vår Energi manages its capital structure to fund offshore development projects across the Norwegian Continental Shelf.",
-       "event": "The company completed a follow-on offering raising NOK 10.458 billion, issuing 249 million ordinary shares at NOK 42 per share.",
-       "why": "The equity issuance provides funding following a 24.54% share price decline over the prior 30 days."
+       "strategy": "The companies sought to consolidate offshore engineering and subsea capabilities to improve scale and operational efficiency.",
+       "event": "The proposed merger between Saipem and Subsea7 gained further momentum after receiving official Australian regulatory approval.",
+       "why": "Antitrust and regulatory reviews advanced as the parties demonstrated that the combination would maintain adequate market competition in offshore services."
       },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/v-r-energi-ob-var-131342758.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/b21972f90d07f1bd1c37f988bf08e67d.jpg",
-      "published": "2026-11-28",
-      "related": [
-       "COP",
-       "VAR.OL"
-      ],
-      "link_verified": true,
-      "symbol": "VAR.OL",
-      "growth": {
-       "w1": -4.76,
-       "y1": 40.38,
-       "y5": null,
-       "as_of": "2026-11-27"
-      },
-      "facts": {
-       "name": "Vår Energi ASA",
-       "currency": "NOK",
-       "price": 44.0,
-       "market_cap": 109834993664,
-       "country": "Norway",
-       "industry": "Oil & Gas E&P",
-       "website": "https://varenergi.no",
-       "logo": "https://www.google.com/s2/favicons?domain=varenergi.no&sz=128",
-       "exchange": "Oslo",
-       "partial": false,
-       "consensus": {
-        "rating": "Hold",
-        "mean": 2.75,
-        "analysts": 16,
-        "target_mean": 54.2,
-        "upside": 23.2,
-        "breakdown": {
-         "buy": 7,
-         "hold": 6,
-         "sell": 3
-        }
-       },
-       "ratings_ticker": "VAR.OL",
-       "ratings": []
-      }
-     },
-     {
-      "headline": "Chevron Advances A$3 Billion Gorgon Stage 3 Project with Offshore Clearance",
-      "company": "Chevron Corporation",
-      "ticker": "CVX",
-      "country": "United States",
-      "profile": "Chevron Corporation is a global integrated energy major with extensive exploration, production, and LNG operations worldwide.",
-      "why_it_matters": "Clearing regulatory hurdles for the A$3 billion development ensures long-term natural gas supplies for Chevron's Australian LNG export facilities, supporting cash flow stability.",
-      "what_happened": {
-       "strategy": "Chevron seeks to secure long-term natural gas feedstocks to support continuous operations at its primary LNG export hubs.",
-       "event": "Chevron obtained offshore drilling clearance for its A$3 billion Gorgon Stage 3 development project in Australia.",
-       "why": "Securing regulatory approval allows Chevron to commence necessary offshore drilling to maintain long-term LNG production volumes."
-      },
-      "url": "https://finance.yahoo.com/energy/articles/chevron-advances-gorgon-stage-3-151100010.html",
+      "url": "https://finance.yahoo.com/energy/articles/saipem-subsea7-merger-gains-momentum-134400337.html",
       "source": "Zacks",
-      "image": "https://media.zenfs.com/en/zacks.com/96e740e91ef36edc1c7b493dc8e51ea2.jpg_up.jpg",
-      "published": "2026-11-30",
+      "image": "https://media.zenfs.com/en/zacks.com/8e13e9f086aa9c1bb3bdbdb41ab2923b.jpg_up.jpg",
+      "published": "2026-12-02",
       "related": [
-       "CVX",
-       "NG=F",
+       "SPM.MI",
+       "SUBC.OL",
+       "SAPMF",
        "COP",
        "EQNR",
        "PR"
       ],
       "link_verified": true,
-      "symbol": "CVX",
+      "symbol": "SPEA.F",
       "growth": {
-       "w1": 2.82,
-       "y1": 40.27,
-       "y5": 87.82,
-       "as_of": "2026-11-30"
+       "w1": 19.8,
+       "y1": 117.67,
+       "y5": 19.49,
+       "as_of": "2026-12-02"
       },
       "facts": {
-       "name": "Chevron Corporation",
-       "currency": "USD",
-       "price": 211.99,
-       "market_cap": 413646258176,
-       "country": "United States",
-       "industry": "Oil & Gas Integrated",
-       "website": "https://www.chevron.com",
-       "logo": "https://www.google.com/s2/favicons?domain=chevron.com&sz=128",
-       "exchange": "NYSE",
+       "name": "Saipem SpA",
+       "currency": "EUR",
+       "price": 5.15,
+       "market_cap": 9992456192,
+       "country": "Italy",
+       "industry": "Oil & Gas Equipment & Services",
+       "website": "https://www.saipem.com",
+       "logo": "https://www.google.com/s2/favicons?domain=saipem.com&sz=128",
+       "exchange": "Frankfurt",
        "partial": false,
        "consensus": {
-        "rating": "Buy",
-        "mean": 1.62,
-        "analysts": 24,
-        "target_mean": 242.29,
-        "upside": 14.3,
-        "breakdown": {
-         "buy": 21,
-         "hold": 5,
-         "sell": 0
-        }
+        "rating": null,
+        "mean": null,
+        "analysts": null,
+        "target_mean": null,
+        "upside": null
        },
-       "ratings_ticker": "CVX",
-       "ratings": [
-        {
-         "firm": "Bernstein",
-         "grade": "Market Perform",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-11-12",
-         "target": 233.0
-        },
-        {
-         "firm": "Freedom Broker",
-         "grade": "Hold",
-         "rating": "hold",
-         "action": "up",
-         "date": "2026-11-06",
-         "target": 218.0
-        },
-        {
-         "firm": "UBS",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-02",
-         "target": 265.0
-        }
-       ]
+       "ratings_ticker": "SPEA.F",
+       "ratings": []
       }
      },
      {
-      "headline": "Summit Midstream Secures 250 MMcf/d Commitments on Double E Pipeline",
-      "company": "Summit Midstream Corporation",
-      "ticker": "SMC",
-      "country": "United States",
-      "profile": "Summit Midstream Corporation is a U.S. midstream company specializing in natural gas gathering, processing, and transportation infrastructure.",
-      "why_it_matters": "The expanded long-term commitments improve cash flow visibility over a decade and demonstrate continued customer demand for Delaware Basin natural gas takeaway capacity.",
+      "headline": "Shell Boosts Deepwater Recovery with Vito Waterflood Project",
+      "company": "Shell plc",
+      "ticker": "SHEL",
+      "country": "United Kingdom",
+      "profile": "Shell is a global energy major engaged in oil, gas, and renewable energy, headquartered in London, United Kingdom.",
+      "why_it_matters": "Unlocking incremental barrels from existing infrastructure highlights the sector's focus on high-return, low-capital-intensity brownfield developments to sustain cash flows.",
       "what_happened": {
-       "strategy": "Summit Midstream focuses on expanding long-term take-or-pay contracts to secure predictable tariff revenues on pipeline assets.",
-       "event": "Double E Pipeline added 250 MMcf/d of 10+ year take-or-pay commitments, raising total contracted firm capacity to 2.455 Bcf/d.",
-       "why": "Two existing pipeline customers expanded their long-term firm capacity agreements."
+       "strategy": "Shell aimed to maximize value from existing deepwater assets through enhanced recovery techniques.",
+       "event": "Shell started water injection at the Vito waterflood project, targeting 60 million barrels of oil equivalent in added recoverable resources.",
+       "why": "Deploying waterflood technology allows the company to sweep bypassed hydrocarbons toward production wells, extending the productive life of the deepwater field."
       },
-      "url": "https://finance.yahoo.com/energy/articles/summit-midstream-corporation-announces-250-211500225.html",
-      "source": "PR Newswire",
-      "image": "https://media.zenfs.com/en/prnewswire.com/f4666b4f02511205177ecf408cc86e51.jpg",
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/energy/articles/shell-boosts-gulf-oil-recovery-134600639.html",
+      "source": "Zacks",
+      "image": "https://media.zenfs.com/en/zacks.com/e74bb4b4d4e1f023b767002b0d956afd.jpg_up.jpg",
+      "published": "2026-12-02",
       "related": [
-       "SMC",
-       "XOM"
+       "SHEL",
+       "SHEL",
+       "COP",
+       "EQNR",
+       "PR"
       ],
       "link_verified": true,
-      "symbol": "SMC",
+      "symbol": "SHEL.L",
       "growth": {
-       "w1": 7.89,
-       "y1": 29.35,
-       "y5": 8.4,
-       "as_of": "2026-11-30"
+       "w1": 7.26,
+       "y1": 36.76,
+       "y5": 133.5,
+       "as_of": "2026-12-02"
       },
       "facts": {
-       "name": "Summit Midstream Corporation",
-       "currency": "USD",
-       "price": 32.39,
-       "market_cap": 654317248,
-       "country": "United States",
-       "industry": "Oil & Gas Midstream",
-       "website": "https://www.summitmidstream.com",
-       "logo": "https://www.google.com/s2/favicons?domain=summitmidstream.com&sz=128",
-       "exchange": "NYSE",
+       "name": "Shell plc",
+       "currency": "GBp",
+       "price": 3813.5,
+       "market_cap": 214656401408,
+       "country": "United Kingdom",
+       "industry": "Oil & Gas Integrated",
+       "website": "https://www.shell.com",
+       "logo": "https://www.google.com/s2/favicons?domain=shell.com&sz=128",
+       "exchange": "LSE",
        "partial": false,
        "consensus": {
-        "rating": "Strong Buy",
-        "mean": 1.0,
-        "analysts": 2,
-        "target_mean": 48.5,
-        "upside": 49.7,
+        "rating": "Buy",
+        "mean": 2.21,
+        "analysts": 16,
+        "target_mean": 4273.83,
+        "upside": 12.1,
         "breakdown": {
-         "buy": 2,
-         "hold": 0,
+         "buy": 9,
+         "hold": 10,
          "sell": 0
         }
        },
-       "ratings_ticker": "SMC",
+       "ratings_ticker": "SHEL",
        "ratings": [
+        {
+         "firm": "Wells Fargo",
+         "grade": "Equal-Weight",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-30",
+         "target": 116.0
+        },
         {
          "firm": "TD Cowen",
          "grade": "Buy",
          "rating": "buy",
          "action": "main",
-         "date": "2026-08-12",
-         "target": 43.0
+         "date": "2026-09-28",
+         "target": 115.0
+        },
+        {
+         "firm": "Piper Sandler",
+         "grade": "Neutral",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-09-03",
+         "target": 100.0
         }
        ]
       }
      },
      {
-      "headline": "Chevron Begins Offshore Exploration Drilling at Nabba-1X in Namibia",
-      "company": "Chevron Corporation",
-      "ticker": "CVX",
+      "headline": "Goldman Sachs Upgrades Phillips 66 and Downgrades Marathon Petroleum",
+      "company": "Phillips 66",
+      "ticker": "PSX",
       "country": "United States",
-      "profile": "Chevron Corporation is an international integrated energy company engaged in petroleum exploration, production, refining, and marketing globally.",
-      "why_it_matters": "Initiating deepwater drilling in Namibia positions Chevron to potentially tap one of the decade's most promising offshore exploration frontiers, driving long-term resource upside.",
+      "profile": "Phillips 66 is a major diversified downstream energy company involved in refining, logistics, and petrochemicals, based in Houston, Texas.",
+      "why_it_matters": "Analyst revisions directly influence institutional capital allocation and near-term sentiment across the downstream refining segment.",
       "what_happened": {
-       "strategy": "Chevron is pursuing high-impact deepwater frontier exploration to discover major prospective long-term crude reserves.",
-       "event": "Chevron commenced drilling operations at the Nabba-1X exploration well located offshore Namibia.",
-       "why": "Global energy majors are accelerating exploration to target emerging deepwater petroleum plays off the southern African coast."
+       "strategy": "Analyst coverage rotated capital preferences within the refining sector based on historical valuation multiples and relative outperformance.",
+       "event": "Goldman Sachs upgraded Phillips 66 to Buy with a $305 price target, while downgrading Marathon Petroleum to Neutral following years of outperformance.",
+       "why": "The adjustment reflects shifting risk-reward profiles and valuation adjustments across U.S. independent refiners."
       },
-      "url": "https://finance.yahoo.com/energy/articles/chevron-starts-nabba-1x-well-152618336.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-lifts-phillips-66-buy-153418131.html",
       "source": "Investing.com",
       "image": null,
-      "published": "2026-11-30",
+      "published": "2026-12-02",
       "related": [
-       "CVX",
-       "SHEL",
-       "CL=F",
-       "TTE",
-       "BKR"
+       "MPC",
+       "PSX",
+       "CL=F"
       ],
       "link_verified": true,
-      "symbol": "CVX",
+      "symbol": "PSX",
       "growth": {
-       "w1": 2.82,
-       "y1": 40.27,
-       "y5": 87.82,
-       "as_of": "2026-11-30"
+       "w1": 7.33,
+       "y1": 84.19,
+       "y5": 254.99,
+       "as_of": "2026-12-02"
       },
       "facts": {
-       "name": "Chevron Corporation",
+       "name": "Phillips 66",
        "currency": "USD",
-       "price": 211.99,
-       "market_cap": 413646258176,
+       "price": 253.4,
+       "market_cap": 98842386432,
        "country": "United States",
-       "industry": "Oil & Gas Integrated",
-       "website": "https://www.chevron.com",
-       "logo": "https://www.google.com/s2/favicons?domain=chevron.com&sz=128",
+       "industry": "Oil & Gas Refining & Marketing",
+       "website": "https://www.phillips66.com",
+       "logo": "https://www.google.com/s2/favicons?domain=phillips66.com&sz=128",
        "exchange": "NYSE",
        "partial": false,
        "consensus": {
         "rating": "Buy",
-        "mean": 1.62,
-        "analysts": 24,
-        "target_mean": 242.29,
-        "upside": 14.3,
+        "mean": 2.1,
+        "analysts": 19,
+        "target_mean": 287.11,
+        "upside": 13.3,
         "breakdown": {
-         "buy": 21,
-         "hold": 5,
-         "sell": 0
+         "buy": 11,
+         "hold": 8,
+         "sell": 1
         }
        },
-       "ratings_ticker": "CVX",
+       "ratings_ticker": "PSX",
        "ratings": [
         {
-         "firm": "Bernstein",
-         "grade": "Market Perform",
+         "firm": "Citigroup",
+         "grade": "Neutral",
          "rating": "hold",
          "action": "main",
-         "date": "2026-11-12",
-         "target": 233.0
+         "date": "2026-11-04",
+         "target": 302.0
+        },
+        {
+         "firm": "Morgan Stanley",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-02",
+         "target": 290.0
         },
         {
          "firm": "Freedom Broker",
          "grade": "Hold",
          "rating": "hold",
          "action": "up",
-         "date": "2026-11-06",
-         "target": 218.0
-        },
-        {
-         "firm": "UBS",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-02",
-         "target": 265.0
+         "date": "2026-10-31",
+         "target": 258.0
         }
        ]
       }
      }
-    ],
-    "stale": true
+    ]
    },
    "XLU": {
     "name": "Utilities",
-    "updated_at": "2026-12-01T05:09:58Z",
+    "updated_at": "2026-12-02T19:27:26Z",
     "items": [
      {
-      "headline": "Dominion and NextEra Reject Majority-Independent Board Requirement in Virginia Merger Review",
-      "company": "Dominion Energy, Inc.",
-      "ticker": "D",
+      "headline": "NextEra Energy Progresses on Duane Arnold Nuclear Restart Plan",
+      "company": "NextEra Energy, Inc.",
+      "ticker": "NEE",
       "country": "United States",
-      "profile": "Dominion Energy is one of the largest regulated utility holding companies in the United States, supplying electricity and natural gas across several eastern states from its headquarters in Richmond, Virginia.",
-      "why_it_matters": "Governance conditions represent a key hurdle for regulatory sign-off in Virginia. Resolving these final friction points is critical for closing the transaction and realizing planned operational integration.",
+      "profile": "NextEra Energy is one of the world's largest electric power and renewable energy companies, headquartered in Juno Beach, Florida.",
+      "why_it_matters": "Nuclear restarts represent a crucial capital deployment trend for utilities seeking to capture high-margin, long-term power purchase agreements from tech-driven load growth.",
       "what_happened": {
-       "strategy": "Dominion Energy is seeking state regulatory approvals to complete a major strategic merger with NextEra Energy.",
-       "event": "Dominion and NextEra agreed to 50 of 57 staff conditions but rejected a requirement for a majority-independent board.",
-       "why": "Dominion CEO Bob Blue stated that forcing a majority-independent board overshoots the mark for proper regulatory oversight of the combined entity."
+       "strategy": "The company aimed to expand its zero-carbon generation fleet to meet rising clean energy and data center demand.",
+       "event": "NextEra outlined plans to restart the 615 MW Duane Arnold nuclear plant by early 2029, backed by federally guaranteed financing.",
+       "why": "Rising demand for firm, carbon-free baseload power from data centers and government support for nuclear energy drove the initiative."
       },
-      "url": "https://finance.yahoo.com/energy/articles/dominion-nextera-final-pitch-merger-163721940.html",
-      "source": "Utility Dive",
-      "image": "https://media.zenfs.com/en/utility_dive_591/061e70ea489e5cf8ff2c5222267cf1f3",
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/energy/articles/nextera-energy-nee-back-focus-090810769.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/1f218dcc5e7126afb31c102dbd93a5fe.jpg",
+      "published": "2026-12-01",
       "related": [
-       "D",
-       "NEE"
+       "NEE",
+       "D"
       ],
       "link_verified": true,
-      "symbol": "D",
+      "symbol": "NEE",
       "growth": {
-       "w1": 2.02,
-       "y1": 8.56,
-       "y5": -4.3,
-       "as_of": "2026-11-30"
+       "w1": 2.83,
+       "y1": 3.84,
+       "y5": -0.9,
+       "as_of": "2026-12-02"
       },
       "facts": {
-       "name": "Dominion Energy, Inc.",
+       "name": "NextEra Energy, Inc.",
        "currency": "USD",
-       "price": 68.14,
-       "market_cap": 59933630464,
+       "price": 87.85,
+       "market_cap": 184248336384,
        "country": "United States",
        "industry": "Utilities - Regulated Electric",
-       "website": "https://www.dominionenergy.com",
-       "logo": "https://www.google.com/s2/favicons?domain=dominionenergy.com&sz=128",
+       "website": "https://www.nexteraenergy.com",
+       "logo": "https://www.google.com/s2/favicons?domain=nexteraenergy.com&sz=128",
        "exchange": "NYSE",
        "partial": false,
        "consensus": {
-        "rating": "Hold",
-        "mean": 2.56,
-        "analysts": 12,
-        "target_mean": 70.42,
-        "upside": 3.3,
+        "rating": "Buy",
+        "mean": 1.91,
+        "analysts": 19,
+        "target_mean": 94.31,
+        "upside": 7.4,
         "breakdown": {
-         "buy": 4,
-         "hold": 12,
-         "sell": 0
+         "buy": 14,
+         "hold": 7,
+         "sell": 1
         }
        },
-       "ratings_ticker": "D",
+       "ratings_ticker": "NEE",
        "ratings": [
-        {
-         "firm": "Evercore ISI Group",
-         "grade": "In-Line",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-11-02",
-         "target": 68.0
-        },
-        {
-         "firm": "Mizuho",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-20",
-         "target": 67.0
-        },
         {
          "firm": "Barclays",
-         "grade": "Overweight",
+         "grade": "Equal-Weight",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-23",
+         "target": 79.0
+        },
+        {
+         "firm": "Bernstein",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "reit",
+         "date": "2026-10-21",
+         "target": 108.0
+        },
+        {
+         "firm": "BMO Capital",
+         "grade": "Outperform",
          "rating": "buy",
          "action": "main",
-         "date": "2026-10-19",
-         "target": 65.0
+         "date": "2026-10-20",
+         "target": 88.0
         }
        ]
       }
      },
      {
-      "headline": "Constellation Energy Completes Divestment of 4.4 GW Power Plant Portfolio to LS Power",
-      "company": "Constellation Energy Corporation",
-      "ticker": "CEG",
-      "country": "United States",
-      "profile": "Constellation Energy is the largest producer of carbon-free energy and the leading competitive electric power generator in the United States, headquartered in Baltimore, Maryland.",
-      "why_it_matters": "Completing the 4.4 GW portfolio sale provides significant cash proceeds to bolster financial flexibility while accelerating Constellation's strategy to capture nuclear power demand from data centers.",
-      "what_happened": {
-       "strategy": "Constellation Energy sought to divest non-core thermal assets to sharpen its focus on nuclear generation and clean power growth.",
-       "event": "Constellation Energy completed the sale of approximately 4.4 gigawatts of power plant assets to LS Power.",
-       "why": "The asset sale enhances capital allocation flexibility, allowing Constellation to reinvest proceeds into high-return clean power opportunities and nuclear operations."
-      },
-      "url": "https://finance.yahoo.com/energy/articles/constellation-energy-completes-sale-4-150112086.html",
-      "source": "MT Newswires",
-      "image": null,
-      "published": "2026-11-27",
-      "related": [
-       "CEG",
-       "NG=F"
-      ],
-      "link_verified": true,
-      "symbol": "CEG",
-      "growth": {
-       "w1": -4.78,
-       "y1": -34.21,
-       "y5": null,
-       "as_of": "2026-11-30"
-      },
-      "facts": {
-       "name": "Constellation Energy Corporation",
-       "currency": "USD",
-       "price": 239.7,
-       "market_cap": 84280557568,
-       "country": "United States",
-       "industry": "Utilities - Independent Power Producers",
-       "website": "https://www.constellationenergy.com",
-       "logo": "https://www.google.com/s2/favicons?domain=constellationenergy.com&sz=128",
-       "exchange": "NasdaqGS",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 1.64,
-        "analysts": 23,
-        "target_mean": 337.86,
-        "upside": 41.0,
-        "breakdown": {
-         "buy": 19,
-         "hold": 6,
-         "sell": 0
-        }
-       },
-       "ratings_ticker": "CEG",
-       "ratings": [
-        {
-         "firm": "Morgan Stanley",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-30",
-         "target": 391.0
-        },
-        {
-         "firm": "CIBC",
-         "grade": "Outperformer",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-28",
-         "target": 343.0
-        },
-        {
-         "firm": "Wells Fargo",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-28",
-         "target": 352.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "SpaceX Reports Selection of Bloom Energy Fuel Cells for 4.3 GW Starbase AI Campus",
+      "headline": "Bloom Energy Tapped by SpaceX for 4.3 GW Texas AI Campus Power",
       "company": "Bloom Energy Corporation",
       "ticker": "BE",
       "country": "United States",
-      "profile": "Bloom Energy is a leading manufacturer of solid-oxide fuel cell systems providing on-site power generation, headquartered in San Jose, California.",
-      "why_it_matters": "A 4.3 GW deployment deal validates distributed fuel cell technology as a primary alternative to traditional grid interconnects for meeting rapid AI power demand surges.",
+      "profile": "Bloom Energy manufactures solid-oxide fuel cell systems for distributed on-site power generation, headquartered in San Jose, California.",
+      "why_it_matters": "This massive off-grid deployment highlights the growing reliance on alternative power generation technologies to bypass congested utility transmission interconnection queues.",
       "what_happened": {
-       "strategy": "Bloom Energy is targeting large-scale technology and industrial customers needing rapid, reliable, on-site electricity generation.",
-       "event": "SpaceX reportedly chose Bloom Energy fuel cells to supply roughly 4.3 gigawatts of power capacity for its Starbase AI campus.",
-       "why": "Hyperscale AI infrastructure requires immediate continuous electricity that bypasses multi-year utility grid interconnection queues."
+       "strategy": "Bloom sought to market its fuel cell technology as a rapid, off-grid power solution for massive artificial intelligence data center operators.",
+       "event": "SpaceX selected Bloom systems to supply roughly 4.3 gigawatts of capacity at its Texas AI campus, sending shares higher.",
+       "why": "Unprecedented electricity demands from expanding AI infrastructure have strained traditional grid interconnection timelines, forcing tech firms to seek alternative generation."
       },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-leaps-spacex-reportedly-chooses-221741161.html",
-      "source": "Stocktwits",
-      "image": "https://media.zenfs.com/en/stocktwits_383/ec8d1ccd58991dbed998321331bed7c9",
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bloom-energy-climbs-7-elon-140601981.html",
+      "source": "24/7 Wall St.",
+      "image": "https://media.zenfs.com/en/24_7_wall_st__718/6c9172c924051b7c417de63491b54664.jpg",
+      "published": "2026-12-01",
       "related": [
-       "SPCX",
        "BE",
-       "NG=F",
-       "ORCL",
+       "SPCX",
+       "PLUG",
+       "FCEL",
        "AEP",
-       "FCEL"
+       "^GSPC"
       ],
       "link_verified": true,
       "symbol": "BE",
       "growth": {
-       "w1": 14.43,
-       "y1": 76.14,
-       "y5": 600.22,
-       "as_of": "2026-11-30"
+       "w1": 49.13,
+       "y1": 117.15,
+       "y5": 769.94,
+       "as_of": "2026-12-02"
       },
       "facts": {
        "name": "Bloom Energy Corporation",
        "currency": "USD",
-       "price": 192.42,
-       "market_cap": 56890261504,
+       "price": 227.86,
+       "market_cap": 67368337408,
        "country": "United States",
        "industry": "Electrical Equipment & Parts",
        "website": "https://www.bloomenergy.com",
@@ -4006,8 +3680,8 @@
         "rating": "Buy",
         "mean": 2.1,
         "analysts": 26,
-        "target_mean": 279.31,
-        "upside": 45.2,
+        "target_mean": 278.73,
+        "upside": 22.3,
         "breakdown": {
          "buy": 17,
          "hold": 11,
@@ -4042,46 +3716,283 @@
         }
        ]
       }
+     },
+     {
+      "headline": "Alabama Power Lowers Rates as PSC Extends Charge Freeze Through 2028",
+      "company": "Southern Company",
+      "ticker": "SO",
+      "country": "United States",
+      "profile": "Southern Company is a major U.S. electric utility holding company headquartered in Atlanta, Georgia, serving millions of customers across the Southeast.",
+      "why_it_matters": "Regulatory constraints and rate freezes directly impact regulated utilities' cash flow predictability and earnings growth trajectories across state jurisdictions.",
+      "what_happened": {
+       "strategy": "The subsidiary managed rate structures under regulatory oversight to balance customer affordability with required infrastructure returns.",
+       "event": "The Alabama Public Service Commission approved lower rates for customers starting in January, alongside extending a freeze on several charges through 2028.",
+       "why": "Regulatory decisions regarding rate adjustments and charge freezes reflect ongoing state-level efforts to manage consumer costs amidst broader utility investments."
+      },
+      "url": "https://finance.yahoo.com/energy/articles/alabama-power-rates-fall-january-194300965.html",
+      "source": "PR Newswire",
+      "image": "https://s.yimg.com/lo/mysterio/api/dfa369f5d6ec764be8f120790d598c40aae16ccd765594dbaf74b90b20b028ef/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2Ffdc9420fb168383b3979fdb12dde31f9.jpg",
+      "published": "2026-12-01",
+      "related": [
+       "SO"
+      ],
+      "link_verified": true,
+      "symbol": "SO",
+      "growth": {
+       "w1": 1.21,
+       "y1": 7.99,
+       "y5": 55.06,
+       "as_of": "2026-12-02"
+      },
+      "facts": {
+       "name": "The Southern Company",
+       "currency": "USD",
+       "price": 96.16,
+       "market_cap": 111949512704,
+       "country": "United States",
+       "industry": "Utilities - Regulated Electric",
+       "website": "https://www.southerncompany.com",
+       "logo": "https://www.google.com/s2/favicons?domain=southerncompany.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Hold",
+        "mean": 2.57,
+        "analysts": 20,
+        "target_mean": 97.38,
+        "upside": 1.3,
+        "breakdown": {
+         "buy": 8,
+         "hold": 12,
+         "sell": 3
+        }
+       },
+       "ratings_ticker": "SO",
+       "ratings": [
+        {
+         "firm": "HSBC",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "init",
+         "date": "2026-10-22",
+         "target": 99.5
+        },
+        {
+         "firm": "Morgan Stanley",
+         "grade": "Underweight",
+         "rating": "sell",
+         "action": "main",
+         "date": "2026-10-21",
+         "target": 84.0
+        },
+        {
+         "firm": "Jefferies",
+         "grade": "Hold",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-20",
+         "target": 95.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Duke Energy Applies for 20-Year License Extension for Brunswick Nuclear Plant",
+      "company": "Duke Energy Corporation",
+      "ticker": "DUK",
+      "country": "United States",
+      "profile": "Duke Energy is one of the largest electric power holding companies in the United States, headquartered in Charlotte, North Carolina.",
+      "why_it_matters": "Securing long-term license renewals for nuclear assets avoids massive capital expenditures for new builds while ensuring steady baseload power generation.",
+      "what_happened": {
+       "strategy": "Duke Energy aimed to secure long-term, reliable baseload generation assets to support regional energy needs and decarbonization targets.",
+       "event": "The company submitted a subsequent license renewal application requesting an additional 20 years of operation for the Brunswick Nuclear Plant in Southport, N.C.",
+       "why": "Extending the operating licenses of existing nuclear facilities is a cost-effective way to maintain zero-carbon baseload capacity as power demand rises."
+      },
+      "url": "https://finance.yahoo.com/energy/articles/duke-energy-seeks-add-20-190000292.html",
+      "source": "PR Newswire",
+      "image": "https://media.zenfs.com/en/prnewswire.com/02dbe83e58aa54b64d86800d534c6bea.jpg",
+      "published": "2026-12-02",
+      "related": [
+       "DUK"
+      ],
+      "link_verified": true,
+      "symbol": "DUK",
+      "growth": {
+       "w1": -0.14,
+       "y1": 10.04,
+       "y5": 34.88,
+       "as_of": "2026-12-02"
+      },
+      "facts": {
+       "name": "Duke Energy Corporation",
+       "currency": "USD",
+       "price": 131.72,
+       "market_cap": 102703177728,
+       "country": "United States",
+       "industry": "Utilities - Regulated Electric",
+       "website": "https://www.duke-energy.com",
+       "logo": "https://www.google.com/s2/favicons?domain=duke-energy.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 2.13,
+        "analysts": 19,
+        "target_mean": 134.66,
+        "upside": 2.2,
+        "breakdown": {
+         "buy": 11,
+         "hold": 12,
+         "sell": 0
+        }
+       },
+       "ratings_ticker": "DUK",
+       "ratings": [
+        {
+         "firm": "HSBC",
+         "grade": "Hold",
+         "rating": "hold",
+         "action": "init",
+         "date": "2026-10-22",
+         "target": 123.0
+        },
+        {
+         "firm": "Morgan Stanley",
+         "grade": "Equal-Weight",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-21",
+         "target": 128.0
+        },
+        {
+         "firm": "JP Morgan",
+         "grade": "Neutral",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-13",
+         "target": 130.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "ComEd Announces $155 Million in Customer Credits Under Illinois CEJA Framework",
+      "company": "Exelon Corporation",
+      "ticker": "EXC",
+      "country": "United States",
+      "profile": "Exelon Corporation is a Fortune 500 utility holding company headquartered in Chicago, Illinois, operating the largest electric parent utility in the U.S.",
+      "why_it_matters": "State legislative frameworks imposing mandatory customer credits can introduce earnings volatility for regulated utilities with substantial nuclear fleet exposure.",
+      "what_happened": {
+       "strategy": "The utility operated under state-mandated legislation designed to credit consumers when wholesale market dynamics create surplus nuclear revenues.",
+       "event": "ComEd announced that over $155 million will be returned to customers in 2027 under the framework established by Illinois' Climate and Equitable Jobs Act.",
+       "why": "The state law requires nuclear plants to share financial benefits with consumers when electricity market prices reach certain high thresholds."
+      },
+      "url": "https://finance.yahoo.com/energy/articles/comed-announces-155-million-credits-160000168.html",
+      "source": "Business Wire",
+      "image": null,
+      "published": "2026-12-01",
+      "related": [
+       "EXC"
+      ],
+      "link_verified": true,
+      "symbol": "EXC",
+      "growth": {
+       "w1": -0.54,
+       "y1": 2.8,
+       "y5": 22.56,
+       "as_of": "2026-12-02"
+      },
+      "facts": {
+       "name": "Exelon Corporation",
+       "currency": "USD",
+       "price": 46.27,
+       "market_cap": 47879495680,
+       "country": "United States",
+       "industry": "Utilities - Regulated Electric",
+       "website": "https://www.exeloncorp.com",
+       "logo": "https://www.google.com/s2/favicons?domain=exeloncorp.com&sz=128",
+       "exchange": "NasdaqGS",
+       "partial": false,
+       "consensus": {
+        "rating": "Hold",
+        "mean": 2.73,
+        "analysts": 17,
+        "target_mean": 48.06,
+        "upside": 3.9,
+        "breakdown": {
+         "buy": 4,
+         "hold": 17,
+         "sell": 1
+        }
+       },
+       "ratings_ticker": "EXC",
+       "ratings": [
+        {
+         "firm": "HSBC",
+         "grade": "Hold",
+         "rating": "hold",
+         "action": "init",
+         "date": "2026-10-22",
+         "target": 44.0
+        },
+        {
+         "firm": "Morgan Stanley",
+         "grade": "Equal-Weight",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-21",
+         "target": 49.0
+        },
+        {
+         "firm": "JP Morgan",
+         "grade": "Neutral",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-19",
+         "target": 46.0
+        }
+       ]
+      }
      }
-    ],
-    "stale": true
+    ]
    },
    "XLRE": {
     "name": "Real Estate",
-    "updated_at": "2026-12-01T05:10:34Z",
+    "updated_at": "2026-12-02T19:27:39Z",
     "items": [
      {
-      "headline": "Prologis Sells Lehigh Valley Warehouse for $163M to Data Center Developer",
+      "headline": "Prologis to Acquire SEGRO in £14.3 Billion Transaction",
       "company": "Prologis, Inc.",
       "ticker": "PLD",
       "country": "United States",
-      "profile": "Prologis is a US-headquartered logistics real estate company and the world's largest industrial REIT.",
-      "why_it_matters": "The sale highlights strong demand and premium valuations for industrial properties capable of conversion into high-power data center infrastructure, providing capital recycling opportunities for industrial REITs.",
+      "profile": "Prologis is the world's largest logistics real estate investment trust, specializing in high-barrier, high-growth markets, headquartered in the United States.",
+      "why_it_matters": "This massive cross-border transaction significantly reshapes the listed UK logistics real estate market and concentrates further market power in the hands of global giants.",
       "what_happened": {
-       "strategy": "Optimizing its global industrial portfolio by engaging in strategic asset sales and capital recycling.",
-       "event": "Prologis sold a 1 million-square-foot warehouse in Lehigh Valley to Fluidstack for $162.9 million.",
-       "why": "Fluidstack acquired the warehouse to convert the property into a 300-megawatt data center."
+       "strategy": "Prologis sought to expand its international footprint and consolidate its dominance in high-demand logistics real estate markets.",
+       "event": "Prologis agreed to acquire SEGRO in a £14.3 billion transaction, absorbing a major UK logistics landlord.",
+       "why": "The deal reflects a broader trend of US REITs aggressively targeting UK property owners to concentrate logistics assets."
       },
-      "url": "https://finance.yahoo.com/real-estate/articles/prologis-sells-lehigh-valley-warehouse-183455629.html",
-      "source": "CRE Daily",
-      "image": "https://media.zenfs.com/en/cre_daily_340/ff9ed3740f2d3afb0a0c08ee8731804a_up.jpg",
-      "published": "2026-11-27",
+      "url": "https://finance.yahoo.com/real-estate/articles/segro-lse-sgro-set-14-090648096.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/ac3685cab3ddda65bc8e9af259dd59ed.jpg",
+      "published": "2026-12-02",
       "related": [
-       "PLD"
+       "PLD",
+       "SGRO.L"
       ],
       "link_verified": true,
       "symbol": "PLD",
       "growth": {
-       "w1": 1.23,
-       "y1": -1.44,
-       "y5": -15.97,
-       "as_of": "2026-11-30"
+       "w1": 0.43,
+       "y1": -1.05,
+       "y5": -17.38,
+       "as_of": "2026-12-02"
       },
       "facts": {
        "name": "Prologis, Inc.",
        "currency": "USD",
-       "price": 126.68,
-       "market_cap": 123167285248,
+       "price": 127.58,
+       "market_cap": 124042330112,
        "country": "United States",
        "industry": "REIT - Industrial",
        "website": "https://www.prologis.com",
@@ -4089,11 +4000,11 @@
        "exchange": "NYSE",
        "partial": false,
        "consensus": {
-        "rating": "Buy",
-        "mean": 1.71,
+        "rating": null,
+        "mean": null,
         "analysts": 14,
         "target_mean": 152.07,
-        "upside": 20.0,
+        "upside": 19.2,
         "breakdown": {
          "buy": 14,
          "hold": 3,
@@ -4130,37 +4041,117 @@
       }
      },
      {
-      "headline": "Simon Property Group Pursues Eviction of Stanford Shopping Center Tenant Over $2M Unpaid Rent",
+      "headline": "EastGroup Properties Announces CEO Succession",
+      "company": "EastGroup Properties, Inc.",
+      "ticker": "EGP",
+      "country": "United States",
+      "profile": "EastGroup Properties is an equity real estate investment trust focused on industrial properties, primarily distribution facilities, headquartered in the United States.",
+      "why_it_matters": "Executive transitions at prominent industrial REITs are closely monitored by investors for potential shifts in leasing strategy, capital allocation, and portfolio growth.",
+      "what_happened": {
+       "strategy": "The company planned an orderly leadership transition to ensure long-term operational continuity for its industrial real estate portfolio.",
+       "event": "EastGroup Properties announced that President Reid Dunbar will succeed retiring CEO Marshall Loeb on June 30, 2027.",
+       "why": "The planned retirement of the long-standing CEO necessitated the appointment of the sitting president to the top executive role."
+      },
+      "url": "https://finance.yahoo.com/real-estate/articles/eastgroup-properties-names-ceo-184924877.html",
+      "source": "Bisnow",
+      "image": "https://media.zenfs.com/en/bisnow_994/80513f46c60d8055c6340b3f254f1d29.jpg",
+      "published": "2026-12-02",
+      "related": [
+       "EGP",
+       "PLD"
+      ],
+      "link_verified": true,
+      "symbol": "EGP",
+      "growth": {
+       "w1": -1.91,
+       "y1": 9.84,
+       "y5": -5.86,
+       "as_of": "2026-12-02"
+      },
+      "facts": {
+       "name": "EastGroup Properties, Inc.",
+       "currency": "USD",
+       "price": 197.11,
+       "market_cap": 10599520256,
+       "country": "United States",
+       "industry": "REIT - Industrial",
+       "website": "https://www.eastgroup.net",
+       "logo": "https://www.google.com/s2/favicons?domain=eastgroup.net&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 1.75,
+        "analysts": 20,
+        "target_mean": 224.6,
+        "upside": 13.9,
+        "breakdown": {
+         "buy": 15,
+         "hold": 5,
+         "sell": 0
+        }
+       },
+       "ratings_ticker": "EGP",
+       "ratings": [
+        {
+         "firm": "Wells Fargo",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-02",
+         "target": 236.0
+        },
+        {
+         "firm": "Truist Securities",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-30",
+         "target": 215.0
+        },
+        {
+         "firm": "JP Morgan",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-29",
+         "target": 220.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Simon Property Group Expands Desert Hills Premium Outlets",
       "company": "Simon Property Group, Inc.",
       "ticker": "SPG",
       "country": "United States",
-      "profile": "Simon Property Group is the largest retail real estate investment trust in the United States, operating premier shopping and mixed-use destinations.",
-      "why_it_matters": "The legal action signals ongoing tenant credit risks even within premier retail environments, demonstrating how major retail landlords aggressively safeguard rent collections.",
+      "profile": "Simon Property Group is a premier retail real estate investment trust engaged in ownership of shopping, dining, and mixed-use destinations, headquartered in the United States.",
+      "why_it_matters": "Expansion of high-performing outlet centers highlights ongoing resilience and reinvestment in premier physical retail assets despite broader e-commerce headwinds.",
       "what_happened": {
-       "strategy": "Enforcing lease obligations rigorously to protect contractual rental income and tenant performance across top-tier retail properties.",
-       "event": "Simon Property Group filed to evict tenant Zaytinya from the Stanford Shopping Center.",
-       "why": "The legal action follows nearly $2 million in alleged unpaid rent by the tenant."
+       "strategy": "Simon aims to enhance the value and consumer draw of its top-performing luxury retail and outlet destinations.",
+       "event": "Simon announced plans to expand Desert Hills Premium Outlets in the Coachella Valley with more than 20 new and expanded stores targeting a 2027 completion.",
+       "why": "High consumer demand for luxury outlet retail experiences drove the decision to expand the California-based destination."
       },
-      "url": "https://finance.yahoo.com/real-estate/articles/simon-pursues-zaytinya-eviction-over-184725598.html",
-      "source": "CRE Daily",
-      "image": "https://media.zenfs.com/en/cre_daily_340/273fbee45e168247519ea13071435a11_up.jpg",
-      "published": "2026-11-27",
+      "url": "https://finance.yahoo.com/real-estate/articles/simon-announces-expansion-desert-hills-160000986.html",
+      "source": "PR Newswire",
+      "image": "https://media.zenfs.com/en/prnewswire.com/e0e0ecaa7bdde3629cb82a6d18b23255.jpg",
+      "published": "2026-12-01",
       "related": [
        "SPG"
       ],
       "link_verified": true,
       "symbol": "SPG",
       "growth": {
-       "w1": 2.72,
-       "y1": 25.18,
-       "y5": 52.6,
-       "as_of": "2026-11-30"
+       "w1": -0.91,
+       "y1": 27.28,
+       "y5": 52.68,
+       "as_of": "2026-12-02"
       },
       "facts": {
        "name": "Simon Property Group, Inc.",
        "currency": "USD",
-       "price": 233.24,
-       "market_cap": 88289312768,
+       "price": 231.86,
+       "market_cap": 87766933504,
        "country": "United States",
        "industry": "REIT - Retail",
        "website": "https://www.simon.com",
@@ -4171,8 +4162,8 @@
         "rating": "Buy",
         "mean": 2.48,
         "analysts": 19,
-        "target_mean": 236.13,
-        "upside": 1.2,
+        "target_mean": 238.76,
+        "upside": 3.0,
         "breakdown": {
          "buy": 6,
          "hold": 15,
@@ -4209,115 +4200,107 @@
       }
      },
      {
-      "headline": "GO Residential REIT Board Chair Meyer Orbach Purchases Additional Units",
-      "company": "GO Residential Real Estate Investment Trust",
-      "ticker": "GO-U.TO",
-      "country": "Canada",
-      "profile": "GO Residential REIT is a Canadian real estate investment trust focused on acquiring and managing multi-family residential properties.",
-      "why_it_matters": "Insider buying by a board chair serves as a positive signal for equity investors regarding intrinsic asset value and management alignment.",
+      "headline": "Re-Leased Secures $120 Million Investment Led by FTV Capital",
+      "company": "Re-Leased",
+      "ticker": "N/A",
+      "country": "New Zealand",
+      "profile": "Re-Leased is an AI-powered commercial property management software platform operating globally, headquartered in New Zealand.",
+      "why_it_matters": "Significant venture funding into property technology highlights the sector's accelerating adoption of artificial intelligence to streamline commercial leasing and asset management.",
       "what_happened": {
-       "strategy": "Aligning executive leadership incentives directly with public unitholder interests through insider ownership.",
-       "event": "Board Chair Meyer Orbach announced additional unit purchases in GO Residential REIT.",
-       "why": "The Chair expanded his personal equity stake, reflecting internal confidence in the REIT's portfolio valuation and growth outlook."
+       "strategy": "Re-Leased sought growth capital to scale its technological capabilities and expand its commercial property software offerings.",
+       "event": "Re-Leased secured a $120 million investment led by FTV Capital to accelerate the development of its agentic AI platform.",
+       "why": "Growing demand for automation and efficiency in commercial property management attracted substantial institutional venture capital backing."
       },
-      "url": "https://finance.yahoo.com/real-estate/articles/residential-real-estate-investment-trust-201700810.html",
+      "url": "https://finance.yahoo.com/technology/ai/articles/leased-secures-120-million-investment-150000258.html",
       "source": "CNW Group",
-      "image": "https://media.zenfs.com/en/cnwgroup.com/4c951d9919e2c90fac686d442462fdd7.jpg",
-      "published": "2026-11-30",
+      "image": "https://media.zenfs.com/en/cnwgroup.com/d74cc08712ace0733ec9b2ba66472ed0.jpg",
+      "published": "2026-12-01",
+      "related": [],
+      "link_verified": true,
+      "symbol": null,
+      "growth": {},
+      "facts": {}
+     },
+     {
+      "headline": "JLL Reports Resilient Commercial Real Estate Debt Markets",
+      "company": "Jones Lang LaSalle Incorporated",
+      "ticker": "JLL",
+      "country": "United States",
+      "profile": "Jones Lang LaSalle is a global commercial real estate services and investment management firm headquartered in the United States.",
+      "why_it_matters": "Insights into liquidity and pricing adjustments provide critical guidance for real estate investors navigating valuation changes and financing constraints.",
+      "what_happened": {
+       "strategy": "JLL continuously monitors macroeconomic lending conditions to advise institutional clients on commercial property financing and transactions.",
+       "event": "JLL reported that commercial real estate debt markets remain healthy while investment-sales pricing adjusts gradually to higher borrowing costs.",
+       "why": "Strong credit conditions persist as investors adapt to the higher interest rate environment established over recent years."
+      },
+      "url": "https://finance.yahoo.com/real-estate/articles/commercial-real-estate-debt-markets-160100683.html",
+      "source": "PR Newswire",
+      "image": "https://media.zenfs.com/en/prnewswire.com/9fc8f9e4889239a4655cdb686e65644e.jpg",
+      "published": "2026-12-01",
       "related": [
-       "GO-U.TO"
+       "JLL"
       ],
       "link_verified": true,
-      "symbol": "GO-U.TO",
+      "symbol": "JLL",
       "growth": {
-       "w1": 10.14,
-       "y1": -31.16,
-       "y5": null,
-       "as_of": "2026-11-30"
+       "w1": -2.65,
+       "y1": 11.76,
+       "y5": 50.0,
+       "as_of": "2026-12-02"
       },
       "facts": {
-       "name": "GO Residential Real Estate Investment Trust",
+       "name": "Jones Lang LaSalle Incorporated",
        "currency": "USD",
-       "price": 7.6,
-       "market_cap": 323594048,
+       "price": 362.39,
+       "market_cap": 16553729024,
        "country": "United States",
-       "industry": "REIT - Residential",
-       "website": "https://www.investors.goresidentialreit.com/overview/default.aspx",
-       "logo": "https://www.google.com/s2/favicons?domain=investors.goresidentialreit.com&sz=128",
-       "exchange": "Toronto",
+       "industry": "Real Estate Services",
+       "website": "https://www.jll.com",
+       "logo": "https://www.google.com/s2/favicons?domain=jll.com&sz=128",
+       "exchange": "NYSE",
        "partial": false,
        "consensus": {
         "rating": "Buy",
-        "mean": 2.38,
-        "analysts": 8,
-        "target_mean": 11.09,
-        "upside": 46.0,
+        "mean": 1.83,
+        "analysts": 10,
+        "target_mean": 422.8,
+        "upside": 16.7,
         "breakdown": {
-         "buy": 3,
+         "buy": 8,
          "hold": 4,
-         "sell": 1
-        }
-       },
-       "ratings_ticker": "GO-U.TO",
-       "ratings": []
-      }
-     },
-     {
-      "headline": "Morguard REIT Declares December 2026 Distribution of $0.02 Per Unit",
-      "company": "Morguard Real Estate Investment Trust",
-      "ticker": "MRT-UN.TO",
-      "country": "Canada",
-      "profile": "Morguard REIT is a Canadian closed-end REIT owning a diversified portfolio of retail, office, and industrial assets.",
-      "why_it_matters": "Provides confirmation of payout stability for income-focused investors tracking cash flow continuity in Canadian commercial REITs.",
-      "what_happened": {
-       "strategy": "Providing regular monthly cash distributions generated from recurring asset management operations.",
-       "event": "Morguard REIT declared a December 2026 distribution of 2 cents per unit.",
-       "why": "The payout is scheduled for December 31, 2026, for unitholders of record as of December 15, 2026."
-      },
-      "url": "https://finance.yahoo.com/real-estate/articles/morguard-real-estate-investment-trust-150000454.html",
-      "source": "CNW Group",
-      "image": "https://s.yimg.com/lo/mysterio/api/87b9b03b9825000ffcb50fb6b67dbd0862e4fbe60bd6327826a181527bc76a2c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcnwgroup.com%2F86348f10e5e1d201f671103f3817af9d.png",
-      "published": "2026-11-30",
-      "related": [
-       "MRT-UN.TO"
-      ],
-      "link_verified": true,
-      "symbol": "MRT-UN.TO",
-      "growth": {
-       "w1": 0.68,
-       "y1": 23.7,
-       "y5": 38.35,
-       "as_of": "2026-11-27"
-      },
-      "facts": {
-       "name": "Morguard Real Estate Investment Trust",
-       "currency": "CAD",
-       "price": 7.41,
-       "market_cap": 501768672,
-       "country": "Canada",
-       "industry": "REIT - Diversified",
-       "website": "https://www.morguard.com",
-       "logo": "https://www.google.com/s2/favicons?domain=morguard.com&sz=128",
-       "exchange": "Toronto",
-       "partial": false,
-       "consensus": {
-        "rating": null,
-        "mean": null,
-        "analysts": 3,
-        "target_mean": 6.67,
-        "upside": -10.0,
-        "breakdown": {
-         "buy": 0,
-         "hold": 3,
          "sell": 0
         }
        },
-       "ratings_ticker": "MRT-UN.TO",
-       "ratings": []
+       "ratings_ticker": "JLL",
+       "ratings": [
+        {
+         "firm": "Keefe, Bruyette & Woods",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-09",
+         "target": 385.0
+        },
+        {
+         "firm": "Barclays",
+         "grade": "Equal-Weight",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-08-17",
+         "target": 401.0
+        },
+        {
+         "firm": "UBS",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-04-22",
+         "target": 445.0
+        }
+       ]
       }
      }
-    ],
-    "stale": true
+    ]
    }
   }
  },
@@ -4336,17 +4319,10 @@
    "gemini-flash-lite-latest"
   ],
   "errors": {
-   "gemini-3.8-flash": "no answer within 150s",
-   "gemini-3.7-flash": "no answer within 150s",
-   "gemini-3.6-flash": "no answer within 150s",
-   "gemini-3.5-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-   "gemini-2.5-flash": "404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest featu",
-   "gemini-flash-latest": "no answer within 150s",
-   "gemini-3-flash-preview": "no answer within 150s"
+   "gemini-3.8-flash": "no answer within 150s"
   },
   "ok_calls": {
-   "gemini-3.5-flash": 1,
-   "gemini-3-flash-preview": 8
+   "gemini-3.5-flash-lite": 5
   },
   "last_429": {},
   "probe": null,

@@ -31,8 +31,9 @@
    ]
   },
   "worldbank": {
-   "status": 200,
-   "found": 11
+   "error1": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=120)",
+   "error2": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=120)",
+   "error3": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=120)"
   }
  },
  "players": [
@@ -99,12 +100,12 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Apollo's Sløk warned that Fed's Warsh is about to make a major policy mistake reminiscent of Europe's 2011 playbook.",
+    "line": "Tesla's European vehicle sales rose in November, driven primarily by strong performance in France.",
     "links": [
      {
-      "title": "Fed's Warsh is 'about to make a big mistake' straight out of Europe's 2011 playbook, Apollo's Sløk warns",
-      "url": "https://finance.yahoo.com/economy/article/feds-warsh-is-about-to-make-a-big-mistake-straight-out-of-europes-2011-playbook-apollos-sl%C3%B8k-warns-183404688.html",
-      "publisher": "Yahoo Finance"
+      "title": "Tesla's November Europe Sales Rise as France Leads the Growth",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/teslas-november-europe-sales-rise-140600684.html",
+      "publisher": "Zacks"
      }
     ]
    }
@@ -172,17 +173,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Nvidia's role in the AI chip market sparked ongoing debate regarding US export strategies and potential fallout or retaliation risks involving China.",
+    "line": "DOJ subpoenas and investigations into Nvidia's chip diversions to China sent shares of Nvidia, Intel, and Sandisk lower.",
     "links": [
      {
-      "title": "Jensen Huang has argued chip sales to China will help the US. Not everyone agrees",
-      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-argued-chip-sales-011628966.html",
-      "publisher": "Associated Press"
+      "title": "Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-sinks-5-chip-stocks-154858700.html",
+      "publisher": "TIKR"
      },
      {
-      "title": "Nvidia Fallout Raises China Retaliation Risk. Here’s What to Monitor.",
-      "url": "https://finance.yahoo.com/m/ee1f68ae-af6b-3a02-90c7-0027ef46bd98/nvidia-fallout-raises-china.html",
-      "publisher": "Barrons.com"
+      "title": "NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-falls-3-doj-subpoenas-145812238.html",
+      "publisher": "24/7 Wall St."
      }
     ]
    }
@@ -250,8 +251,19 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Shell began water injection operations at its Vito field in the US Gulf of Mexico to enhance oil recovery.",
+    "links": [
+     {
+      "title": "Shell begins water injection at Vito field in US Gulf of Mexico",
+      "url": "https://finance.yahoo.com/news/shell-begins-water-injection-vito-124757399.html",
+      "publisher": "Offshore Technology"
+     },
+     {
+      "title": "Shell Unit Begins Water Injection Operations to Boost Oil Recovery at Vito Field in Gulf of Mexico",
+      "url": "https://finance.yahoo.com/energy/articles/shell-unit-begins-water-injection-144526781.html",
+      "publisher": "MT Newswires"
+     }
+    ]
    }
   },
   {
@@ -316,12 +328,12 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "An ex-trade chief warned that rushing a US trade deal could negatively impact Canada.",
+    "line": "Canada is taking US President Trump's threat of new tariffs seriously as officials prepare for potential trade disruptions.",
     "links": [
      {
-      "title": "Rushing US Trade Deal Could Hurt Canada, Ex-Trade Chief Warns",
-      "url": "https://finance.yahoo.com/economy/policy/articles/rushing-us-trade-deal-could-231413168.html",
-      "publisher": "Bloomberg"
+      "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says",
+      "url": "https://finance.yahoo.com/news/canada-taking-trumps-threat-tariffs-152613439.html",
+      "publisher": "Reuters"
      }
     ]
    }
@@ -389,15 +401,10 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "The US dollar held near a 21-month high as Asian foreign exchange weakened and rate hike persistence kept pressure on the yen.",
+    "line": "The US dollar strengthened against the yen on Federal Reserve interest-rate hike expectations as intervention concerns mounted.",
     "links": [
      {
-      "title": "Asia FX weakens with yen above 160; dollar steady as rate hike bets persist",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-weakens-yen-above-052119303.html",
-      "publisher": "Investing.com"
-     },
-     {
-      "title": "Dollar holds near 21-month high, yen faces rising intervention risk",
+      "title": "Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus",
       "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-holds-near-21-month-023637039.html",
       "publisher": "Reuters"
      }
@@ -467,12 +474,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "SemiAnalysis flagged order cancellations and freezes for TSMC following a new US rule targeting Chinese chip designers.",
+    "line": "Increased Washington scrutiny and DOJ probes into chip smuggling pulled down US semiconductor stocks including Nvidia, Intel, and AMD.",
     "links": [
      {
-      "title": "Warning for TSMC: SemiAnalysis Sees “Order Cancellations and Freezes” After a US Rule on Chinese Chip Designers",
-      "url": "https://finance.yahoo.com/technology/articles/warning-tsmc-semianalysis-sees-order-030801482.html",
-      "publisher": "TIKR"
+      "title": "NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-falls-3-doj-subpoenas-145812238.html",
+      "publisher": "24/7 Wall St."
+     },
+     {
+      "title": "Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-after-a-2-trillion-rebound-as-washington-scrutiny-builds-alphacheck-144328031.html",
+      "publisher": "Yahoo Finance"
      }
     ]
    }
@@ -537,8 +549,14 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "The Bank of England flagged mounting financial stability risks associated with a surge in borrowing for artificial intelligence investments.",
+    "links": [
+     {
+      "title": "Bank of England sees growing financial risks as AI borrowing surges",
+      "url": "https://finance.yahoo.com/economy/policy/articles/bank-england-sees-growing-financial-153906001.html",
+      "publisher": "Reuters"
+     }
+    ]
    }
   },
   {
@@ -604,8 +622,14 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Honda redirected its electric vehicle growth plans to India after scrapping its expansion strategy in the US.",
+    "links": [
+     {
+      "title": "Honda turns to India for EV growth after scrapping US plans",
+      "url": "https://finance.yahoo.com/technology/articles/honda-turns-india-ev-growth-163041159.html",
+      "publisher": "Reuters"
+     }
+    ]
    }
   },
   {
@@ -672,12 +696,12 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Oil futures settled mixed as traders assessed OPEC+ decisions and supply outlooks affecting energy markets.",
+    "line": "Brent crude climbed above $95 as US oil major ExxonMobil prepared to boost upstream production amid OPEC decisions.",
     "links": [
      {
-      "title": "Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook",
-      "url": "https://finance.yahoo.com/m/7e5a147d-cb4d-3fb5-bf26-fd6cfd3fe9d7/oil-settles-mixed-as-traders.html",
-      "publisher": "The Wall Street Journal"
+      "title": "Oil Market Midweek Wrap: Brent Rises Above $95, OPEC Delays 2027 Production Numbers, ExxonMobil To Boost Upstream Production",
+      "url": "https://finance.yahoo.com/energy/articles/oil-market-midweek-wrap-brent-073315583.html",
+      "publisher": "Stocktwits"
      }
     ]
    }
@@ -744,8 +768,14 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "SpaceX stock dropped as Ukrainian organizations challenged Elon Musk's Starlink deal with the Federal Communications Commission.",
+    "links": [
+     {
+      "title": "SpaceX Stock Falls as Ukraine Groups Challenge Musk's Starlink Deal With the FCC",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stock-falls-ukraine-groups-120905993.html",
+      "publisher": "GuruFocus.com"
+     }
+    ]
    }
   }
  ],
@@ -769,17 +799,12 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "US equity indexes rose as communication services and technology boosted the AI trade, while Treasury yields climbed amid economic data and policy developments.",
+   "line": "Trump targeted 14 trading partners with new tariffs, presenting economic challenges that Wall Street may find difficult to overcome.",
    "links": [
     {
-     "title": "Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-communication-221403740.html",
-     "publisher": "MT Newswires"
-    },
-    {
-     "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
-     "url": "https://finance.yahoo.com/m/25498860-9cc0-3228-b7c7-fbf43edc163f/u.s.-treasury-yields-rise-on.html",
-     "publisher": "The Wall Street Journal"
+     "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks.",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-just-targeted-14-trading-163607959.html",
+     "publisher": "24/7 Wall St."
     }
    ]
   }
@@ -796,20 +821,15 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-11-28T05:31:51Z",
- "week_updated_at": "2026-12-02T05:46:11Z",
- "generated_at": "2026-12-02T05:46:11Z",
+ "week_updated_at": "2026-12-02T19:40:05Z",
+ "generated_at": "2026-12-02T19:40:05Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.5-flash-lite": 1
+   "gemini-3.6-flash": 1
   },
   "errors": {
    "gemini-3.8-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-   "gemini-3.7-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-   "gemini-3.6-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-   "gemini-3.5-flash": "no answer within 150s",
-   "gemini-2.5-flash": "404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest featu",
-   "gemini-flash-latest": "no answer within 150s",
-   "gemini-3-flash-preview": "no answer within 150s"
+   "gemini-3.7-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   }
  },
  "raw": {
