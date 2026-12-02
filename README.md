@@ -62,6 +62,13 @@ builds the day's data; the other sees it's done and skips.
 - **News queries** must be short names ("China", "ECB", "OPEC"): Yahoo's news search matches names, not phrases. Avoid leaders' names, which go stale.
 - **Force a rebuild:** put `[geo]` in a code commit message (all profiles) or `[geo:cn,jp]` (only those).
 
+## When Gemini is overloaded
+
+Some mornings Google's Gemini servers are overloaded (models answer "busy" or hang). Three safeguards keep the stories complete:
+- After a model **hangs**, the run switches straight to a fast "lite" model instead of waiting on other big models.
+- Sectors are processed **least recently refreshed first**, so if time runs out it isn't always the same sectors that miss out.
+- **Catch-up:** if any sector missed the morning refresh, the next run between 08:00 and 22:00 Madrid (GitHub's own late schedule runs land around midday) refreshes just those sectors, at most once every 3 hours. Code-push test runs also repair stale sectors.
+
 ## If Gemini changes
 
 **Model names change.** By default the script lists your available models (`GET /v1beta/models`) and picks the newest stable `gemini-<version>-flash` model (no `-preview`, `-exp` or `-lite`). If that model is out of free quota (429), retired (404) or doesn't answer within 150 s (`GEMINI_TIMEOUT`; a model that already answered gets one retry), it is skipped for the rest of the run. The script then falls back to the next stable flash, `gemini-flash-latest`, the preview flash models, and finally the flash-lite models.

@@ -114,6 +114,26 @@ def current_slot(prev: dict) -> tuple[bool, str]:
     return False, f"Madrid time {m:%H:%M} is not a refresh slot"
 
 
+CATCHUP_HOURS = (8, 22)        # Madrid hours in which a catch-up run may happen
+CATCHUP_GAP_HOURS = 3          # at most one catch-up attempt per 3 hours
+
+
+def catchup_due(prev: dict) -> set[str]:
+    """Sectors whose stories missed today's morning refresh (e.g. Gemini outage).
+    Late GitHub schedule runs (which land around midday) refresh just these."""
+    m = now_utc().astimezone(MADRID)
+    if not (CATCHUP_HOURS[0] <= m.hour < CATCHUP_HOURS[1]) or not prev.get("generated_at"):
+        return set()
+    built = dt.datetime.fromisoformat(prev["generated_at"].replace("Z", "+00:00")).astimezone(MADRID)
+    if built.date() != m.date():
+        return set()                       # today's main refresh hasn't happened: not a catch-up
+    last = prev.get("catchup_at")
+    if last and now_utc() - dt.datetime.fromisoformat(last.replace("Z", "+00:00")) < dt.timedelta(hours=CATCHUP_GAP_HOURS):
+        return set()
+    secs = (prev.get("stories") or {}).get("sectors") or {}
+    return {e for e, _ in SECTORS if e not in secs or secs[e].get("stale")}
+
+
 # --------------------------------------------------------------------------
 # Prices (yfinance -> Yahoo chart API -> Stooq)
 # --------------------------------------------------------------------------
@@ -316,11 +336,16 @@ class Gemini:
             ordered = ["gemini-flash-latest", "gemini-2.5-flash"]
         return list(dict.fromkeys(ordered))
 
-    def _next_model(self, why: str) -> bool:
-        """Mark the current model unusable for the rest of this run and move on."""
+    def _next_model(self, why: str, prefer_fast: bool = False) -> bool:
+        """Mark the current model unusable for the rest of this run and move on.
+        prefer_fast: after a hang, jump straight to a 'lite' model, which keeps
+        answering in seconds when Google is overloaded, instead of waiting on
+        other big models that are probably jammed too."""
         self.errors[self.model] = why[:300]
         log.warning("model %s unusable: %s", self.model, why[:300])
         rest = [m for m in self.candidates if m not in self.errors]
+        if prefer_fast:
+            rest = [m for m in rest if "lite" in m] + [m for m in rest if "lite" not in m]
         if rest:
             self.model = rest[0]
             log.info("switching to %s", self.model)
@@ -357,7 +382,7 @@ class Gemini:
                 if self.ok.get(self.model) and self.timeouts[self.model] < 2:
                     log.info("%s slow (timeout), retrying once", self.model)
                     continue
-                if self._next_model(f"no answer within {self.timeout:.0f}s"):
+                if self._next_model(f"no answer within {self.timeout:.0f}s", prefer_fast=True):
                     attempts = 0
                     continue
                 raise GeminiError("every model timed out")
@@ -1119,6 +1144,46 @@ def load_prev() -> dict:
         return {}
 
 
+def run_catchup(prev: dict, sectors: set[str]) -> int:
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        return 0
+    gem = Gemini(key, os.environ.get("GEMINI_MODEL") or None, float(os.environ.get("GEMINI_MIN_INTERVAL", "12")))
+    today = now_utc().astimezone(MADRID).strftime("%A %d %B %Y")
+    out = {**prev, "catchup_at": iso(now_utc())}
+    secs = dict((prev.get("stories") or {}).get("sectors") or {})
+    fresh, failed = {}, []
+    for etf, sector in SECTORS:
+        if etf not in sectors:
+            continue
+        if out_of_time(8 * 60):
+            failed.append(sector)
+            continue
+        try:
+            items = sector_stories(gem, etf, sector, today)
+            if not items:
+                raise GeminiError("no usable stories returned")
+            fresh[etf] = {"name": sector, "updated_at": iso(now_utc()), "items": items}
+        except Exception as e:  # noqa: BLE001
+            log.error("catch-up %s failed: %s", etf, e)
+            failed.append(sector)
+    try:
+        enrich_stories(fresh)
+    except Exception:  # noqa: BLE001
+        log.exception("enrich failed")
+    secs.update(fresh)
+    out["stories"] = {**(prev.get("stories") or {}), "sectors": {e: secs[e] for e, _ in SECTORS if e in secs}}
+    if fresh:
+        out["stories"]["updated_at"] = iso(now_utc())
+    out["notices"] = [n for n in (prev.get("notices") or []) if not n.startswith("Stories not refreshed")]
+    if failed:
+        out["notices"].append("Stories not refreshed for: " + ", ".join(failed) +
+                              " (showing previous stories where available).")
+    log.info("catch-up: refreshed %s; still missing %s", sorted(fresh), failed or "none")
+    DATA_PATH.write_text(json.dumps(out, ensure_ascii=False, indent=1, default=str))
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true", help="run regardless of Madrid time")
@@ -1129,10 +1194,18 @@ def main() -> int:
 
     prev = load_prev()
     due, why = current_slot(prev)
+    catchup: set[str] = set()
     if not force and not due:
-        log.info("Skipping: %s", why)
-        return 0
-    log.info("Building (%s)", "forced" if force else why)
+        catchup = catchup_due(prev)
+        if not catchup:
+            log.info("Skipping: %s", why)
+            return 0
+        log.info("Catch-up run for sectors that missed the morning refresh: %s", ", ".join(sorted(catchup)))
+    else:
+        log.info("Building (%s)", "forced" if force else why)
+
+    if catchup:
+        return run_catchup(prev, catchup)
 
     t0 = now_utc()
     today = t0.astimezone(MADRID).strftime("%A %d %B %Y")
@@ -1183,11 +1256,15 @@ def main() -> int:
     if gem and not args.skip_stories:
         only = args.sectors or os.environ.get("STORY_SECTORS", "")
         want = {x.strip() for x in only.upper().split(",") if x.strip()} or None
-        if want:
+        if want:   # a limited (test) run also repairs any sectors that are currently stale
+            want |= {e for e, s_ in ((prev.get("stories") or {}).get("sectors") or {}).items() if s_.get("stale")}
             log.info("stories limited to %s", ", ".join(sorted(want)))
         prev_secs = (prev.get("stories") or {}).get("sectors") or {}
         sectors_out, fresh, failed = {}, {}, []
-        for etf, sector in SECTORS:
+        # Least recently refreshed sectors first, so if Gemini is slow and time runs
+        # out it isn't always the same sectors at the end of the list that miss out.
+        order = sorted(SECTORS, key=lambda es: (prev_secs.get(es[0]) or {}).get("updated_at") or "")
+        for etf, sector in order:
             if want and etf not in want:
                 if etf in prev_secs:
                     sectors_out[etf] = prev_secs[etf]
