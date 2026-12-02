@@ -1,314 +1,237 @@
 {
- "generated_at": "2026-12-01T05:01:19Z",
- "notices": [],
- "model": "gemini-3.6-flash",
+ "generated_at": "2026-12-02T05:01:09Z",
+ "notices": [
+  "Stories not refreshed for: Energy, Utilities, Real Estate (showing previous stories where available)."
+ ],
+ "model": "gemini-3.5-flash-lite",
  "market": {
   "rows": [
    {
     "ticker": "SPY",
     "name": "S&P 500",
     "is_index": true,
-    "last": 732.92,
-    "day": 0.63,
-    "week": 1.47,
-    "month": -3.02,
-    "ytd": 7.48,
-    "y1": 7.25,
-    "y5": 60.88,
-    "as_of": "2026-11-30"
+    "last": 739.05,
+    "day": 0.84,
+    "week": 2.82,
+    "month": -2.21,
+    "ytd": 8.38,
+    "y1": 8.64,
+    "y5": 64.05,
+    "as_of": "2026-12-01"
    },
    {
     "ticker": "XLK",
     "name": "Information Technology",
     "is_index": false,
-    "last": 161.85,
-    "day": 1.06,
-    "week": -0.33,
-    "month": -9.84,
-    "ytd": 12.42,
-    "y1": 13.09,
-    "y5": 91.86,
-    "as_of": "2026-11-30"
+    "last": 165.54,
+    "day": 2.28,
+    "week": 5.38,
+    "month": -7.78,
+    "ytd": 14.98,
+    "y1": 15.62,
+    "y5": 98.95,
+    "as_of": "2026-12-01"
    },
    {
     "ticker": "XLC",
     "name": "Communication Services",
     "is_index": false,
-    "last": 109.26,
-    "day": 1.66,
-    "week": 5.46,
-    "month": 9.37,
-    "ytd": -7.19,
-    "y1": -5.31,
-    "y5": 44.96,
-    "as_of": "2026-11-30"
+    "last": 110.89,
+    "day": 1.49,
+    "week": 6.17,
+    "month": 11.0,
+    "ytd": -5.8,
+    "y1": -3.45,
+    "y5": 50.6,
+    "as_of": "2026-12-01"
    },
    {
     "ticker": "XLY",
     "name": "Consumer Discretionary",
     "is_index": false,
-    "last": 120.29,
-    "day": 0.27,
-    "week": 2.87,
-    "month": 4.26,
-    "ytd": 0.74,
-    "y1": 1.74,
-    "y5": 17.68,
-    "as_of": "2026-11-30"
+    "last": 121.41,
+    "day": 0.93,
+    "week": 3.13,
+    "month": 5.23,
+    "ytd": 1.67,
+    "y1": 2.63,
+    "y5": 20.96,
+    "as_of": "2026-12-01"
    },
    {
     "ticker": "XLP",
     "name": "Consumer Staples",
     "is_index": false,
-    "last": 91.21,
-    "day": -1.59,
-    "week": 0.92,
-    "month": 2.0,
-    "ytd": 17.42,
-    "y1": 14.92,
-    "y5": 29.76,
-    "as_of": "2026-11-30"
+    "last": 90.52,
+    "day": -0.76,
+    "week": -1.48,
+    "month": 1.23,
+    "ytd": 16.53,
+    "y1": 14.16,
+    "y5": 29.41,
+    "as_of": "2026-12-01"
    },
    {
     "ticker": "XLF",
     "name": "Financials",
     "is_index": false,
-    "last": 56.87,
-    "day": -0.51,
-    "week": 2.19,
-    "month": 0.64,
-    "ytd": 3.83,
-    "y1": 6.64,
-    "y5": 49.82,
-    "as_of": "2026-11-30"
+    "last": 56.84,
+    "day": -0.05,
+    "week": 1.3,
+    "month": 0.58,
+    "ytd": 3.78,
+    "y1": 7.47,
+    "y5": 51.41,
+    "as_of": "2026-12-01"
    },
    {
     "ticker": "XLV",
     "name": "Health Care",
     "is_index": false,
-    "last": 183.3,
-    "day": -0.49,
-    "week": 2.16,
-    "month": -0.85,
-    "ytd": 18.41,
-    "y1": 16.27,
-    "y5": 41.29,
-    "as_of": "2026-11-30"
+    "last": 180.79,
+    "day": -1.37,
+    "week": -2.13,
+    "month": -2.21,
+    "ytd": 16.79,
+    "y1": 16.42,
+    "y5": 39.61,
+    "as_of": "2026-12-01"
    },
    {
     "ticker": "XLI",
     "name": "Industrials",
     "is_index": false,
-    "last": 166.95,
-    "day": 0.84,
-    "week": 2.76,
-    "month": -0.27,
-    "ytd": 7.63,
-    "y1": 8.63,
-    "y5": 65.67,
-    "as_of": "2026-11-30"
+    "last": 170.02,
+    "day": 1.84,
+    "week": 5.2,
+    "month": 1.57,
+    "ytd": 9.61,
+    "y1": 12.27,
+    "y5": 71.1,
+    "as_of": "2026-12-01"
    },
    {
     "ticker": "XLB",
     "name": "Materials",
     "is_index": false,
-    "last": 51.84,
-    "day": -0.59,
-    "week": 3.89,
-    "month": -1.71,
-    "ytd": 14.31,
-    "y1": 15.97,
-    "y5": 22.48,
-    "as_of": "2026-11-30"
+    "last": 51.7,
+    "day": -0.27,
+    "week": 3.05,
+    "month": -1.97,
+    "ytd": 14.0,
+    "y1": 15.95,
+    "y5": 23.4,
+    "as_of": "2026-12-01"
    },
    {
     "ticker": "XLE",
     "name": "Energy",
     "is_index": false,
-    "last": 62.22,
-    "day": 0.89,
-    "week": 3.93,
-    "month": -11.14,
-    "ytd": 39.16,
-    "y1": 37.58,
-    "y5": 127.95,
-    "as_of": "2026-11-30"
+    "last": 63.09,
+    "day": 1.4,
+    "week": 4.37,
+    "month": -9.9,
+    "ytd": 41.11,
+    "y1": 38.17,
+    "y5": 133.62,
+    "as_of": "2026-12-01"
    },
    {
     "ticker": "XLU",
     "name": "Utilities",
     "is_index": false,
-    "last": 43.56,
-    "day": -0.39,
-    "week": 0.55,
-    "month": 0.3,
-    "ytd": 2.04,
-    "y1": -3.87,
-    "y5": 32.46,
-    "as_of": "2026-11-30"
+    "last": 43.89,
+    "day": 0.76,
+    "week": 1.13,
+    "month": 1.06,
+    "ytd": 2.81,
+    "y1": -0.82,
+    "y5": 33.22,
+    "as_of": "2026-12-01"
    },
    {
     "ticker": "XLRE",
     "name": "Real Estate",
     "is_index": false,
-    "last": 43.69,
-    "day": -1.02,
-    "week": 1.84,
-    "month": 1.2,
-    "ytd": 8.28,
-    "y1": 4.85,
-    "y5": -7.81,
-    "as_of": "2026-11-30"
+    "last": 43.56,
+    "day": -0.3,
+    "week": 0.23,
+    "month": 0.9,
+    "ytd": 7.96,
+    "y1": 6.01,
+    "y5": -6.86,
+    "as_of": "2026-12-01"
    }
   ],
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "intraday": false,
-  "as_of_label": "Close Mon 30 Nov 2026",
+  "as_of_label": "Close Tue 01 Dec 2026",
   "missing": [],
-  "updated_at": "2026-12-01T05:01:22Z"
+  "updated_at": "2026-12-02T05:01:14Z"
  },
  "recap": {
-  "text": "The S&P 500 (SPY) rose +0.63% on Monday (+1.47% for the week) to close out a volatile November in which the benchmark index lost -3.02%. Gains were led by Communication Services (+1.66%) and Information Technology (+1.06%) as investors rotated back into mega-cap AI leaders like Alphabet, while crude oil price bounces supported Energy (+0.89%). Conversely, defensive and rate-sensitive sectors lagged behind, with Consumer Staples (-1.59%) and Real Estate (-1.02%) posting the largest daily declines.",
-  "updated_at": "2026-12-01T05:03:21Z"
+  "text": "The S&P 500 (SPY) gained +0.84% (+2.82% week) on Tuesday, rebounding strongly to start December after putting a difficult November behind it. Growth and cyclical sectors led the charge, with Information Technology (+2.28%) and Industrials (+1.84%) advancing on renewed enthusiasm for AI infrastructure names and market bottom-seeking. Energy (+1.40%) also surged as crude oil prices spiked following shipping attacks in the Strait of Hormuz, while defensive sectors like Health Care (-1.37%) and Consumer Staples (-0.76%) lagged in the risk-on move.",
+  "updated_at": "2026-12-02T05:12:52Z"
  },
  "reasons": {
-  "updated_at": "2026-12-01T05:03:21Z",
+  "updated_at": "2026-12-02T05:12:52Z",
   "items": {
-   "SPY": "SPY gained +0.63% on Monday (+1.47% for the week) as a rally in AI mega-caps lifted Wall Street to cap off a volatile November (-3.02%). Investors returned to growth equities despite lingering macro uncertainties and rate pressures.",
-   "XLK": "XLK advanced +1.06% on Monday as chip equipment makers like Applied Materials (+3.49%) and broad AI enthusiasm drove a rebound, helping offset a sharp -9.84% monthly decline.",
-   "XLC": "XLC topped the sector leaderboards with a +1.66% gain on Monday (+5.46% for the week), propelled by Alphabet's 7.35% jump as traders rotated heavily back into communication mega-caps.",
-   "XLY": "XLY rose +0.27% on Monday (+2.87% for the week), benefiting from general market momentum and consumer spending exposure, though earnings pressuring homebuilders muted larger gains.",
-   "XLP": "XLP dropped -1.59% on Monday as market sentiment shifted toward high-beta growth stocks, triggering a rotation out of defensive consumer staples.",
-   "XLF": "XLF fell -0.51% on Monday as financial stocks faced headwinds from persistent Treasury yield pressures, though the sector held a +2.19% gain for the week.",
-   "XLV": "XLV slipped -0.49% on Monday as risk appetite favored tech over defensive healthcare, despite holding strong YTD returns (+18.41%).",
-   "XLI": "XLI gained +0.84% on Monday (+2.76% for the week), supported by sector-wide demand for AI infrastructure, data center equipment orders, and broad industrial production.",
-   "XLB": "XLB dropped -0.59% on Monday following a strong weekly run (+3.89%), influenced by commodity price adjustments and battery material supply chain headlines.",
-   "XLE": "XLE jumped +0.89% on Monday (+3.93% for the week) as crude oil prices rebounded after OPEC+ delayed establishing 2027 output targets amid ongoing Middle East tensions.",
-   "XLU": "XLU fell -0.39% on Monday as risk-on market rotation diminished demand for defensive, rate-sensitive utility plays.",
-   "XLRE": "XLRE declined -1.02% on Monday as sensitivity to interest rates and pressure on long-term Treasury yields dragged real estate equities lower."
+   "SPY": "The S&P 500 rose +0.84% (+2.82% week) as stocks roared back to kick off December, recovering from November's selloff behind strong gains in tech, industrials, and energy.",
+   "XLK": "Information Technology surged +2.28% (+5.38% week) as buyers returned to AI infrastructure and semiconductor names like Nvidia and Marvell Technology.",
+   "XLC": "Communication Services advanced +1.49% (+6.17% week) alongside broader growth equity momentum and positive sentiment in media and interactive software stocks.",
+   "XLY": "Consumer Discretionary rose +0.93% (+3.13% week) supported by general market risk-on sentiment and strength across consumer growth equities.",
+   "XLP": "Consumer Staples fell -0.76% (-1.48% week) as investors rotated out of defensive non-cyclical holdings and into high-beta growth sectors.",
+   "XLF": "Financials dipped -0.05% (+1.30% week), ending nearly flat as treasury yield moves and broader sector rotation kept bank shares subdued.",
+   "XLV": "Health Care sank -1.37% (-2.13% week) as the worst-performing sector of the day, reflecting capital outflows from defensive healthcare names into cyclical growth assets.",
+   "XLI": "Industrials jumped +1.84% (+5.20% week) on broad cyclical buying and strength in manufacturing and commercial supply chain equities.",
+   "XLB": "Materials slipped -0.27% (+3.05% week) as commodity cost pressures and supply chain reset risks weighed slightly on basic material stocks.",
+   "XLE": "Energy surged +1.40% (+4.37% week) as crude oil prices soared on global supply disruption fears following Iranian attacks on tankers in the Strait of Hormuz.",
+   "XLU": "Utilities gained +0.76% (+1.13% week), advancing modestly as power and energy grid demand offset general rotation away from traditional defensive yield plays.",
+   "XLRE": "Real Estate fell -0.30% (+0.23% week) as rate-sensitive property trusts lagged during the market-wide shift toward higher-growth equities."
   }
  },
  "stories": {
-  "updated_at": "2026-12-01T05:11:48Z",
+  "updated_at": "2026-12-02T05:29:51Z",
   "sectors": {
    "XLK": {
     "name": "Information Technology",
-    "updated_at": "2026-12-01T05:03:51Z",
+    "updated_at": "2026-12-02T05:18:53Z",
     "items": [
      {
-      "headline": "TSMC Faces Order Cancellations and Freezes Following New US Rule on Chinese Designers",
-      "company": "Taiwan Semiconductor Manufacturing Company Limited",
-      "ticker": "2330.TW",
-      "country": "Taiwan",
-      "profile": "Taiwan Semiconductor Manufacturing Company is the world's largest dedicated semiconductor foundry, headquartered in Hsinchu, Taiwan.",
-      "why_it_matters": "The immediate order freezes highlight rising regulatory risks for major foundries, directly impacting wafer demand from Chinese clients and threatening global chip supply chain stability.",
-      "what_happened": {
-       "strategy": "TSMC manufactures advanced semiconductors for global fabless clients while maintaining compliance with international export regulations.",
-       "event": "SemiAnalysis reported that a Nov. 19 US rule on Chinese chip designers is already triggering order cancellations and freezes at TSMC.",
-       "why": "New US trade regulations restrict dealings with Chinese chip design firms, blocking TSMC from fulfilling certain existing orders."
-      },
-      "url": "https://finance.yahoo.com/technology/articles/warning-tsmc-semianalysis-sees-order-030801482.html",
-      "source": "TIKR",
-      "image": "https://media.zenfs.com/en/tikr_258/fafa3c989f1875e372ba170f48968a31",
-      "published": "2026-12-01",
-      "related": [
-       "TSM",
-       "BABA",
-       "NVDA",
-       "005930.KS"
-      ],
-      "link_verified": true,
-      "symbol": "2330.TW",
-      "growth": {
-       "w1": 3.59,
-       "y1": 63.83,
-       "y5": 285.0,
-       "as_of": "2026-12-01"
-      },
-      "facts": {
-       "name": "Taiwan Semiconductor Manufacturing Company Limited",
-       "currency": "TWD",
-       "price": 2310.0,
-       "market_cap": 59903766953984,
-       "country": "Taiwan",
-       "industry": "Semiconductors",
-       "website": "https://www.tsmc.com",
-       "logo": "https://www.google.com/s2/favicons?domain=tsmc.com&sz=128",
-       "exchange": "Taiwan",
-       "partial": false,
-       "consensus": {
-        "rating": "Strong Buy",
-        "mean": 1.31,
-        "analysts": 35,
-        "target_mean": 3417.0,
-        "upside": 47.9,
-        "breakdown": {
-         "buy": 35,
-         "hold": 1,
-         "sell": 0
-        }
-       },
-       "ratings_ticker": "TSM",
-       "ratings": [
-        {
-         "firm": "Bernstein",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-04",
-         "target": 600.0
-        },
-        {
-         "firm": "Barclays",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-16",
-         "target": 670.0
-        },
-        {
-         "firm": "DA Davidson",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-16",
-         "target": 500.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Nvidia GPU Rental Rates Drop 30% to 40%, Signaling Demand Risk",
-      "company": "Nvidia Corporation",
+      "headline": "Chinese Tech Giants Shift Budgets From Nvidia to Domestic Chips",
+      "company": "Nvidia",
       "ticker": "NVDA",
-      "country": "United States",
-      "profile": "Nvidia Corporation is a Santa Clara, California-based semiconductor leader specializing in AI graphics processing units and data center acceleration.",
-      "why_it_matters": "Deteriorating GPU rental pricing could weaken cloud provider purchasing power and slow re-order momentum for Nvidia's high-margin server hardware.",
+      "country": "USA",
+      "profile": "Nvidia is the world's leading designer of graphics processing units (GPUs) and AI-accelerating hardware and software.",
+      "why_it_matters": "This represents a material loss of future revenue from the world's second-largest economy and signals a permanent shift toward domestic semiconductor self-sufficiency in China.",
       "what_happened": {
-       "strategy": "Nvidia supplies advanced server GPUs to cloud providers, keeping gross margins above 70% amid high demand for AI infrastructure.",
-       "event": "Multiyear rental prices for Nvidia's advanced server chips dropped 30% to 40% within weeks, prompting warnings of reduced future chip orders.",
-       "why": "A rapid drop in secondary market server rental rates suggests potential capacity oversupply or cooling short-term AI compute lease demand."
+       "strategy": "Nvidia has dominated the AI chip market globally while navigating increasingly stringent U.S. export controls on high-end silicon to China.",
+       "event": "Tencent, Alibaba, and ByteDance are redirecting 2027 budgets to domestic alternatives as CEO Jensen Huang testifies before Congress regarding potential export control violations.",
+       "why": "The shift is driven by new U.S. restrictions and allegations that Nvidia overlooked warning signs of chip smuggling to China."
       },
-      "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-sees-more-pain-030715705.html",
-      "source": "Benzinga",
-      "image": "https://media.zenfs.com/en/Benzinga/df84f45df8fc535b1b1960be11121072.jpg",
-      "published": "2026-12-01",
+      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html",
+      "source": "Reuters",
+      "image": "https://media.zenfs.com/en/reuters.com/c44cd5e1d9533fda3ab9bd7622dc6991.jpg_up.jpg",
+      "published": "2026-12-02",
       "related": [
-       "NVDA"
+       "NVDA",
+       "0700.HK",
+       "BABA",
+       "2513.HK"
       ],
       "link_verified": true,
       "symbol": "NVDA",
       "growth": {
-       "w1": -7.57,
-       "y1": -13.81,
-       "y5": 366.86,
-       "as_of": "2026-11-30"
+       "w1": 0.83,
+       "y1": -12.92,
+       "y5": 398.39,
+       "as_of": "2026-12-01"
       },
       "facts": {
        "name": "NVIDIA Corporation",
        "currency": "USD",
-       "price": 152.55,
-       "market_cap": 3683624943616,
+       "price": 156.67,
+       "market_cap": 3783110426624,
        "country": "United States",
        "industry": "Semiconductors",
        "website": "https://www.nvidia.com",
@@ -318,9 +241,9 @@
        "consensus": {
         "rating": "Buy",
         "mean": 1.67,
-        "analysts": 59,
-        "target_mean": 242.26,
-        "upside": 58.8,
+        "analysts": 58,
+        "target_mean": 239.11,
+        "upside": 52.6,
         "breakdown": {
          "buy": 49,
          "hold": 12,
@@ -357,200 +280,120 @@
       }
      },
      {
-      "headline": "SK Hynix Doubles Share Buyback and Plans First US Memory Plant",
-      "company": "SK Hynix Inc.",
-      "ticker": "000660.KS",
-      "country": "South Korea",
-      "profile": "SK Hynix Inc. is a South Korea-based semiconductor company and leading global producer of DRAM and NAND memory chips.",
-      "why_it_matters": "The capital expansion enhances SK Hynix's position in advanced memory supply chains, aligning with US semiconductor manufacturing incentives while rewarding shareholders.",
+      "headline": "Micron Authorizes $35 Billion Buyback and $250 Billion U.S. Investment",
+      "company": "Micron Technology",
+      "ticker": "MU",
+      "country": "USA",
+      "profile": "Micron is a global leader in memory and storage solutions, specializing in DRAM and NAND technologies for data centers and consumer electronics.",
+      "why_it_matters": "The massive scale of the investment and buyback underscores the long-term growth conviction in the memory sector, despite current analyst splits on near-term demand.",
       "what_happened": {
-       "strategy": "SK Hynix aims to expand memory production capacity internationally while delivering increased capital returns to shareholders.",
-       "event": "SK Hynix announced a plan to double its share buyback program and build its first US memory fab on an Intel site.",
-       "why": "The memory maker is expanding its manufacturing footprint into the US market while utilizing cash flow to enhance equity returns."
+       "strategy": "The company aims to lead the AI memory market while balancing capital expenditures for domestic manufacturing with shareholder returns.",
+       "event": "Micron announced a $250 billion U.S. manufacturing investment and a $35 billion share buyback authorization effective December 9.",
+       "why": "The move is supported by 'insatiable' AI demand and a strategic push to secure domestic supply chains for high-bandwidth memory (HBM)."
       },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-signaling-011143708.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/0f9606c11fab5873fe681760ed38df34.jpg",
-      "published": "2026-12-01",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-says-micron-put-over-004049744.html",
+      "source": "TIKR",
+      "image": "https://media.zenfs.com/en/tikr_258/5bed6443be19c379f2663942190c498e",
+      "published": "2026-12-02",
       "related": [
-       "SKHY",
-       "INTC",
-       "A000660"
+       "MU",
+       "NVDA",
+       "TXN",
+       "AMAT",
+       "LRCX"
       ],
       "link_verified": true,
-      "symbol": "000660.KS",
+      "symbol": "MU",
       "growth": {
-       "w1": 12.18,
-       "y1": 141.45,
-       "y5": 1015.02,
+       "w1": 16.16,
+       "y1": 204.24,
+       "y5": 759.17,
        "as_of": "2026-12-01"
       },
       "facts": {
-       "name": "SK hynix Inc.",
-       "currency": "KRW",
-       "price": 1300000.0,
-       "market_cap": 916725335851008,
-       "country": "South Korea",
+       "name": "Micron Technology, Inc.",
+       "currency": "USD",
+       "price": 731.58,
+       "market_cap": 830295244800,
+       "country": "United States",
        "industry": "Semiconductors",
-       "website": "https://www.skhynix.com",
-       "logo": "https://www.google.com/s2/favicons?domain=skhynix.com&sz=128",
-       "exchange": "KSE",
+       "website": "https://www.micron.com",
+       "logo": "https://www.google.com/s2/favicons?domain=micron.com&sz=128",
+       "exchange": "NasdaqGS",
        "partial": false,
        "consensus": {
         "rating": "Strong Buy",
-        "mean": 1.34,
-        "analysts": 39,
-        "target_mean": 2898178.0,
-        "upside": 122.9,
+        "mean": 1.37,
+        "analysts": 45,
+        "target_mean": 1503.02,
+        "upside": 105.4,
         "breakdown": {
-         "buy": 40,
-         "hold": 1,
+         "buy": 44,
+         "hold": 5,
          "sell": 0
         }
        },
-       "ratings_ticker": "SKHY",
+       "ratings_ticker": "MU",
        "ratings": [
-        {
-         "firm": "RBC Capital",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "reit",
-         "date": "2026-10-28",
-         "target": 200.0
-        },
         {
          "firm": "Rosenblatt",
          "grade": "Buy",
          "rating": "buy",
          "action": "main",
-         "date": "2026-10-28",
-         "target": 400.0
+         "date": "2026-10-22",
+         "target": 1900.0
         },
         {
-         "firm": "Cantor Fitzgerald",
-         "grade": "Overweight",
+         "firm": "Needham",
+         "grade": "Buy",
          "rating": "buy",
          "action": "reit",
-         "date": "2026-10-28",
-         "target": 250.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Cisco Launches Splunk SecOps on AWS as AI Security SaaS",
-      "company": "Cisco Systems, Inc.",
-      "ticker": "CSCO",
-      "country": "United States",
-      "profile": "Cisco Systems, Inc. is a San Jose, California-based enterprise technology company specializing in networking, cybersecurity, and software infrastructure.",
-      "why_it_matters": "The product launch advances Cisco's strategic shift toward high-margin software subscriptions and recurring AI security revenue streams post-Splunk acquisition.",
-      "what_happened": {
-       "strategy": "Cisco is leveraging its Splunk acquisition to scale cloud-native, AI-driven cybersecurity offerings for enterprise customers.",
-       "event": "Cisco launched Splunk SecOps on Amazon Web Services, creating a SaaS platform that automates incident response and threat detection.",
-       "why": "Cisco and AWS partnered to offer cloud-focused enterprise clients unified threat visibility by combining Splunk tools with AWS infrastructure."
-      },
-      "url": "https://finance.yahoo.com/technology/ai/articles/could-cisco-csco-gain-ai-031102676.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg",
-      "published": "2026-12-01",
-      "related": [
-       "CSCO"
-      ],
-      "link_verified": true,
-      "symbol": "CSCO",
-      "growth": {
-       "w1": 1.37,
-       "y1": 27.54,
-       "y5": 78.94,
-       "as_of": "2026-11-30"
-      },
-      "facts": {
-       "name": "Cisco Systems, Inc.",
-       "currency": "USD",
-       "price": 98.13,
-       "market_cap": 386872410112,
-       "country": "United States",
-       "industry": "Communication Equipment",
-       "website": "https://www.cisco.com",
-       "logo": "https://www.google.com/s2/favicons?domain=cisco.com&sz=128",
-       "exchange": "NasdaqGS",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 1.79,
-        "analysts": 24,
-        "target_mean": 129.04,
-        "upside": 31.5,
-        "breakdown": {
-         "buy": 19,
-         "hold": 9,
-         "sell": 0
-        }
-       },
-       "ratings_ticker": "CSCO",
-       "ratings": [
-        {
-         "firm": "Morgan Stanley",
-         "grade": "Equal-Weight",
-         "rating": "hold",
-         "action": "down",
-         "date": "2026-11-05",
-         "target": 120.0
+         "date": "2026-10-22",
+         "target": 1650.0
         },
         {
-         "firm": "Bernstein",
-         "grade": "Market Perform",
-         "rating": "hold",
-         "action": "init",
-         "date": "2026-09-30",
-         "target": 110.0
-        },
-        {
-         "firm": "Piper Sandler",
-         "grade": "Neutral",
-         "rating": "hold",
+         "firm": "DA Davidson",
+         "grade": "Buy",
+         "rating": "buy",
          "action": "main",
-         "date": "2026-09-22",
-         "target": 125.0
+         "date": "2026-10-07",
+         "target": 3000.0
         }
        ]
       }
      },
      {
-      "headline": "OpenAI Chip-Design Breakthrough Accelerates AMD Development Timeline",
-      "company": "Advanced Micro Devices, Inc.",
+      "headline": "AMD Forecasts 80% Growth for 2027 but Warns of Memory Crunch",
+      "company": "Advanced Micro Devices",
       "ticker": "AMD",
-      "country": "United States",
-      "profile": "Advanced Micro Devices, Inc. is a Santa Clara, California-based semiconductor company producing CPUs, GPUs, and enterprise compute solutions.",
-      "why_it_matters": "AI-accelerated chip design could shorten innovation cycles across the semiconductor sector, potentially compressing development leads and threatening legacy margin premiums.",
+      "country": "USA",
+      "profile": "AMD is a major semiconductor firm producing high-performance computing, graphics, and visualization products for the data center and PC markets.",
+      "why_it_matters": "The guidance highlights a divergence in the sector where AI-driven data center growth is robust, but supply chain constraints are limiting the recovery of the PC market.",
       "what_happened": {
-       "strategy": "AMD develops high-performance data center processors to challenge Nvidia's dominance in AI compute and hardware margins.",
-       "event": "OpenAI President Greg Brockman stated that OpenAI's AI models enabled AMD to achieve a year's worth of chip-design gains in five months.",
-       "why": "Applying advanced AI models to semiconductor design workflows significantly speeds up hardware layout optimization and performance gains."
+       "strategy": "AMD is aggressively scaling its data center and AI accelerator business to challenge market leaders while maintaining its PC market share.",
+       "event": "The company forecast over 80% revenue growth for 2027 but warned that a memory crunch will negatively impact PC sales.",
+       "why": "Growth is driven by 'insatiable' computing demand, while supply chain bottlenecks in memory components are creating headwinds for the consumer segment."
       },
-      "url": "https://finance.yahoo.com/technology/ai/articles/greg-brockman-says-openai-model-200259950.html",
-      "source": "TIKR",
-      "image": "https://media.zenfs.com/en/tikr_258/90e9539f32123419d6d1fc580708ae7f",
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/technology/articles/amd-warns-memory-crunch-hit-040022300.html",
+      "source": "Stocktwits",
+      "image": "https://media.zenfs.com/en/stocktwits_383/5c78f07c2d97c49d564541eef30ee0ca.jpg",
+      "published": "2026-12-02",
       "related": [
-       "NVDA",
-       "AMD",
-       "OPAI.PVT",
-       "AVGO"
+       "AMD"
       ],
       "link_verified": true,
       "symbol": "AMD",
       "growth": {
-       "w1": -5.66,
-       "y1": 96.65,
-       "y5": 170.11,
-       "as_of": "2026-11-30"
+       "w1": 12.2,
+       "y1": 111.0,
+       "y5": 210.98,
+       "as_of": "2026-12-01"
       },
       "facts": {
        "name": "Advanced Micro Devices, Inc.",
        "currency": "USD",
-       "price": 427.78,
-       "market_cap": 708003954688,
+       "price": 463.7,
+       "market_cap": 767453954048,
        "country": "United States",
        "industry": "Semiconductors",
        "website": "https://www.amd.com",
@@ -562,7 +405,7 @@
         "mean": 1.33,
         "analysts": 49,
         "target_mean": 646.82,
-        "upside": 51.2,
+        "upside": 39.5,
         "breakdown": {
          "buy": 48,
          "hold": 6,
@@ -597,129 +440,287 @@
         }
        ]
       }
-     }
-    ]
-   },
-   "XLC": {
-    "name": "Communication Services",
-    "updated_at": "2026-12-01T05:04:21Z",
-    "items": [
+     },
      {
-      "headline": "YouTube Agrees to Historic $3 Billion Addiction Settlement with U.S. School Districts",
-      "company": "Alphabet Inc.",
-      "ticker": "GOOGL",
-      "country": "United States",
-      "profile": "Alphabet Inc. is a U.S.-based multinational technology conglomerate and parent company of Google and YouTube, ranking as the world's largest digital advertising and video platform operator.",
-      "why_it_matters": "This landmark settlement represents the largest corporate payout to U.S. school districts in history. It highlights escalating legal liabilities surrounding social media addiction that could alter content algorithm governance and platform monetisation.",
+      "headline": "Marvell Reports 52% Growth Amid $115 Billion Lumentum Acquisition",
+      "company": "Marvell Technology",
+      "ticker": "MRVL",
+      "country": "USA",
+      "profile": "Marvell provides essential semiconductor infrastructure solutions for data centers, carrier infrastructure, and automotive markets.",
+      "why_it_matters": "The $115 billion deal is one of the largest in semiconductor history, signaling intense consolidation in the optical networking space to meet AI infrastructure needs.",
       "what_happened": {
-       "strategy": "Alphabet aimed to expand digital streaming engagement through YouTube while navigating increasing legal and regulatory scrutiny over youth mental health.",
-       "event": "YouTube agreed in principle to pay approximately $3 billion to thousands of U.S. school districts to settle addiction claims.",
-       "why": "Thousands of U.S. school districts sued the platform over claims of social media addiction among students."
+       "strategy": "Marvell is pivoting toward AI-centric networking and optical connectivity through aggressive organic growth and large-scale M&A.",
+       "event": "The company reported 52% year-over-year revenue growth as details emerged regarding its $115 billion acquisition of Lumentum.",
+       "why": "The growth and acquisition are fueled by the massive demand for optical interconnects required to link AI data centers."
       },
-      "url": "https://finance.yahoo.com/media-advertising/articles/youtube-nears-largest-settlement-ever-162159547.html",
-      "source": "TIKR",
-      "image": "https://media.zenfs.com/en/tikr_258/bfe5a44f6dcd812589df4b4183603452",
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/m/0c785892-a461-33a3-960b-ac15d115bfaf/marvell-stock-falls-after.html",
+      "source": "Barrons.com",
+      "image": "https://media.zenfs.com/en/Barrons.com/427e1f75dc0384f094de9d143fa6576f.jpg_up.jpg",
+      "published": "2026-12-01",
       "related": [
-       "GOOGN",
-       "NFLX",
-       "META"
+       "MRVL",
+       "LITE",
+       "AMZN",
+       "MSFT",
+       "NVDA"
       ],
       "link_verified": true,
-      "symbol": "GOOGL",
+      "symbol": "MRVL",
       "growth": {
-       "w1": 4.63,
-       "y1": -7.81,
-       "y5": 108.01,
-       "as_of": "2026-11-30"
+       "w1": 16.8,
+       "y1": 68.68,
+       "y5": 116.59,
+       "as_of": "2026-12-01"
       },
       "facts": {
-       "name": "Alphabet Inc.",
+       "name": "Marvell Technology, Inc.",
        "currency": "USD",
-       "price": 295.16,
-       "market_cap": 3628696862720,
+       "price": 153.67,
+       "market_cap": 138267017216,
        "country": "United States",
-       "industry": "Internet Content & Information",
-       "website": "https://abc.xyz",
-       "logo": "https://www.google.com/s2/favicons?domain=abc.xyz&sz=128",
+       "industry": "Semiconductors",
+       "website": "https://www.marvell.com",
+       "logo": "https://www.google.com/s2/favicons?domain=marvell.com&sz=128",
        "exchange": "NasdaqGS",
        "partial": false,
        "consensus": {
         "rating": "Strong Buy",
-        "mean": 1.39,
-        "analysts": 54,
-        "target_mean": 394.33,
-        "upside": 33.6,
+        "mean": 1.4,
+        "analysts": 39,
+        "target_mean": 285.94,
+        "upside": 86.1,
         "breakdown": {
-         "buy": 53,
-         "hold": 6,
+         "buy": 38,
+         "hold": 5,
          "sell": 0
         }
        },
-       "ratings_ticker": "GOOGL",
+       "ratings_ticker": "MRVL",
        "ratings": [
+        {
+         "firm": "B. Riley Securities",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-09",
+         "target": 250.0
+        },
         {
          "firm": "Wells Fargo",
          "grade": "Overweight",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-02",
-         "target": 365.0
+         "date": "2026-11-03",
+         "target": 285.0
+        },
+        {
+         "firm": "TD Cowen",
+         "grade": "Hold",
+         "rating": "hold",
+         "action": "down",
+         "date": "2026-11-03",
+         "target": 175.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Microsoft Offers Buyouts to 60,000 Employees Amid Outage Costs",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "country": "USA",
+      "profile": "Microsoft is the world's largest software company, providing cloud services (Azure), productivity software, and AI solutions.",
+      "why_it_matters": "A buyout of this magnitude suggests a significant shift in corporate strategy and resource allocation, while the outage highlights the financial risks of cloud-based service dependency.",
+      "what_happened": {
+       "strategy": "Microsoft is restructuring its workforce to prioritize AI development while managing costs in its legacy software and services divisions.",
+       "event": "The company offered buyouts to 60,000 employees and faces a projected $500 million revenue loss from a daylong Outlook outage.",
+       "why": "The buyout aims to optimize headcount, while the revenue loss stems from technical failures in its core communication infrastructure."
+      },
+      "url": "https://finance.yahoo.com/markets/stocks/articles/satya-nadella-microsoft-offered-60-021300316.html",
+      "source": "24/7 Wall St.",
+      "image": "https://media.zenfs.com/en/24_7_wall_st__718/7b293ab448f5dd2af74699c692db6e33.jpg",
+      "published": "2026-12-02",
+      "related": [
+       "MSFT"
+      ],
+      "link_verified": true,
+      "symbol": "MSFT",
+      "growth": {
+       "w1": -4.17,
+       "y1": -2.32,
+       "y5": 44.04,
+       "as_of": "2026-12-01"
+      },
+      "facts": {
+       "name": "Microsoft Corporation",
+       "currency": "USD",
+       "price": 475.46,
+       "market_cap": 3530858430464,
+       "country": "United States",
+       "industry": "Software - Infrastructure",
+       "website": "https://www.microsoft.com",
+       "logo": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=128",
+       "exchange": "NasdaqGS",
+       "partial": false,
+       "consensus": {
+        "rating": "Strong Buy",
+        "mean": 1.34,
+        "analysts": 54,
+        "target_mean": 636.18,
+        "upside": 33.8,
+        "breakdown": {
+         "buy": 55,
+         "hold": 3,
+         "sell": 0
+        }
+       },
+       "ratings_ticker": "MSFT",
+       "ratings": [
+        {
+         "firm": "Bernstein",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-29",
+         "target": 722.0
+        },
+        {
+         "firm": "RBC Capital",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "reit",
+         "date": "2026-10-29",
+         "target": 640.0
         },
         {
          "firm": "Citigroup",
          "grade": "Buy",
          "rating": "buy",
          "action": "main",
-         "date": "2026-10-30",
-         "target": 375.0
+         "date": "2026-10-29",
+         "target": 680.0
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "XLC": {
+    "name": "Communication Services",
+    "updated_at": "2026-12-02T05:19:44Z",
+    "items": [
+     {
+      "headline": "Disney+ Completes Hulu Integration and Adds Starz and Paramount+ Content",
+      "company": "The Walt Disney Company",
+      "ticker": "DIS",
+      "country": "USA",
+      "profile": "A global entertainment giant operating theme parks, film studios, and leading streaming services like Disney+.",
+      "why_it_matters": "This move signals a shift toward 'super-aggregator' platforms in the streaming wars, potentially reducing churn and increasing the value proposition of Disney's ecosystem.",
+      "what_happened": {
+       "strategy": "Consolidate streaming services to improve retention and compete with Netflix through a unified platform experience.",
+       "event": "Disney+ officially merged with Hulu and integrated premium content from Starz and Paramount+ into its flagship application.",
+       "why": "To boost user engagement and streamline the streaming experience by offering a broader range of third-party and first-party content."
+      },
+      "url": "https://finance.yahoo.com/media-advertising/articles/disney-hulu-officially-merge-one-160000223.html",
+      "source": "TechCrunch",
+      "image": "https://media.zenfs.com/en/techcrunch_finance_785/9393e90760e56613aa7bcb46d5e34b86_up.jpg",
+      "published": "2026-12-01",
+      "related": [
+       "DIS",
+       "CMCSA"
+      ],
+      "link_verified": true,
+      "symbol": "DIS",
+      "growth": {
+       "w1": 6.91,
+       "y1": 22.67,
+       "y5": -7.86,
+       "as_of": "2026-12-01"
+      },
+      "facts": {
+       "name": "The Walt Disney Company",
+       "currency": "USD",
+       "price": 130.98,
+       "market_cap": 223717720064,
+       "country": "United States",
+       "industry": "Entertainment",
+       "website": "https://thewaltdisneycompany.com",
+       "logo": "https://www.google.com/s2/favicons?domain=thewaltdisneycompany.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 1.56,
+        "analysts": 31,
+        "target_mean": 131.34,
+        "upside": 0.3,
+        "breakdown": {
+         "buy": 27,
+         "hold": 4,
+         "sell": 1
+        }
+       },
+       "ratings_ticker": "DIS",
+       "ratings": [
+        {
+         "firm": "Citigroup",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-16",
+         "target": 140.0
         },
         {
-         "firm": "Bernstein",
-         "grade": "Market Perform",
-         "rating": "hold",
+         "firm": "Needham",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "reit",
+         "date": "2026-10-09",
+         "target": 125.0
+        },
+        {
+         "firm": "Raymond James",
+         "grade": "Outperform",
+         "rating": "buy",
          "action": "main",
-         "date": "2026-10-29",
-         "target": 325.0
+         "date": "2026-10-05",
+         "target": 119.0
         }
        ]
       }
      },
      {
-      "headline": "Arete Downgrades Verizon and AT&T over Satellite Threat from SpaceX",
+      "headline": "Verizon Reportedly Pursuing Billion-Dollar Acquisition to Counter Broadband Rivals",
       "company": "Verizon Communications Inc.",
       "ticker": "VZ",
-      "country": "United States",
-      "profile": "Verizon Communications Inc. is a U.S.-based telecommunications giant providing wireless, broadband, and communications services as one of the largest telecom operators in North America.",
-      "why_it_matters": "SpaceX's potential entry as a fourth major direct-to-cellular wireless player threatens legacy telecom pricing power and market share. It signals long-term structural margin pressure for incumbent U.S. wireless carriers.",
+      "country": "USA",
+      "profile": "One of the largest telecommunications companies in the world, providing wireless and wireline services primarily in the United States.",
+      "why_it_matters": "Consolidation in the telecom sector is accelerating as incumbents defend their market share against disruptive satellite and cable broadband competitors.",
       "what_happened": {
-       "strategy": "Verizon maintained focus on high-margin wireless postpaid phone subscriptions to defend cash flow and maintain dividend payouts.",
-       "event": "Arete downgraded Verizon to Neutral with a $50 price target and cut AT&T to Sell due to long-term competitive risks.",
-       "why": "Analysts expect SpaceX to launch as a fourth U.S. carrier in late 2028 and capture 8% of postpaid phone sign-ups by 2030."
+       "strategy": "Maintain leadership in the US telecommunications market through network investment and strategic acquisitions.",
+       "event": "Verizon is reportedly pursuing a billion-dollar acquisition of a rival to strengthen its competitive position in the broadband market.",
+       "why": "Increasing competition from broadband rivals and satellite services like SpaceX is driving the need for greater scale and network density."
       },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/arete-downgrades-t-verizon-spacex-144957204.html",
-      "source": "GuruFocus.com",
-      "image": null,
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/technology/articles/verizon-quietly-pursues-billion-dollar-184700430.html",
+      "source": "TheStreet",
+      "image": "https://media.zenfs.com/en/thestreet_881/dda41c34c0ed83f12d6df47f88e6aa87.jpg",
+      "published": "2026-12-01",
       "related": [
-       "SPCX",
-       "TMUS",
-       "VZ",
-       "T"
+       "VZ"
       ],
       "link_verified": true,
       "symbol": "VZ",
       "growth": {
-       "w1": 1.72,
-       "y1": 14.94,
-       "y5": -6.01,
-       "as_of": "2026-11-30"
+       "w1": -0.76,
+       "y1": 14.87,
+       "y5": -5.97,
+       "as_of": "2026-12-01"
       },
       "facts": {
        "name": "Verizon Communications Inc.",
        "currency": "USD",
-       "price": 47.25,
-       "market_cap": 195832266752,
+       "price": 46.8,
+       "market_cap": 193967194112,
        "country": "United States",
        "industry": "Telecom Services",
        "website": "https://www.verizon.com",
@@ -728,10 +729,10 @@
        "partial": false,
        "consensus": {
         "rating": "Buy",
-        "mean": 2.17,
+        "mean": 2.25,
         "analysts": 22,
         "target_mean": 50.1,
-        "upside": 6.0,
+        "upside": 7.1,
         "breakdown": {
          "buy": 10,
          "hold": 14,
@@ -768,240 +769,244 @@
       }
      },
      {
-      "headline": "Netflix Recruits Former Warner Bros. Chiefs to Lead New Film Label",
-      "company": "Netflix, Inc.",
-      "ticker": "NFLX",
-      "country": "United States",
-      "profile": "Netflix, Inc. is a U.S.-based global subscription video streaming service operator and media production company, leading the worldwide digital entertainment market.",
-      "why_it_matters": "Securing marquee film executives highlights Netflix's aggressive commitment to original feature film production, intensifying competition with traditional legacy Hollywood studios for premier creative talent.",
+      "headline": "Take-Two Revenue Projected to Surge 28% Following GTA VI Launch",
+      "company": "Take-Two Interactive Software, Inc.",
+      "ticker": "TTWO",
+      "country": "USA",
+      "profile": "A leading global developer and publisher of interactive entertainment, known for franchises like Grand Theft Auto and Red Dead Redemption.",
+      "why_it_matters": "The success of GTA VI is a critical catalyst for the gaming sub-sector, impacting hardware sales, digital storefronts, and competitor release schedules.",
       "what_happened": {
-       "strategy": "Netflix sought to scale high-quality original film output while expanding content leadership following executive turnover at major legacy studios.",
-       "event": "Netflix hired former Warner Bros. executives Mike De Luca and Pam Abdy to lead a new label producing five films per year.",
-       "why": "The streaming leader recruited top creative talent following their departure from Warner Bros. to strengthen its proprietary film pipeline."
+       "strategy": "Focus on high-budget, 'tentpole' releases to drive significant spikes in revenue and long-term engagement.",
+       "event": "Analysts project a 28% revenue jump for fiscal year 2027 following the launch of Grand Theft Auto VI.",
+       "why": "The release of GTA VI is a major industry event expected to drive record-breaking software sales and recurring digital revenue."
       },
-      "url": "https://finance.yahoo.com/media-advertising/articles/nflx-stock-netflix-reportedly-recruits-035306081.html",
-      "source": "Stocktwits",
-      "image": "https://media.zenfs.com/en/stocktwits_383/4250e0eaaf966d20ddfe8ce520fb4617.jpg",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/musk-says-tesla-fsd-gta-211039551.html",
+      "source": "TIKR",
+      "image": "https://media.zenfs.com/en/tikr_258/7a0549fc3fa042490db3e79e6af2f556",
       "published": "2026-12-01",
       "related": [
-       "NFLX"
+       "TTWO",
+       "TSLA"
       ],
       "link_verified": true,
-      "symbol": "NFLX",
+      "symbol": "TTWO",
       "growth": {
-       "w1": 5.99,
-       "y1": -42.76,
-       "y5": -4.07,
-       "as_of": "2026-11-30"
+       "w1": 9.24,
+       "y1": -3.43,
+       "y5": 50.16,
+       "as_of": "2026-12-01"
       },
       "facts": {
-       "name": "Netflix, Inc.",
+       "name": "Take-Two Interactive Software, Inc.",
        "currency": "USD",
-       "price": 61.58,
-       "market_cap": 252867559424,
+       "price": 240.78,
+       "market_cap": 45077262336,
        "country": "United States",
-       "industry": "Entertainment",
-       "website": "https://www.netflix.com",
-       "logo": "https://www.google.com/s2/favicons?domain=netflix.com&sz=128",
-       "exchange": "NasdaqGS",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 1.92,
-        "analysts": 43,
-        "target_mean": 84.55,
-        "upside": 37.3,
-        "breakdown": {
-         "buy": 33,
-         "hold": 16,
-         "sell": 2
-        }
-       },
-       "ratings_ticker": "NFLX",
-       "ratings": [
-        {
-         "firm": "Wolfe Research",
-         "grade": "Peer Perform",
-         "rating": "hold",
-         "action": "down",
-         "date": "2026-10-22",
-         "target": null
-        },
-        {
-         "firm": "Argus Research",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-22",
-         "target": 95.0
-        },
-        {
-         "firm": "Pivotal Research",
-         "grade": "Hold",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-22",
-         "target": 65.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Shareholder Lawsuit Pauses Meta Control Plan Amid AI Privacy Concerns",
-      "company": "Meta Platforms, Inc.",
-      "ticker": "META",
-      "country": "United States",
-      "profile": "Meta Platforms, Inc. is a U.S.-based technology company operating global social media platforms including Facebook, Instagram, and WhatsApp, leading the digital advertising industry.",
-      "why_it_matters": "Governance disputes paired with privacy friction present operational and reputational risks for Meta as it scales aggressive capital expenditures in consumer-facing generative AI deployment.",
-      "what_happened": {
-       "strategy": "Meta sought to solidify executive voting control while expanding consumer AI applications such as its Muse shopping agent.",
-       "event": "A shareholder lawsuit paused Mark Zuckerberg's voting control plan, while Meta's Muse AI agent encountered a privacy scare.",
-       "why": "Shareholders legally challenged internal voting control changes, coinciding with privacy concerns regarding automated AI shopping interactions."
-      },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/shareholders-sue-over-zuckerberg-plan-184721427.html",
-      "source": "Barchart",
-      "image": "https://media.zenfs.com/en/barchart_com_477/3f59d1a818153fa0f45dbccb16441b39.jpg",
-      "published": "2026-11-30",
-      "related": [
-       "META",
-       "^GSPC"
-      ],
-      "link_verified": true,
-      "symbol": "META",
-      "growth": {
-       "w1": 6.0,
-       "y1": -2.23,
-       "y5": 95.24,
-       "as_of": "2026-11-30"
-      },
-      "facts": {
-       "name": "Meta Platforms, Inc.",
-       "currency": "USD",
-       "price": 633.47,
-       "market_cap": 1619302023168,
-       "country": "United States",
-       "industry": "Internet Content & Information",
-       "website": "https://www.meta.com",
-       "logo": "https://www.google.com/s2/favicons?domain=meta.com&sz=128",
+       "industry": "Electronic Gaming & Multimedia",
+       "website": "https://www.take2games.com",
+       "logo": "https://www.google.com/s2/favicons?domain=take2games.com&sz=128",
        "exchange": "NasdaqGS",
        "partial": false,
        "consensus": {
         "rating": "Strong Buy",
-        "mean": 1.42,
-        "analysts": 58,
-        "target_mean": 842.54,
-        "upside": 33.0,
+        "mean": 1.21,
+        "analysts": 29,
+        "target_mean": 286.69,
+        "upside": 19.1,
         "breakdown": {
-         "buy": 55,
-         "hold": 6,
+         "buy": 28,
+         "hold": 0,
          "sell": 1
         }
        },
-       "ratings_ticker": "META",
+       "ratings_ticker": "TTWO",
        "ratings": [
         {
          "firm": "UBS",
          "grade": "Buy",
          "rating": "buy",
          "action": "main",
-         "date": "2026-10-22",
-         "target": 892.0
+         "date": "2026-11-10",
+         "target": 295.0
         },
         {
-         "firm": "Citigroup",
+         "firm": "BTIG",
          "grade": "Buy",
          "rating": "buy",
-         "action": "main",
-         "date": "2026-10-22",
-         "target": 905.0
+         "action": "reit",
+         "date": "2026-11-10",
+         "target": 262.0
         },
         {
-         "firm": "DA Davidson",
-         "grade": "Buy",
+         "firm": "Macquarie",
+         "grade": "Outperform",
          "rating": "buy",
-         "action": "main",
-         "date": "2026-10-22",
-         "target": 800.0
+         "action": "init",
+         "date": "2026-11-07",
+         "target": 300.0
         }
        ]
       }
      },
      {
-      "headline": "Roblox Upgraded by D.A. Davidson on AI Tooling and Platform Resiliency",
-      "company": "Roblox Corporation",
-      "ticker": "RBLX",
-      "country": "United States",
-      "profile": "Roblox Corporation is a U.S.-based online gaming and interactive platform provider, enabling user-generated 3D digital experiences for millions of global daily active users.",
-      "why_it_matters": "The upgrade reflects growing investor conviction that native AI creator tools can lower platform development costs and boost creator monetization, driving margin expansion in interactive entertainment.",
+      "headline": "AT&T Launches AWS Interconnect to Support Enterprise AI Connectivity",
+      "company": "AT&T Inc.",
+      "ticker": "T",
+      "country": "USA",
+      "profile": "A major American telecommunications holding company providing wireless and broadband services to millions of consumers and enterprises.",
+      "why_it_matters": "This partnership highlights how telecom giants are positioning their infrastructure as the essential 'last mile' for the burgeoning enterprise AI market.",
       "what_happened": {
-       "strategy": "Roblox focused on expanding user-generated interactive experiences by integrating generative artificial intelligence tools for platform creators.",
-       "event": "D.A. Davidson upgraded Roblox stock, citing AI-powered tools that can unlock a wave of new games and revenue growth.",
-       "why": "The platform demonstrated operational resilience against competing game releases while advancing AI infrastructure to accelerate game development."
+       "strategy": "Transition from a traditional telco to a provider of high-speed, AI-ready connectivity for enterprises.",
+       "event": "Launched AWS Interconnect - Last Mile, expanding secure, high-speed cloud connectivity to meet rising enterprise AI and cloud demand.",
+       "why": "Enterprises require reliable, low-latency connections to process AI workloads in the cloud, creating a significant growth opportunity for network providers."
       },
-      "url": "https://finance.yahoo.com/m/90988743-c933-3b92-95df-010d61b59761/roblox-stock-survived-the-gta.html",
-      "source": "Barrons.com",
-      "image": "https://media.zenfs.com/en/Barrons.com/714d6742e876cb7bcad5846c298bd729.jpg_up.jpg",
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ts-tie-aws-boost-ai-133300101.html",
+      "source": "Zacks",
+      "image": "https://media.zenfs.com/en/zacks.com/6c59cb20a90faaff4e2d025cf0e04e97.jpg_up.jpg",
+      "published": "2026-12-01",
       "related": [
-       "RBLX",
-       "TTWO"
+       "T",
+       "AMZN",
+       "VZ",
+       "TMUS"
       ],
       "link_verified": true,
-      "symbol": "RBLX",
+      "symbol": "T",
       "growth": {
-       "w1": 9.76,
-       "y1": -40.35,
-       "y5": -55.04,
-       "as_of": "2026-11-30"
+       "w1": -0.48,
+       "y1": -11.71,
+       "y5": 35.62,
+       "as_of": "2026-12-01"
       },
       "facts": {
-       "name": "Roblox Corporation",
+       "name": "AT&T Inc.",
        "currency": "USD",
-       "price": 56.69,
-       "market_cap": 40573788160,
+       "price": 22.77,
+       "market_cap": 153389514752,
        "country": "United States",
-       "industry": "Electronic Gaming & Multimedia",
-       "website": "https://corp.roblox.com",
-       "logo": "https://www.google.com/s2/favicons?domain=corp.roblox.com&sz=128",
+       "industry": "Telecom Services",
+       "website": "https://www.att.com",
+       "logo": "https://www.google.com/s2/favicons?domain=att.com&sz=128",
        "exchange": "NYSE",
        "partial": false,
        "consensus": {
         "rating": "Buy",
-        "mean": 2.37,
-        "analysts": 34,
-        "target_mean": 51.18,
-        "upside": -9.7,
+        "mean": 2.21,
+        "analysts": 23,
+        "target_mean": 27.41,
+        "upside": 20.4,
         "breakdown": {
-         "buy": 17,
-         "hold": 15,
-         "sell": 3
+         "buy": 13,
+         "hold": 9,
+         "sell": 2
         }
        },
-       "ratings_ticker": "RBLX",
+       "ratings_ticker": "T",
        "ratings": [
         {
-         "firm": "Jefferies",
-         "grade": "Underperform",
-         "rating": "sell",
+         "firm": "Evercore ISI Group",
+         "grade": "In-Line",
+         "rating": "hold",
          "action": "main",
-         "date": "2026-11-03",
-         "target": 35.0
+         "date": "2026-11-02",
+         "target": 25.0
+        },
+        {
+         "firm": "Morgan Stanley",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-22",
+         "target": 25.0
+        },
+        {
+         "firm": "Barclays",
+         "grade": "Equal-Weight",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-22",
+         "target": 21.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "YouTube Reaches Record 14.2% Share of US TV Viewing Time",
+      "company": "Alphabet Inc.",
+      "ticker": "GOOGL",
+      "country": "USA",
+      "profile": "The parent company of Google and YouTube, holding a dominant position in global online search and digital advertising.",
+      "why_it_matters": "YouTube's growing dominance in the living room threatens traditional linear TV and established streaming services, shifting more ad dollars toward Alphabet's ecosystem.",
+      "what_happened": {
+       "strategy": "Monetize the global shift toward digital video consumption through advertising and subscription services on YouTube.",
+       "event": "YouTube captured 14.2% of total US TV viewing time in July, exceeding the combined share of Disney, Amazon, and Paramount.",
+       "why": "YouTube's dominant position in user-generated content and its successful expansion into living room screens are driving record viewership levels."
+      },
+      "url": "https://finance.yahoo.com/media-advertising/articles/youtube-tops-disney-amazon-peacock-151421037.html",
+      "source": "TIKR",
+      "image": "https://media.zenfs.com/en/tikr_258/1169a001d63c8890b05c65256b0cab36",
+      "published": "2026-12-01",
+      "related": [
+       "GOOGN",
+       "AMZN",
+       "CMCSA"
+      ],
+      "link_verified": true,
+      "symbol": "GOOGL",
+      "growth": {
+       "w1": 7.5,
+       "y1": -4.73,
+       "y5": 112.67,
+       "as_of": "2026-12-01"
+      },
+      "facts": {
+       "name": "Alphabet Inc.",
+       "currency": "USD",
+       "price": 299.98,
+       "market_cap": 3687892647936,
+       "country": "United States",
+       "industry": "Internet Content & Information",
+       "website": "https://abc.xyz",
+       "logo": "https://www.google.com/s2/favicons?domain=abc.xyz&sz=128",
+       "exchange": "NasdaqGS",
+       "partial": false,
+       "consensus": {
+        "rating": "Strong Buy",
+        "mean": 1.39,
+        "analysts": 54,
+        "target_mean": 394.33,
+        "upside": 31.5,
+        "breakdown": {
+         "buy": 53,
+         "hold": 6,
+         "sell": 0
+        }
+       },
+       "ratings_ticker": "GOOGL",
+       "ratings": [
+        {
+         "firm": "Wells Fargo",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-02",
+         "target": 365.0
         },
         {
          "firm": "Citigroup",
          "grade": "Buy",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-02",
-         "target": 55.0
+         "date": "2026-10-30",
+         "target": 375.0
         },
         {
-         "firm": "B. Riley Securities",
-         "grade": "Buy",
-         "rating": "buy",
+         "firm": "Bernstein",
+         "grade": "Market Perform",
+         "rating": "hold",
          "action": "main",
-         "date": "2026-11-02",
-         "target": 51.0
+         "date": "2026-10-29",
+         "target": 325.0
         }
        ]
       }
@@ -1010,41 +1015,120 @@
    },
    "XLY": {
     "name": "Consumer Discretionary",
-    "updated_at": "2026-12-01T05:04:49Z",
+    "updated_at": "2026-12-02T05:22:41Z",
     "items": [
      {
-      "headline": "Tesla and SpaceX Form Five-Director Committee for Proposed $3.5 Trillion Merger",
+      "headline": "Amazon Prices $13 Billion Convertible Senior Notes Offering",
+      "company": "Amazon.com, Inc.",
+      "ticker": "AMZN",
+      "country": "USA",
+      "profile": "The world's largest e-commerce retailer and a leading provider of cloud infrastructure services via AWS.",
+      "why_it_matters": "This massive financing event provides Amazon with significant liquidity to fuel its capital-intensive AI roadmap, signaling continued aggressive competition in the cloud and retail sectors.",
+      "what_happened": {
+       "strategy": "Maintaining a robust capital structure to fund massive investments in AI infrastructure and logistics.",
+       "event": "Amazon announced the pricing of $13.0 billion in 0.75% Convertible Senior Notes due 2030 at a 30% conversion premium.",
+       "why": "The company is raising capital to support its aggressive expansion in data centers and AI technology while taking advantage of favorable interest rates."
+      },
+      "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-inc-announces-pricing-033800448.html",
+      "source": "Business Wire",
+      "image": "https://media.zenfs.com/en/business-wire.com/1e408ab13bf8f87836dc31063dc1f680.jpg",
+      "published": "2026-12-02",
+      "related": [
+       "AMZN"
+      ],
+      "link_verified": true,
+      "symbol": "AMZN",
+      "growth": {
+       "w1": 4.04,
+       "y1": 12.23,
+       "y5": 52.44,
+       "as_of": "2026-12-01"
+      },
+      "facts": {
+       "name": "Amazon.com, Inc.",
+       "currency": "USD",
+       "price": 262.48,
+       "market_cap": 2838232563712,
+       "country": "United States",
+       "industry": "Internet Retail",
+       "website": "https://www.amazon.com",
+       "logo": "https://www.google.com/s2/favicons?domain=amazon.com&sz=128",
+       "exchange": "NasdaqGS",
+       "partial": false,
+       "consensus": {
+        "rating": "Strong Buy",
+        "mean": 1.32,
+        "analysts": 60,
+        "target_mean": 326.34,
+        "upside": 24.3,
+        "breakdown": {
+         "buy": 59,
+         "hold": 3,
+         "sell": 0
+        }
+       },
+       "ratings_ticker": "AMZN",
+       "ratings": [
+        {
+         "firm": "Freedom Broker",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-03",
+         "target": 330.0
+        },
+        {
+         "firm": "UBS",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-31",
+         "target": 352.0
+        },
+        {
+         "firm": "Scotiabank",
+         "grade": "Sector Outperform",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-30",
+         "target": 300.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Tesla Shares Hit 5-Month High Amid SpaceX Merger Speculation",
       "company": "Tesla, Inc.",
       "ticker": "TSLA",
-      "country": "United States",
-      "profile": "Tesla, Inc. is an American electric vehicle and clean energy company that ranks as the world's largest automotive manufacturer by market capitalization.",
-      "why_it_matters": "A combination of this magnitude would fundamentally reshape Tesla from a pure-play automotive and energy storage producer into an unprecedented conglomerate spanning aerospace, satellite communications, and electric mobility.",
+      "country": "USA",
+      "profile": "A global leader in electric vehicles, energy storage, and autonomous driving technology.",
+      "why_it_matters": "A potential merger or formal tie-up with SpaceX would fundamentally alter Tesla's valuation framework and business model, moving it further from a traditional automaker to a diversified tech conglomerate.",
       "what_happened": {
-       "strategy": "Expand into next-generation AI and autonomous tech while leveraging combined hardware, satellite, and computing resources across Elon Musk's ventures.",
-       "event": "A five-director team was assigned to oversee negotiations on a potential $3.5 trillion all-stock merger between Tesla and SpaceX.",
-       "why": "Elon Musk and corporate leadership seek to consolidate operational and AI capabilities into a unified corporate entity."
+       "strategy": "Expanding its ecosystem beyond electric vehicles into robotics, AI, and potentially aerospace-related synergies.",
+       "event": "Tesla stock reached a five-month high as market speculation intensified regarding a potential merger or closer integration with SpaceX.",
+       "why": "Investors are optimistic about the potential for technological and operational synergies between Elon Musk's two most prominent ventures."
       },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-3-5-trillion-033018391.html",
-      "source": "Benzinga",
-      "image": "https://media.zenfs.com/en/benzinga_79/568bad995db6029855177e035cb2ffcb.jpg",
+      "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-closes-at-a-5-month-high-fueled-by-spacex-merger-talk-213246037.html",
+      "source": "Yahoo Finance",
+      "image": "https://s.yimg.com/os/creatr-uploaded-images/2024-07/7f940c40-4e6f-11ef-b95d-8a0fee08fb46",
       "published": "2026-12-01",
       "related": [
-       "SPCX",
-       "TSLA"
+       "TSLA",
+       "SPCX"
       ],
       "link_verified": true,
       "symbol": "TSLA",
       "growth": {
-       "w1": 7.33,
-       "y1": -3.82,
-       "y5": 8.42,
-       "as_of": "2026-11-30"
+       "w1": 10.34,
+       "y1": -1.32,
+       "y5": 16.29,
+       "as_of": "2026-12-01"
       },
       "facts": {
        "name": "Tesla, Inc.",
        "currency": "USD",
-       "price": 413.73,
-       "market_cap": 1635374596096,
+       "price": 424.46,
+       "market_cap": 1677787660288,
        "country": "United States",
        "industry": "Auto Manufacturers",
        "website": "https://www.tesla.com",
@@ -1053,10 +1137,10 @@
        "partial": false,
        "consensus": {
         "rating": "Buy",
-        "mean": 2.22,
+        "mean": 2.2,
         "analysts": 41,
         "target_mean": 421.98,
-        "upside": 2.0,
+        "upside": -0.6,
         "breakdown": {
          "buy": 22,
          "hold": 22,
@@ -1093,37 +1177,120 @@
       }
      },
      {
-      "headline": "Home Depot Appoints New CEO, CFO, and COO Amid 2026 Store Expansion Strategy",
+      "headline": "Pizza Chain Spending Drops 10% During Black Friday Weekend",
+      "company": "Domino's Pizza, Inc.",
+      "ticker": "DPZ",
+      "country": "USA",
+      "profile": "The world's largest pizza company by retail sales, operating a global network of corporate and franchise stores.",
+      "why_it_matters": "This drop is a material indicator of weakening consumer discretionary demand in the quick-service restaurant (QSR) sub-sector, suggesting a challenging end-of-year for pizza operators.",
+      "what_happened": {
+       "strategy": "Relying on holiday weekend volume and value-based promotions to drive fourth-quarter sales growth.",
+       "event": "Spending at major pizza chains fell 10% compared to the 2024 Black Friday weekend, underperforming coffee and chicken segments.",
+       "why": "Consumer spending patterns shifted as wallets remained stretched, favoring other quick-service categories over traditional pizza delivery during the holiday kickoff."
+      },
+      "url": "https://finance.yahoo.com/m/a6257039-efd4-335c-bc82-61b27fbbba1c/pizza-stocks-get-crushed-as.html",
+      "source": "Barrons.com",
+      "image": "https://media.zenfs.com/en/Barrons.com/14654a20dc511ecdd4894493089206b6.jpg_up.jpg",
+      "published": "2026-12-01",
+      "related": [
+       "SBUX",
+       "BROS",
+       "DPZ",
+       "PZZA",
+       "WING"
+      ],
+      "link_verified": true,
+      "symbol": "DPZ",
+      "growth": {
+       "w1": -1.35,
+       "y1": -17.02,
+       "y5": -31.26,
+       "as_of": "2026-12-01"
+      },
+      "facts": {
+       "name": "Domino's Pizza, Inc.",
+       "currency": "USD",
+       "price": 351.69,
+       "market_cap": 11569214464,
+       "country": "United States",
+       "industry": "Restaurants",
+       "website": "https://biz.dominos.com",
+       "logo": "https://www.google.com/s2/favicons?domain=biz.dominos.com&sz=128",
+       "exchange": "NasdaqGS",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 2.23,
+        "analysts": 28,
+        "target_mean": 357.43,
+        "upside": 1.6,
+        "breakdown": {
+         "buy": 14,
+         "hold": 15,
+         "sell": 2
+        }
+       },
+       "ratings_ticker": "DPZ",
+       "ratings": [
+        {
+         "firm": "Citigroup",
+         "grade": "Neutral",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-14",
+         "target": 308.0
+        },
+        {
+         "firm": "Mizuho",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-14",
+         "target": 380.0
+        },
+        {
+         "firm": "Wells Fargo",
+         "grade": "Equal-Weight",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-14",
+         "target": 320.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Home Depot CEO Targets $700 Billion Professional Contractor Market",
       "company": "The Home Depot, Inc.",
       "ticker": "HD",
-      "country": "United States",
-      "profile": "The Home Depot, Inc. is the world's largest home improvement specialty retailer based in the United States.",
-      "why_it_matters": "A sweeping C-suite transition at the dominant home improvement retailer provides insight into management's strategy to capture market share and scale distribution during shifting housing market conditions.",
+      "country": "USA",
+      "profile": "The world's largest home improvement retailer, serving both DIY customers and professional contractors.",
+      "why_it_matters": "The pivot to the 'Pro' market is a critical strategic shift for the home improvement sector to maintain growth as high mortgage rates dampen DIY renovation demand.",
       "what_happened": {
-       "strategy": "Maintain market dominance in home improvement retail while expanding professional distribution channels through physical store additions and supply chain growth.",
-       "event": "Home Depot named Richard McPhail CEO, Jordan Broggi CFO, and Ann-Marie Campbell COO, alongside plans for 15 new stores in 2026.",
-       "why": "The executive reshuffle aligns senior leadership with Home Depot's long-term retail footprint growth and expansion of its SRS distribution platform."
+       "strategy": "Shifting focus toward high-value professional customers to offset sluggishness in the broader DIY housing market.",
+       "event": "CEO Richard McPhail announced plans to capture a larger share of the $700 billion 'Pro' market using AI and faster delivery.",
+       "why": "The company seeks to leverage technology to improve supply chain efficiency and service levels for professional contractors amid a 16-year low in home sales."
       },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-names-ceo-232015629.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/13fcbd4097666d3c90b3fb8b180eec74.jpg",
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/real-estate/articles/home-depot-ceo-targets-700-191217894.html",
+      "source": "MarketBeat",
+      "image": "https://media.zenfs.com/en/marketbeat_955/9186316fcded019b010e3c5536c3e20f.png_up.jpg",
+      "published": "2026-12-01",
       "related": [
        "HD"
       ],
       "link_verified": true,
       "symbol": "HD",
       "growth": {
-       "w1": 2.67,
-       "y1": -0.46,
-       "y5": -11.31,
-       "as_of": "2026-11-30"
+       "w1": 0.45,
+       "y1": -0.57,
+       "y5": -11.27,
+       "as_of": "2026-12-01"
       },
       "facts": {
        "name": "The Home Depot, Inc.",
        "currency": "USD",
-       "price": 355.29,
-       "market_cap": 354526920704,
+       "price": 355.28,
+       "market_cap": 354516926464,
        "country": "United States",
        "industry": "Home Improvement Retail",
        "website": "https://www.homedepot.com",
@@ -1172,195 +1339,37 @@
       }
      },
      {
-      "headline": "Best Buy Delivers Strongest Comps in 5 Years and Raises Full-Year Guidance",
-      "company": "Best Buy Co., Inc.",
-      "ticker": "BBY",
-      "country": "United States",
-      "profile": "Best Buy Co., Inc. is a leading American multinational consumer electronics retailer headquartered in Richfield, Minnesota.",
-      "why_it_matters": "Accelerating comparable sales at the core electronics retailer offers a critical signal regarding consumer spending appetite for discretionary high-ticket merchandise entering the key holiday period.",
-      "what_happened": {
-       "strategy": "Focus on consumer electronics demand recovery, cost discipline, and optimizing promotional strategies to protect operating margins.",
-       "event": "Best Buy posted its strongest comparable store sales growth in five years and raised full-year guidance, aided by a tariff refund.",
-       "why": "Performance was driven by improving demand in core electronics categories alongside a one-time financial boost from a tariff refund."
-      },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/best-buy-stock-89-low-172223330.html",
-      "source": "24/7 Wall St.",
-      "image": "https://media.zenfs.com/en/24_7_wall_st__718/eec6996503d3f87f4e30c3e4248fd099.jpg",
-      "published": "2026-11-30",
-      "related": [
-       "BBY"
-      ],
-      "link_verified": true,
-      "symbol": "BBY",
-      "growth": {
-       "w1": 5.93,
-       "y1": 29.6,
-       "y5": -3.85,
-       "as_of": "2026-11-30"
-      },
-      "facts": {
-       "name": "Best Buy Co., Inc.",
-       "currency": "USD",
-       "price": 102.75,
-       "market_cap": 21549520896,
-       "country": "United States",
-       "industry": "Specialty Retail",
-       "website": "https://corporate.bestbuy.com",
-       "logo": "https://www.google.com/s2/favicons?domain=corporate.bestbuy.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Hold",
-        "mean": 2.81,
-        "analysts": 21,
-        "target_mean": 99.05,
-        "upside": -3.6,
-        "breakdown": {
-         "buy": 4,
-         "hold": 20,
-         "sell": 2
-        }
-       },
-       "ratings_ticker": "BBY",
-       "ratings": [
-        {
-         "firm": "Citigroup",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-11-06",
-         "target": 102.0
-        },
-        {
-         "firm": "Wells Fargo",
-         "grade": "Equal-Weight",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-11-06",
-         "target": 95.0
-        },
-        {
-         "firm": "Evercore ISI Group",
-         "grade": "In-Line",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-20",
-         "target": 95.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "S&P Upgrades TJX Companies Credit Rating to 'A+' on Store Growth and Low Leverage",
-      "company": "The TJX Companies, Inc.",
-      "ticker": "TJX",
-      "country": "United States",
-      "profile": "The TJX Companies, Inc. is the leading off-price apparel and home fashions retailer in the United States and worldwide.",
-      "why_it_matters": "An upgraded credit profile lowers debt financing costs for TJX and highlights the structural strength of off-price retail business models relative to traditional department store peers.",
-      "what_happened": {
-       "strategy": "Pursue disciplined off-price retail store expansion while maintaining conservative financial leverage and strong cash flow generation.",
-       "event": "S&P Global Ratings upgraded The TJX Companies' credit rating to 'A+' from its previous rating.",
-       "why": "The upgrade reflects TJX's low financial leverage, steady retail store growth, and consistent operating performance."
-      },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-upgrades-tjx-companies-low-225926323.html",
-      "source": "Investing.com",
-      "image": null,
-      "published": "2026-11-30",
-      "related": [
-       "TJX"
-      ],
-      "link_verified": true,
-      "symbol": "TJX",
-      "growth": {
-       "w1": -0.36,
-       "y1": -8.67,
-       "y5": 99.93,
-       "as_of": "2026-11-30"
-      },
-      "facts": {
-       "name": "The TJX Companies, Inc.",
-       "currency": "USD",
-       "price": 138.75,
-       "market_cap": 152621400064,
-       "country": "United States",
-       "industry": "Apparel Retail",
-       "website": "https://www.tjx.com",
-       "logo": "https://www.google.com/s2/favicons?domain=tjx.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 1.7,
-        "analysts": 20,
-        "target_mean": 165.4,
-        "upside": 19.2,
-        "breakdown": {
-         "buy": 17,
-         "hold": 6,
-         "sell": 0
-        }
-       },
-       "ratings_ticker": "TJX",
-       "ratings": [
-        {
-         "firm": "UBS",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-10",
-         "target": 184.0
-        },
-        {
-         "firm": "Cantor Fitzgerald",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "init",
-         "date": "2026-11-10",
-         "target": 139.0
-        },
-        {
-         "firm": "B of A Securities",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-27",
-         "target": 170.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Teamsters Union Takes Labor Action Against Amazon in Key Hubs on Cyber Monday",
+      "headline": "Amazon Unveils Trainium3SR AI Chip and Ergo Open-Weight Model",
       "company": "Amazon.com, Inc.",
       "ticker": "AMZN",
-      "country": "United States",
-      "profile": "Amazon.com, Inc. is an American multinational technology and e-commerce enterprise, operating the largest online retail platform globally.",
-      "why_it_matters": "Disruptions during peak shopping days pose execution risks to e-commerce fulfillment networks, while signaling broader cost and regulatory friction related to warehouse labor.",
+      "country": "USA",
+      "profile": "A global leader in e-commerce and cloud computing, increasingly focused on vertical integration of AI hardware and software.",
+      "why_it_matters": "Vertical integration in AI hardware allows Amazon to lower its long-term operating costs and offer more competitive pricing in its cloud and retail ecosystems compared to peers.",
       "what_happened": {
-       "strategy": "Maximize logistics capacity and fulfillment speed across regional hubs during the critical Q4 holiday shopping surge.",
-       "event": "Teamsters union members staged organized labor actions in Los Angeles and Chicago on Cyber Monday.",
-       "why": "Labor organizers targeted peak holiday traffic to exert public and operational pressure regarding working conditions and union representation."
+       "strategy": "Reducing reliance on third-party chipmakers by developing proprietary, cost-effective AI hardware for AWS and internal retail operations.",
+       "event": "Amazon launched the Trainium3SR chip package and the Ergo open-weight AI model at its AWS re:Invent conference.",
+       "why": "The move aims to provide customers with more control over AI costs and autonomous software behavior while strengthening AWS's competitive moat."
       },
-      "url": "https://finance.yahoo.com/small-business/articles/amazon-teamsters-action-cyber-monday-202400770.html",
-      "source": "PR Newswire",
-      "image": "https://media.zenfs.com/en/prnewswire.com/851d0fb8f1f1b1872de96781ff634ae8.jpg",
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/technology/ai/articles/amazon-com-launches-trainium3sr-chip-003402456.html",
+      "source": "MT Newswires",
+      "image": null,
+      "published": "2026-12-02",
       "related": [
        "AMZN"
       ],
       "link_verified": true,
       "symbol": "AMZN",
       "growth": {
-       "w1": 1.31,
-       "y1": 10.94,
-       "y5": 47.55,
-       "as_of": "2026-11-30"
+       "w1": 4.04,
+       "y1": 12.23,
+       "y5": 52.44,
+       "as_of": "2026-12-01"
       },
       "facts": {
        "name": "Amazon.com, Inc.",
        "currency": "USD",
-       "price": 258.74,
-       "market_cap": 2797791084544,
+       "price": 262.48,
+       "market_cap": 2838232563712,
        "country": "United States",
        "industry": "Internet Retail",
        "website": "https://www.amazon.com",
@@ -1372,7 +1381,7 @@
         "mean": 1.32,
         "analysts": 60,
         "target_mean": 326.34,
-        "upside": 26.1,
+        "upside": 24.3,
         "breakdown": {
          "buy": 59,
          "hold": 3,
@@ -1412,128 +1421,40 @@
    },
    "XLP": {
     "name": "Consumer Staples",
-    "updated_at": "2026-12-01T05:05:48Z",
+    "updated_at": "2026-12-02T05:23:28Z",
     "items": [
      {
-      "headline": "Keurig Dr Pepper Appoints Four Directors Ahead of Planned Corporate Split",
-      "company": "Keurig Dr Pepper Inc.",
-      "ticker": "KDP",
-      "country": "United States",
-      "profile": "Keurig Dr Pepper Inc. is a leading North American beverage company operating in soft drinks, specialty coffee, and single-serve brewing systems.",
-      "why_it_matters": "Board restructuring signals progress toward the corporate split, which aims to unlock sum-of-the-parts value but introduces execution and separation risks for shareholders.",
-      "what_happened": {
-       "strategy": "The company is executing a plan to split into two independent, publicly traded businesses early next year to optimize operational focus.",
-       "event": "Keurig Dr Pepper appointed four independent directors to its board as it prepares for the corporate split early next year.",
-       "why": "The appointments prepare corporate governance structures for the upcoming transition into two distinct publicly traded entities."
-      },
-      "url": "https://finance.yahoo.com/m/bbd90b3b-b968-329d-9b27-466f89903ea1/keurig-dr-pepper-drops-on.html",
-      "source": "Barrons.com",
-      "image": "https://media.zenfs.com/en/Barrons.com/584c55d317eba5e50da2281ee4ec9be9.jpg_up.jpg",
-      "published": "2026-11-30",
-      "related": [
-       "JDEPY",
-       "KDP",
-       "KMB",
-       "KO",
-       "PEP"
-      ],
-      "link_verified": true,
-      "symbol": "KDP",
-      "growth": {
-       "w1": -3.73,
-       "y1": 22.26,
-       "y5": 0.35,
-       "as_of": "2026-11-30"
-      },
-      "facts": {
-       "name": "Keurig Dr Pepper Inc.",
-       "currency": "USD",
-       "price": 34.11,
-       "market_cap": 48695947264,
-       "country": "United States",
-       "industry": "Beverages - Non-Alcoholic",
-       "website": "https://www.keurigdrpepper.com",
-       "logo": "https://www.google.com/s2/favicons?domain=keurigdrpepper.com&sz=128",
-       "exchange": "NasdaqGS",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 1.9,
-        "analysts": 20,
-        "target_mean": 38.77,
-        "upside": 13.7,
-        "breakdown": {
-         "buy": 14,
-         "hold": 7,
-         "sell": 0
-        }
-       },
-       "ratings_ticker": "KDP",
-       "ratings": [
-        {
-         "firm": "Barclays",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-05",
-         "target": 41.0
-        },
-        {
-         "firm": "UBS",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-04",
-         "target": 42.0
-        },
-        {
-         "firm": "Citigroup",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-04",
-         "target": 40.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Walmart Partners with Meta's Muse AI Agent for Direct In-Chat Shopping",
+      "headline": "Walmart E-commerce Reaches Breakeven Amid $48 Billion Sales Growth",
       "company": "Walmart Inc.",
       "ticker": "WMT",
-      "country": "United States",
-      "profile": "Walmart Inc. is the world's largest retail corporation, operating a global network of hypermarkets, discount department stores, and grocery outlets.",
-      "why_it_matters": "Early integration into conversational AI shopping assistants helps Walmart safeguard digital traffic and open new automated sales conversion channels.",
+      "country": "USA",
+      "profile": "The world's largest retailer by revenue, operating a global network of hypermarkets, discount department stores, and grocery stores headquartered in the United States.",
+      "why_it_matters": "Reaching profitability in e-commerce is a major milestone that validates Walmart's massive investment in digital transformation and logistics, narrowing the margin gap with Amazon.",
       "what_happened": {
-       "strategy": "Expanding digital commerce capabilities by integrating retail inventory directly into third-party conversational AI tools and messaging platforms.",
-       "event": "Meta added new commerce integrations for its Muse AI agent with Walmart, enabling direct in-chat shopping options for users.",
-       "why": "Retailers are securing integration with conversational AI agents to capture evolving digital shopping behavior and preserve consumer touchpoints."
+       "strategy": "Focus on scaling e-commerce and leveraging AI and membership programs to compete with digital-first retailers.",
+       "event": "CEO John Furner announced that the e-commerce business has reached breakeven and the company is on track to add $48 billion in sales.",
+       "why": "Growth is driven by faster delivery speeds, AI-enhanced operations, and the continued expansion of the Walmart+ membership offering."
       },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-meta-muse-user-growth-180713723.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/e70faf69adb58a11417039c474d60f34.jpg",
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/technology/ai/articles/walmart-core-e-commerce-breaks-221213302.html",
+      "source": "MarketBeat",
+      "image": "https://media.zenfs.com/en/marketbeat_955/0faca62a37450313993aa53673788657.jpg_up.jpg",
+      "published": "2026-12-01",
       "related": [
-       "META",
-       "SHOP",
-       "PYPL",
-       "WMT",
-       "CART",
-       "AMZN"
+       "WMT"
       ],
       "link_verified": true,
       "symbol": "WMT",
       "growth": {
-       "w1": 0.35,
-       "y1": 17.66,
-       "y5": 177.39,
-       "as_of": "2026-11-30"
+       "w1": -3.75,
+       "y1": 14.18,
+       "y5": 178.58,
+       "as_of": "2026-12-01"
       },
       "facts": {
        "name": "Walmart Inc.",
        "currency": "USD",
-       "price": 130.03,
-       "market_cap": 1034788995072,
+       "price": 127.35,
+       "market_cap": 1010362548224,
        "country": "United States",
        "industry": "Discount Stores",
        "website": "https://www.stock.walmart.com",
@@ -1545,7 +1466,7 @@
         "mean": 1.55,
         "analysts": 41,
         "target_mean": 136.8,
-        "upside": 5.2,
+        "upside": 7.4,
         "breakdown": {
          "buy": 38,
          "hold": 5,
@@ -1582,37 +1503,38 @@
       }
      },
      {
-      "headline": "Coca-Cola's New CEO Files to Sell $9 Million in Stock Near All-Time High",
+      "headline": "Warren Buffett Passes Away as Michael Burry Shorts Coca-Cola",
       "company": "The Coca-Cola Company",
       "ticker": "KO",
-      "country": "United States",
-      "profile": "The Coca-Cola Company is a global beverage leader specializing in non-alcoholic sparkling soft drinks, juices, teas, and hydration products.",
-      "why_it_matters": "Significant insider selling by top leadership at record valuation levels can temper market sentiment across defensive consumer staples equities.",
+      "country": "USA",
+      "profile": "The world's largest non-alcoholic beverage company, owning and marketing a vast portfolio of carbonated and still drink brands globally.",
+      "why_it_matters": "Buffett's death marks the end of an era for one of the most famous long-term holdings in history, potentially leading to future shifts in the company's shareholder base.",
       "what_happened": {
-       "strategy": "Executive equity compensation management during a period of sustained stock performance near historically high trading levels.",
-       "event": "Coca-Cola's newly appointed CEO filed to sell $9 million of company stock as shares traded near historic high levels.",
-       "why": "Insider filings typically stem from executive wealth management plans, though selling near peak stock prices draws market scrutiny."
+       "strategy": "Maintaining global beverage dominance through a massive distribution network and iconic branding, supported by long-term institutional shareholders.",
+       "event": "Legendary investor Warren Buffett died at 96; simultaneously, Michael Burry opened a short position against the beverage giant.",
+       "why": "The loss of a foundational investor and the emergence of high-profile short interest create a shift in institutional sentiment."
       },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ceo-just-filed-192219455.html",
-      "source": "24/7 Wall St.",
-      "image": "https://media.zenfs.com/en/24_7_wall_st__718/6f8412d8f5a61ce1c3e2b6c8e5fa88d0.jpg",
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-remarkable-journey-comes-031817186.html",
+      "source": "TheStreet",
+      "image": "https://media.zenfs.com/en/thestreet_881/80d572f4ae2c2fbe328aab40f099e681.jpg",
+      "published": "2026-12-02",
       "related": [
-       "KO"
+       "KO",
+       "BRK-B"
       ],
       "link_verified": true,
       "symbol": "KO",
       "growth": {
-       "w1": 0.06,
-       "y1": 31.21,
-       "y5": 82.92,
-       "as_of": "2026-11-30"
+       "w1": -3.73,
+       "y1": 30.62,
+       "y5": 79.69,
+       "as_of": "2026-12-01"
       },
       "facts": {
        "name": "The Coca-Cola Company",
        "currency": "USD",
-       "price": 95.94,
-       "market_cap": 412724527104,
+       "price": 93.98,
+       "market_cap": 404292796416,
        "country": "United States",
        "industry": "Beverages - Non-Alcoholic",
        "website": "https://www.coca-colacompany.com",
@@ -1624,7 +1546,7 @@
         "mean": 1.69,
         "analysts": 25,
         "target_mean": 99.84,
-        "upside": 4.1,
+        "upside": 6.2,
         "breakdown": {
          "buy": 21,
          "hold": 4,
@@ -1661,82 +1583,234 @@
       }
      },
      {
-      "headline": "Walmart Leads Black Friday Retail Outperformance via Grocery Strength",
-      "company": "Walmart Inc.",
-      "ticker": "WMT",
-      "country": "United States",
-      "profile": "Walmart Inc. is the world's largest retail corporation, operating a global network of hypermarkets, discount department stores, and grocery outlets.",
-      "why_it_matters": "Strong grocery-driven Black Friday results highlight consumer staples retail resilience and market share gains during value-focused consumer shopping environments.",
+      "headline": "Altria Boosts Profitability via Cigarette Exports and Duty Drawbacks",
+      "company": "Altria Group, Inc.",
+      "ticker": "MO",
+      "country": "USA",
+      "profile": "A leading U.S. tobacco corporation and the parent company of Philip Morris USA, dominant in the domestic cigarette market.",
+      "why_it_matters": "The use of duty drawbacks and export markets provides a crucial margin cushion as the company manages the long-term decline of the U.S. cigarette market.",
       "what_happened": {
-       "strategy": "Utilizing store scale and price leadership in essentials to attract budget-conscious household spending during peak holiday retail periods.",
-       "event": "Walmart outpaced retail competitors on Black Friday, leaning heavily into grocery offerings as shoppers sought better consumer deals.",
-       "why": "Persistent inflationary pressures led consumers to focus holiday shopping on value options and essential food items rather than discretionary goods."
+       "strategy": "Navigating declining domestic cigarette volumes by optimizing pricing and expanding into export markets and alternative products.",
+       "event": "The company reported that cigarette exports and duty drawback benefits significantly improved profitability in its smokeable products segment.",
+       "why": "Firmer pricing and stronger contract manufacturing for international markets offset domestic pressures during the September 2026 quarter."
       },
-      "url": "https://finance.yahoo.com/media-advertising/articles/walmart-wins-black-friday-leans-213248300.html",
-      "source": "MediaPost",
-      "image": "https://s.yimg.com/lo/mysterio/api/77ae66f385481d506c4dfe36a0c6fcb39bdd2d94f232f350a5a58c13e80691e9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmediapost_446%2Fb148574c7d3c25344fa90cfc27001784.jpg",
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-altria-group-mo-181508528.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/49fd35842fa406b4e07362982d488021.jpg",
+      "published": "2026-12-01",
       "related": [
-       "WMT",
-       "MA",
-       "TGT"
+       "MO",
+       "PM"
       ],
       "link_verified": true,
-      "symbol": "WMT",
+      "symbol": "MO",
       "growth": {
-       "w1": 0.35,
-       "y1": 17.66,
-       "y5": 177.39,
-       "as_of": "2026-11-30"
+       "w1": 1.1,
+       "y1": 27.9,
+       "y5": 75.95,
+       "as_of": "2026-12-01"
       },
       "facts": {
-       "name": "Walmart Inc.",
+       "name": "Altria Group, Inc.",
        "currency": "USD",
-       "price": 130.03,
-       "market_cap": 1034788995072,
+       "price": 75.64,
+       "market_cap": 125822369792,
        "country": "United States",
-       "industry": "Discount Stores",
-       "website": "https://www.stock.walmart.com",
-       "logo": "https://www.google.com/s2/favicons?domain=stock.walmart.com&sz=128",
-       "exchange": "NasdaqGS",
+       "industry": "Tobacco",
+       "website": "https://www.altria.com",
+       "logo": "https://www.google.com/s2/favicons?domain=altria.com&sz=128",
+       "exchange": "NYSE",
        "partial": false,
        "consensus": {
-        "rating": "Buy",
-        "mean": 1.55,
-        "analysts": 41,
-        "target_mean": 136.8,
-        "upside": 5.2,
+        "rating": "Hold",
+        "mean": 2.6,
+        "analysts": 7,
+        "target_mean": 73.57,
+        "upside": -2.7,
         "breakdown": {
-         "buy": 38,
-         "hold": 5,
+         "buy": 3,
+         "hold": 6,
          "sell": 1
         }
        },
-       "ratings_ticker": "WMT",
+       "ratings_ticker": "MO",
        "ratings": [
         {
-         "firm": "BTIG",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "reit",
-         "date": "2026-11-12",
-         "target": 140.0
-        },
-        {
-         "firm": "Mizuho",
-         "grade": "Outperform",
-         "rating": "buy",
+         "firm": "Barclays",
+         "grade": "Underweight",
+         "rating": "sell",
          "action": "main",
-         "date": "2026-11-10",
-         "target": 135.0
+         "date": "2026-11-02",
+         "target": 60.0
         },
         {
          "firm": "UBS",
          "grade": "Buy",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-09",
-         "target": 149.0
+         "date": "2026-10-31",
+         "target": 83.0
+        },
+        {
+         "firm": "Citigroup",
+         "grade": "Neutral",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-30",
+         "target": 72.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Costco Faces Short Interest and Earnings Scrutiny",
+      "company": "Costco Wholesale Corporation",
+      "ticker": "COST",
+      "country": "USA",
+      "profile": "A leading global membership-only warehouse club providing a wide range of groceries and general merchandise at discounted prices.",
+      "why_it_matters": "As a sector bellwether, Costco's upcoming earnings and the new short interest from a prominent investor will be key indicators of consumer resilience.",
+      "what_happened": {
+       "strategy": "Maintaining high membership renewal rates and steady volume growth through its low-margin, high-volume warehouse model.",
+       "event": "Costco shares declined ahead of December 10 earnings as Michael Burry revealed a short position against the warehouse retailer.",
+       "why": "Market caution is rising due to high-profile bearish bets and analyst expectations of an uneventful first quarter."
+      },
+      "url": "https://finance.yahoo.com/markets/stocks/articles/costco-stocks-move-lower-ahead-185437048.html",
+      "source": "GuruFocus.com",
+      "image": "https://s.yimg.com/lo/mysterio/api/0e03c598111cb73cafa6fb6b9a36b71f7b5d71908ceeb3e7f629447c6bfb021f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fuserupload.gurufocus.com%2F2127804505239273472.png",
+      "published": "2026-12-01",
+      "related": [
+       "COST"
+      ],
+      "link_verified": true,
+      "symbol": "COST",
+      "growth": {
+       "w1": -1.34,
+       "y1": 18.1,
+       "y5": 103.28,
+       "as_of": "2026-12-01"
+      },
+      "facts": {
+       "name": "Costco Wholesale Corporation",
+       "currency": "USD",
+       "price": 1077.06,
+       "market_cap": 477276930048,
+       "country": "United States",
+       "industry": "Discount Stores",
+       "website": "https://www.costco.com",
+       "logo": "https://www.google.com/s2/favicons?domain=costco.com&sz=128",
+       "exchange": "NasdaqGS",
+       "partial": false,
+       "consensus": {
+        "rating": null,
+        "mean": null,
+        "analysts": 36,
+        "target_mean": 1087.86,
+        "upside": 1.0,
+        "breakdown": {
+         "buy": 25,
+         "hold": 15,
+         "sell": 2
+        }
+       },
+       "ratings_ticker": "COST",
+       "ratings": [
+        {
+         "firm": "Bernstein",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-11",
+         "target": 1155.0
+        },
+        {
+         "firm": "JP Morgan",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-05",
+         "target": 1150.0
+        },
+        {
+         "firm": "CICC",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "init",
+         "date": "2026-10-21",
+         "target": 1050.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Unilever Appoints New President for North American Operations",
+      "company": "Unilever PLC",
+      "ticker": "ULVR.L",
+      "country": "United Kingdom",
+      "profile": "A British multinational consumer goods giant with a massive portfolio of food, beverage, cleaning, and personal care brands.",
+      "why_it_matters": "North America is a critical high-margin market; this leadership change signals a push for more aggressive growth and operational efficiency in the region.",
+      "what_happened": {
+       "strategy": "Strengthening its North American leadership to drive growth in one of its most important global markets.",
+       "event": "Unilever named Yuen Tan, formerly of PepsiCo and Walmart, as President of North America to join its global leadership team.",
+       "why": "The appointment aims to leverage Tan's extensive experience at PepsiCo, Walmart, and Hillhouse to improve regional performance."
+      },
+      "url": "https://finance.yahoo.com/markets/stocks/articles/unilever-lse-ulvr-names-yuen-170906964.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/f2f48e40dea0c2acb17c2c795e0f655f.jpg",
+      "published": "2026-12-01",
+      "related": [
+       "UL",
+       "PEP",
+       "WMT",
+       "UL"
+      ],
+      "link_verified": true,
+      "symbol": "ULVR.L",
+      "growth": {
+       "w1": 2.38,
+       "y1": 2.41,
+       "y5": 20.58,
+       "as_of": "2026-11-30"
+      },
+      "facts": {
+       "name": "Unilever PLC",
+       "currency": "GBp",
+       "price": 4975.5,
+       "market_cap": 107140775936,
+       "country": "United Kingdom",
+       "industry": "Household & Personal Products",
+       "website": "https://www.unilever.com",
+       "logo": "https://www.google.com/s2/favicons?domain=unilever.com&sz=128",
+       "exchange": "LSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 2.4,
+        "analysts": 15,
+        "target_mean": 5328.59,
+        "upside": 7.1,
+        "breakdown": {
+         "buy": 8,
+         "hold": 5,
+         "sell": 2
+        }
+       },
+       "ratings_ticker": "UL",
+       "ratings": [
+        {
+         "firm": "TD Cowen",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-13",
+         "target": 74.0
+        },
+        {
+         "firm": "CICC",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "init",
+         "date": "2025-08-21",
+         "target": null
         }
        ]
       }
@@ -1745,198 +1819,113 @@
    },
    "XLF": {
     "name": "Financials",
-    "updated_at": "2026-12-01T05:06:15Z",
+    "updated_at": "2026-12-02T05:24:02Z",
     "items": [
      {
-      "headline": "JPMorgan Chase Joins $400 Million Municipal Bond Rate Rigging Settlement",
-      "company": "JPMorgan Chase & Co.",
-      "ticker": "JPM",
-      "country": "United States",
-      "profile": "JPMorgan Chase & Co. is the largest financial services firm and bank holding company in the United States, headquartered in New York.",
-      "why_it_matters": "Resolves long-standing regulatory exposure and legal liabilities for major Wall Street banks while incurring a material cash settlement payout.",
+      "headline": "Berkshire Hathaway Chairman Emeritus Warren Buffett Dies at 96",
+      "company": "Berkshire Hathaway Inc.",
+      "ticker": "BRK-B",
+      "country": "USA",
+      "profile": "Berkshire Hathaway is a massive diversified holding company engaged in insurance, rail transportation, energy, and manufacturing, headquartered in Omaha, Nebraska.",
+      "why_it_matters": "Buffett's death removes a key market stabilizer and raises questions about Berkshire's future role as a 'lender of last resort' for the banking sector during crises.",
       "what_happened": {
-       "strategy": "Maintain market leadership in municipal bond underwriting and trading while resolving legacy legal and regulatory disputes.",
-       "event": "JPMorgan Chase and other banks agreed to pay over $400 million to settle municipal bond interest rate rigging claims.",
-       "why": "The settlement resolves allegations that major dealers colluded to manipulate municipal bond bidding processes, inflating costs for US public agencies."
+       "strategy": "Long-term value investing and maintaining a massive cash pile to act as a liquidity provider and shock absorber during global market crises.",
+       "event": "Chairman Emeritus Warren Buffett died at age 96, ending his legendary tenure transforming the firm into a $1.2 trillion conglomerate.",
+       "why": "Natural causes; the death marks a definitive end to an era of leadership, though a succession plan with Greg Abel was already in place."
       },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-joins-400-180842426.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/b3837a3b339cce5d74a481397e92bfa6.jpg",
-      "published": "2026-11-30",
-      "related": [
-       "JPM"
-      ],
-      "link_verified": true,
-      "symbol": "JPM",
-      "growth": {
-       "w1": 1.78,
-       "y1": 2.95,
-       "y5": 102.93,
-       "as_of": "2026-11-30"
-      },
-      "facts": {
-       "name": "JPMorgan Chase & Co.",
-       "currency": "USD",
-       "price": 322.31,
-       "market_cap": 855929520128,
-       "country": "United States",
-       "industry": "Banks - Diversified",
-       "website": "https://www.jpmorganchase.com",
-       "logo": "https://www.google.com/s2/favicons?domain=jpmorganchase.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 2.04,
-        "analysts": 23,
-        "target_mean": 373.65,
-        "upside": 15.9,
-        "breakdown": {
-         "buy": 15,
-         "hold": 11,
-         "sell": 0
-        }
-       },
-       "ratings_ticker": "JPM",
-       "ratings": [
-        {
-         "firm": "UBS",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-02",
-         "target": 400.0
-        },
-        {
-         "firm": "Citigroup",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-15",
-         "target": 350.0
-        },
-        {
-         "firm": "Truist Securities",
-         "grade": "Hold",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-14",
-         "target": 361.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "JPMorgan Chase Deploys $10 Billion Into UK Defense Sector",
-      "company": "JPMorgan Chase & Co.",
-      "ticker": "JPM",
-      "country": "United States",
-      "profile": "JPMorgan Chase & Co. is the largest financial services firm and bank holding company in the United States, headquartered in New York.",
-      "why_it_matters": "Demonstrates aggressive loan and capital deployment into national security infrastructure, creating reliable long-term interest income streams.",
-      "what_happened": {
-       "strategy": "Deploy balance sheet capital into high-growth defense and industrial sectors across key international markets.",
-       "event": "JPMorgan Chase deployed $10 billion into United Kingdom defense companies under a strategic investment plan.",
-       "why": "The bank is capitalizing on rising European defense spending and corporate financing demand across supply chains."
-      },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-jpmorgan-deploys-10-180717240.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-apos-oracle-omaha-010956256.html",
       "source": "MT Newswires",
       "image": null,
-      "published": "2026-11-30",
+      "published": "2026-12-02",
       "related": [
-       "JPM"
+       "BRK-B",
+       "KO",
+       "AXP"
       ],
       "link_verified": true,
-      "symbol": "JPM",
+      "symbol": "BRK-B",
       "growth": {
-       "w1": 1.78,
-       "y1": 2.95,
-       "y5": 102.93,
-       "as_of": "2026-11-30"
+       "w1": -0.6,
+       "y1": 12.81,
+       "y5": 108.63,
+       "as_of": "2026-12-01"
       },
       "facts": {
-       "name": "JPMorgan Chase & Co.",
+       "name": "Berkshire Hathaway Inc.",
        "currency": "USD",
-       "price": 322.31,
-       "market_cap": 855929520128,
+       "price": 573.72,
+       "market_cap": 1218879160320,
        "country": "United States",
-       "industry": "Banks - Diversified",
-       "website": "https://www.jpmorganchase.com",
-       "logo": "https://www.google.com/s2/favicons?domain=jpmorganchase.com&sz=128",
+       "industry": "Insurance - Diversified",
+       "website": "https://www.berkshirehathaway.com",
+       "logo": "https://www.google.com/s2/favicons?domain=berkshirehathaway.com&sz=128",
        "exchange": "NYSE",
        "partial": false,
        "consensus": {
-        "rating": "Buy",
-        "mean": 2.04,
-        "analysts": 23,
-        "target_mean": 373.65,
-        "upside": 15.9,
+        "rating": "Hold",
+        "mean": 2.75,
+        "analysts": 3,
+        "target_mean": 564.67,
+        "upside": -1.6,
         "breakdown": {
-         "buy": 15,
-         "hold": 11,
-         "sell": 0
+         "buy": 1,
+         "hold": 2,
+         "sell": 1
         }
        },
-       "ratings_ticker": "JPM",
+       "ratings_ticker": "BRK-A",
        "ratings": [
         {
          "firm": "UBS",
          "grade": "Buy",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-02",
-         "target": 400.0
+         "date": "2026-10-22",
+         "target": 942405.0
         },
         {
-         "firm": "Citigroup",
-         "grade": "Neutral",
-         "rating": "hold",
+         "firm": "Keefe, Bruyette & Woods",
+         "grade": "Underperform",
+         "rating": "sell",
          "action": "main",
-         "date": "2026-10-15",
-         "target": 350.0
-        },
-        {
-         "firm": "Truist Securities",
-         "grade": "Hold",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-14",
-         "target": 361.0
+         "date": "2026-08-10",
+         "target": 735000.0
         }
        ]
       }
      },
      {
-      "headline": "Mastercard Signs Checkout and Fraud MoU with E-Commerce Giant Temu",
+      "headline": "Mastercard Authorizes $16 Billion Share Buyback and Dividend Hike",
       "company": "Mastercard Incorporated",
       "ticker": "MA",
-      "country": "United States",
-      "profile": "Mastercard Incorporated is the second-largest payment processing network globally, providing transaction processing and financial services from Purchase, New York.",
-      "why_it_matters": "Secures higher cross-border transaction volumes for Mastercard while strengthening payment security and merchant support on a high-growth platform.",
+      "country": "USA",
+      "profile": "Mastercard is the world's second-largest payment processing corporation, providing financial services globally from its headquarters in Purchase, New York.",
+      "why_it_matters": "The massive buyback authorization signals management's confidence in long-term cash flow and provides a significant capital return catalyst for investors.",
       "what_happened": {
-       "strategy": "Expand global payment volume by partnering with rapidly growing global e-commerce platforms.",
-       "event": "Mastercard signed a memorandum of understanding with Temu for smoother checkouts, lower fraud, and local seller support.",
-       "why": "The agreement supports Temu's expanding global consumer base and growing network of local third-party sellers."
+       "strategy": "Expanding its global payments network while returning significant capital to shareholders through consistent share repurchases and dividend growth.",
+       "event": "The board of directors approved a new $16 billion share repurchase program and announced an increase to the company's quarterly dividend.",
+       "why": "Strong financial performance and robust cash flow generation allow the company to maintain aggressive capital return policies despite a competitive landscape."
       },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-just-gave-market-210918676.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/2812f5a1ac00d6190c7ae7ee28a57bfd.jpg",
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-board-directors-announces-quarterly-214500483.html",
+      "source": "Business Wire",
+      "image": "https://media.zenfs.com/en/business-wire.com/aa5923f9922e5505bb780beeea7093e5.jpg_up.jpg",
+      "published": "2026-12-01",
       "related": [
        "MA"
       ],
       "link_verified": true,
       "symbol": "MA",
       "growth": {
-       "w1": 4.45,
-       "y1": 20.57,
-       "y5": 110.77,
-       "as_of": "2026-11-30"
+       "w1": 2.16,
+       "y1": 21.59,
+       "y5": 115.95,
+       "as_of": "2026-12-01"
       },
       "facts": {
        "name": "Mastercard Incorporated",
        "currency": "USD",
-       "price": 663.77,
-       "market_cap": 578260566016,
+       "price": 661.42,
+       "market_cap": 576213286912,
        "country": "United States",
        "industry": "Credit Services",
        "website": "https://www.mastercard.com",
@@ -1945,12 +1934,12 @@
        "partial": false,
        "consensus": {
         "rating": "Strong Buy",
-        "mean": 1.48,
-        "analysts": 39,
-        "target_mean": 722.73,
-        "upside": 8.9,
+        "mean": 1.47,
+        "analysts": 40,
+        "target_mean": 724.54,
+        "upside": 9.5,
         "breakdown": {
-         "buy": 37,
+         "buy": 38,
          "hold": 4,
          "sell": 1
         }
@@ -1985,119 +1974,37 @@
       }
      },
      {
-      "headline": "American Express Updates Platinum Card Hotel and Airport Perks for 2027",
-      "company": "American Express Company",
-      "ticker": "AXP",
-      "country": "United States",
-      "profile": "American Express Company is a major global financial services provider specializing in premium credit card services, based in New York.",
-      "why_it_matters": "Highlights margin management strategies within premium consumer credit card portfolios as issuer travel and reward expense obligations rise.",
-      "what_happened": {
-       "strategy": "Optimize rewards cost structures while sustaining high retention and spending among premium cardholders.",
-       "event": "American Express modified its Platinum Card benefits, placing new terms on its $600 hotel credit starting in 2027.",
-       "why": "The adjustments aim to manage rising partner reward costs alongside updates to airport travel perks."
-      },
-      "url": "https://finance.yahoo.com/personal-finance/credit-cards/article/amex-platinums-benefits-updates-2027-181143354.html",
-      "source": "Yahoo Personal Finance",
-      "image": "https://s.yimg.com/os/creatr-uploaded-images/2025-05/d1bef150-29d5-11f0-b2fd-8ff1695e71ad",
-      "published": "2026-11-30",
-      "related": [
-       "AXP",
-       "DAL",
-       "UBER"
-      ],
-      "link_verified": true,
-      "symbol": "AXP",
-      "growth": {
-       "w1": 2.92,
-       "y1": -13.53,
-       "y5": 107.39,
-       "as_of": "2026-11-30"
-      },
-      "facts": {
-       "name": "American Express Company",
-       "currency": "USD",
-       "price": 315.85,
-       "market_cap": 211793854464,
-       "country": "United States",
-       "industry": "Credit Services",
-       "website": "https://www.americanexpress.com",
-       "logo": "https://www.google.com/s2/favicons?domain=americanexpress.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 2.14,
-        "analysts": 24,
-        "target_mean": 363.92,
-        "upside": 15.2,
-        "breakdown": {
-         "buy": 15,
-         "hold": 14,
-         "sell": 0
-        }
-       },
-       "ratings_ticker": "AXP",
-       "ratings": [
-        {
-         "firm": "UBS",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-11-02",
-         "target": 346.0
-        },
-        {
-         "firm": "Citigroup",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-27",
-         "target": 335.0
-        },
-        {
-         "firm": "JP Morgan",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-26",
-         "target": 365.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Visa Launches VM360 Lifecycle Marketing Platform in Asia Pacific",
+      "headline": "Visa Completes $2.4 Billion Acquisition of Fraud Specialist BioCatch",
       "company": "Visa Inc.",
       "ticker": "V",
-      "country": "United States",
-      "profile": "Visa Inc. is the world's largest payment card network processor, facilitating global electronic funds transfers from San Francisco, California.",
-      "why_it_matters": "Drives recurring non-volume revenue streams and increases client stickiness for Visa across high-growth Asian consumer banking markets.",
+      "country": "USA",
+      "profile": "Visa is the world's largest payment processor, operating a global network that facilitates electronic funds transfers across more than 200 countries.",
+      "why_it_matters": "The acquisition highlights the increasing cost and importance of AI-driven security in the payments ecosystem as fraud becomes more sophisticated and automated.",
       "what_happened": {
-       "strategy": "Grow high-margin value-added services beyond core transaction routing to deepen bank and client integration.",
-       "event": "Visa launched Visa Marketing 360 (VM360), its first customer lifecycle marketing platform, in Asia Pacific.",
-       "why": "The launch meets financial institution demand for personalized customer engagement tools across the customer journey."
+       "strategy": "Diversifying revenue beyond transaction fees by acquiring and integrating advanced technology platforms for fraud prevention, cybersecurity, and behavioral analytics.",
+       "event": "Visa completed its $2.4 billion acquisition of BioCatch, a behavioral biometrics platform, to enhance its fraud intelligence and security tools.",
+       "why": "The deal addresses a sharp rise in AI-driven cyberattacks and growing bank concerns regarding how AI agents interact with payment systems."
       },
-      "url": "https://finance.yahoo.com/media-advertising/articles/visa-unveils-visa-marketing-360-020000519.html",
-      "source": "PR Newswire",
-      "image": "https://s.yimg.com/lo/mysterio/api/54d68d9c79122a650331685b5c98dd5b87c6f8611e4cb1631107159a239dd932/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2Ffcbcfb16005b2eba9990945179d21650.png",
+      "url": "https://finance.yahoo.com/technology/ai/articles/key-ai-worry-visa-biocatch-204502345.html",
+      "source": "American Banker",
+      "image": "https://media.zenfs.com/en/american_banker_655/f27811f89aa1b84878221c50721b4e20.jpg_up.jpg",
       "published": "2026-12-01",
       "related": [
-       "V",
-       "FICO"
+       "V"
       ],
       "link_verified": true,
       "symbol": "V",
       "growth": {
-       "w1": 4.73,
-       "y1": 28.2,
-       "y5": 121.27,
-       "as_of": "2026-11-30"
+       "w1": 1.97,
+       "y1": 28.63,
+       "y5": 123.48,
+       "as_of": "2026-12-01"
       },
       "facts": {
        "name": "Visa Inc.",
        "currency": "USD",
-       "price": 428.75,
-       "market_cap": 799961776128,
+       "price": 424.97,
+       "market_cap": 792909053952,
        "country": "United States",
        "industry": "Credit Services",
        "website": "https://corporate.visa.com",
@@ -2106,13 +2013,13 @@
        "partial": false,
        "consensus": {
         "rating": "Strong Buy",
-        "mean": 1.44,
+        "mean": 1.48,
         "analysts": 38,
         "target_mean": 454.1,
-        "upside": 5.9,
+        "upside": 6.9,
         "breakdown": {
          "buy": 37,
-         "hold": 3,
+         "hold": 4,
          "sell": 1
         }
        },
@@ -2144,29 +2051,187 @@
         }
        ]
       }
+     },
+     {
+      "headline": "SEC Settles Swap Reporting Violation Charges with Morgan Stanley",
+      "company": "Morgan Stanley",
+      "ticker": "MS",
+      "country": "USA",
+      "profile": "Morgan Stanley is a leading global investment bank and wealth management firm headquartered in New York City.",
+      "why_it_matters": "Regulatory settlements in the swap market underscore ongoing compliance risks and operational complexities for major investment banks in the derivatives space.",
+      "what_happened": {
+       "strategy": "Operating as a global leader in investment banking and wealth management while maintaining compliance with complex SEC reporting requirements for derivatives.",
+       "event": "Three units of the firm settled charges with the SEC regarding violations of swap reporting rules, according to a Tuesday announcement.",
+       "why": "The settlement follows an investigation into failures to accurately report swap transactions, which are essential for regulatory oversight of financial markets."
+      },
+      "url": "https://finance.yahoo.com/markets/options/articles/sec-charges-morgan-stanley-units-005204387.html",
+      "source": "MT Newswires",
+      "image": null,
+      "published": "2026-12-02",
+      "related": [
+       "MS"
+      ],
+      "link_verified": true,
+      "symbol": "MS",
+      "growth": {
+       "w1": 3.57,
+       "y1": 3.77,
+       "y5": 83.52,
+       "as_of": "2026-12-01"
+      },
+      "facts": {
+       "name": "Morgan Stanley",
+       "currency": "USD",
+       "price": 174.82,
+       "market_cap": 273251336192,
+       "country": "United States",
+       "industry": "Capital Markets",
+       "website": "https://www.morganstanley.com",
+       "logo": "https://www.google.com/s2/favicons?domain=morganstanley.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 2.31,
+        "analysts": 22,
+        "target_mean": 211.5,
+        "upside": 21.0,
+        "breakdown": {
+         "buy": 11,
+         "hold": 14,
+         "sell": 1
+        }
+       },
+       "ratings_ticker": "MS",
+       "ratings": [
+        {
+         "firm": "UBS",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-02",
+         "target": 240.0
+        },
+        {
+         "firm": "BMO Capital",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-19",
+         "target": 210.0
+        },
+        {
+         "firm": "JP Morgan",
+         "grade": "Neutral",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-16",
+         "target": 198.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "JPMorgan Rolls Out Auto-Vote Plan for Retail Investors",
+      "company": "JPMorgan Chase & Co.",
+      "ticker": "JPM",
+      "country": "USA",
+      "profile": "JPMorgan Chase & Co. is the largest bank in the United States and a global leader in investment banking and financial services.",
+      "why_it_matters": "This shift in proxy voting could significantly consolidate board power by capturing unvoted retail shares, potentially setting a new standard for corporate governance.",
+      "what_happened": {
+       "strategy": "Maintaining its position as the largest U.S. bank while modernizing retail investor engagement and streamlining corporate governance processes.",
+       "event": "The bank introduced an 'auto-vote' plan allowing retail investors to automate proxy voting by deferring their votes to the company's board.",
+       "why": "The move aims to simplify the voting process for small investors and ensure higher participation in board-recommended corporate actions."
+      },
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-rolls-auto-vote-plan-214940626.html",
+      "source": "NY Post",
+      "image": "https://media.zenfs.com/en/ny_post_business_491/331d105cafa88c4260bf02e6c9d3ede1.jpg",
+      "published": "2026-12-01",
+      "related": [
+       "JPM"
+      ],
+      "link_verified": true,
+      "symbol": "JPM",
+      "growth": {
+       "w1": 2.21,
+       "y1": 4.92,
+       "y5": 105.28,
+       "as_of": "2026-12-01"
+      },
+      "facts": {
+       "name": "JPMorgan Chase & Co.",
+       "currency": "USD",
+       "price": 324.11,
+       "market_cap": 860709584896,
+       "country": "United States",
+       "industry": "Banks - Diversified",
+       "website": "https://www.jpmorganchase.com",
+       "logo": "https://www.google.com/s2/favicons?domain=jpmorganchase.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 2.0,
+        "analysts": 24,
+        "target_mean": 374.12,
+        "upside": 15.4,
+        "breakdown": {
+         "buy": 16,
+         "hold": 11,
+         "sell": 0
+        }
+       },
+       "ratings_ticker": "JPM",
+       "ratings": [
+        {
+         "firm": "UBS",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-02",
+         "target": 400.0
+        },
+        {
+         "firm": "Citigroup",
+         "grade": "Neutral",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-15",
+         "target": 350.0
+        },
+        {
+         "firm": "Truist Securities",
+         "grade": "Hold",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-14",
+         "target": 361.0
+        }
+       ]
+      }
      }
     ]
    },
    "XLV": {
     "name": "Health Care",
-    "updated_at": "2026-12-01T05:06:49Z",
+    "updated_at": "2026-12-02T05:24:42Z",
     "items": [
      {
-      "headline": "Summit Therapeutics' Ivonescimab Outperforms Keytruda in Phase 3 Trial",
+      "headline": "Summit’s Ivonescimab Beats Merck’s Keytruda in Phase 3 Lung Cancer Trial",
       "company": "Summit Therapeutics Inc.",
       "ticker": "SMMT",
-      "country": "United States",
-      "profile": "Summit Therapeutics Inc. is an American clinical-stage biopharmaceutical company focused on developing novel oncology therapies, including ivonescimab.",
-      "why_it_matters": "Demonstrating superior progression-free survival against Keytruda positions ivonescimab as a major potential disruption to Merck's market-leading oncology franchise, driving significant market re-evaluation for Summit.",
+      "country": "USA",
+      "profile": "A biopharmaceutical company focused on developing oncology therapies, specifically bispecific antibodies for lung cancer.",
+      "why_it_matters": "This represents a rare head-to-head defeat for the world's top-selling drug, potentially disrupting the oncology market and threatening Merck's long-term revenue dominance.",
       "what_happened": {
-       "strategy": "Developing ivonescimab as a novel bispecific antibody to challenge standard PD-1 therapies in non-small cell lung cancer.",
-       "event": "Summit reported ivonescimab plus chemotherapy extended median progression-free survival by four months versus Keytruda plus chemotherapy in a late-stage trial.",
-       "why": "Positive Phase 3 trial data demonstrated superior progression-free survival efficacy for ivonescimab over Keytruda in non-small cell lung cancer."
+       "strategy": "Merck's Keytruda is the global standard-of-care for non-small cell lung cancer, generating nearly half of Merck's total revenue.",
+       "event": "Summit's ivonescimab achieved superior progression-free survival versus Keytruda in a Phase 3 trial for metastatic squamous NSCLC; SMMT shares surged 92%.",
+       "why": "Ivonescimab is a bispecific antibody targeting both PD-1 and VEGF, which demonstrated better efficacy than PD-1 inhibition alone."
       },
-      "url": "https://finance.yahoo.com/m/fa9d410e-1a13-3bd0-83ee-e94f10b73e73/the-race-for-the-next.html",
-      "source": "Barrons.com",
-      "image": "https://media.zenfs.com/en/Barrons.com/410decf56bf539085f72f8ad2f7ae734.jpg_up.jpg",
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/healthcare/articles/investors-may-respond-merck-mrk-180904619.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/164823fea6cf718c45e1afaceb00b462.jpg",
+      "published": "2026-12-01",
       "related": [
        "MRK",
        "SMMT"
@@ -2174,16 +2239,16 @@
       "link_verified": true,
       "symbol": "SMMT",
       "growth": {
-       "w1": 97.77,
-       "y1": 14.09,
-       "y5": 301.77,
-       "as_of": "2026-11-30"
+       "w1": 123.62,
+       "y1": 36.04,
+       "y5": 379.18,
+       "as_of": "2026-12-01"
       },
       "facts": {
        "name": "Summit Therapeutics Inc.",
        "currency": "USD",
-       "price": 20.41,
-       "market_cap": 16323181568,
+       "price": 23.48,
+       "market_cap": 18778456064,
        "country": "United States",
        "industry": "Biotechnology",
        "website": "https://www.smmttx.com",
@@ -2194,8 +2259,8 @@
         "rating": "Buy",
         "mean": 1.82,
         "analysts": 13,
-        "target_mean": 28.78,
-        "upside": 41.0,
+        "target_mean": 29.23,
+        "upside": 24.5,
         "breakdown": {
          "buy": 11,
          "hold": 5,
@@ -2232,114 +2297,38 @@
       }
      },
      {
-      "headline": "Amgen Settles Patent Litigation for Investigational Opdivo Biosimilar",
-      "company": "Amgen Inc.",
-      "ticker": "AMGN",
-      "country": "United States",
-      "profile": "Amgen Inc. is one of the world's largest independent biotechnology companies, based in the United States.",
-      "why_it_matters": "The settlement removes legal hurdles for Amgen's biosimilar candidate, enhancing visibility into commercial timing and strengthening Amgen's leadership in high-value oncology biosimilars.",
-      "what_happened": {
-       "strategy": "Expanding its biosimilar portfolio with candidate ABP 206, targeting Bristol Myers Squibb's blockbuster oncology drug Opdivo.",
-       "event": "Amgen settled U.S. patent litigation over its investigational Opdivo biosimilar ABP 206, clearing a path toward potential market entry.",
-       "why": "Resolving patent disputes with the originator company enables an earlier commercial launch if FDA approval is granted."
-      },
-      "url": "https://finance.yahoo.com/healthcare/articles/amgen-amgn-fully-valued-opdivo-220824919.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/92dba52533990a2e14218ffea27d58e2.jpg",
-      "published": "2026-11-30",
-      "related": [
-       "AMGN"
-      ],
-      "link_verified": true,
-      "symbol": "AMGN",
-      "growth": {
-       "w1": 3.89,
-       "y1": 35.04,
-       "y5": 134.57,
-       "as_of": "2026-11-30"
-      },
-      "facts": {
-       "name": "Amgen Inc.",
-       "currency": "USD",
-       "price": 466.52,
-       "market_cap": 252346023936,
-       "country": "United States",
-       "industry": "Drug Manufacturers - General",
-       "website": "https://www.amgen.com",
-       "logo": "https://www.google.com/s2/favicons?domain=amgen.com&sz=128",
-       "exchange": "NasdaqGS",
-       "partial": false,
-       "consensus": {
-        "rating": "Hold",
-        "mean": 2.66,
-        "analysts": 30,
-        "target_mean": 440.78,
-        "upside": -5.5,
-        "breakdown": {
-         "buy": 12,
-         "hold": 18,
-         "sell": 5
-        }
-       },
-       "ratings_ticker": "AMGN",
-       "ratings": [
-        {
-         "firm": "Argus Research",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-12",
-         "target": 515.0
-        },
-        {
-         "firm": "Freedom Broker",
-         "grade": "Hold",
-         "rating": "hold",
-         "action": "down",
-         "date": "2026-11-06",
-         "target": 470.0
-        },
-        {
-         "firm": "Leerink Partners",
-         "grade": "Market Perform",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-11-05",
-         "target": 464.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Johnson & Johnson Gains FDA Approval for Varipulse Pro PFA Platform",
+      "headline": "J&J Lowers 2026 Earnings Guidance Following Ollin Biosciences Acquisition",
       "company": "Johnson & Johnson",
       "ticker": "JNJ",
-      "country": "United States",
-      "profile": "Johnson & Johnson is a leading global healthcare conglomerate headquartered in the United States, specializing in pharmaceuticals and medical technology.",
-      "why_it_matters": "FDA approval strengthens J&J's electrophysiology segment as device makers compete aggressively for market share in next-generation pulsed field ablation technologies.",
+      "country": "USA",
+      "profile": "A global healthcare giant operating in pharmaceuticals and medical technology, and one of the largest companies in the sector.",
+      "why_it_matters": "A significant guidance cut from a sector bellwether highlights the high cost of pipeline development and M&A, impacting near-term investor sentiment for the pharmaceutical giant.",
       "what_happened": {
-       "strategy": "Expanding its electrophysiology portfolio to capture market share in the rapidly growing pulsed field ablation market.",
-       "event": "Johnson & Johnson received FDA approval for its Varipulse Pro platform, enabling faster pulsed field ablation procedures for AFib patients.",
-       "why": "The technology provides faster, precise ablation for atrial fibrillation patients, enhancing procedural efficiency for electrophysiologists."
+       "strategy": "J&J is aggressively expanding its immunology and oncology pipelines through M&A to offset upcoming patent expirations on legacy products.",
+       "event": "The company lowered its 2026 adjusted EPS guidance to $10.15–$10.25, a $0.90 decrease from previous estimates.",
+       "why": "The revision accounts for the financial impact of the Ollin Biosciences acquisition, despite positive Phase 2b data for its Crohn's drug Icotrokinra."
       },
-      "url": "https://finance.yahoo.com/healthcare/articles/j-j-nets-fda-approval-160110466.html",
-      "source": "MedTech Dive",
-      "image": "https://media.zenfs.com/en/medtech_dive_335/3aeec27966451fdb91f22ba7d53ea527",
-      "published": "2026-11-30",
-      "related": [],
+      "url": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-lowers-2026-adjusted-222847026.html",
+      "source": "MT Newswires",
+      "image": null,
+      "published": "2026-12-01",
+      "related": [
+       "JNJ",
+       "FDS"
+      ],
       "link_verified": true,
       "symbol": "JNJ",
       "growth": {
-       "w1": 0.34,
-       "y1": 30.95,
-       "y5": 73.77,
-       "as_of": "2026-11-30"
+       "w1": -3.85,
+       "y1": 29.45,
+       "y5": 68.15,
+       "as_of": "2026-12-01"
       },
       "facts": {
        "name": "Johnson & Johnson",
        "currency": "USD",
-       "price": 270.96,
-       "market_cap": 652284788736,
+       "price": 265.81,
+       "market_cap": 639887147008,
        "country": "United States",
        "industry": "Drug Manufacturers - General",
        "website": "https://www.jnj.com",
@@ -2351,7 +2340,7 @@
         "mean": 2.0,
         "analysts": 22,
         "target_mean": 279.85,
-        "upside": 3.3,
+        "upside": 5.3,
         "breakdown": {
          "buy": 16,
          "hold": 5,
@@ -2388,162 +2377,241 @@
       }
      },
      {
-      "headline": "Medtronic Secures FDA Approval for Radial-Access Renal Denervation Catheter",
-      "company": "Medtronic plc",
-      "ticker": "MDT",
-      "country": "Ireland",
-      "profile": "Medtronic plc is one of the world's largest medical technology companies, headquartered in Ireland.",
-      "why_it_matters": "The approval broadens procedural access options for interventionalists, helping drive broader adoption of Medtronic's hypertension ablation technology.",
+      "headline": "Vaxcyte Shares Plunge 22% After Infant Vaccine Trial Misses Benchmarks",
+      "company": "Vaxcyte, Inc.",
+      "ticker": "PCVX",
+      "country": "USA",
+      "profile": "A clinical-stage vaccine company developing high-valent conjugate vaccines to prevent serious bacterial infections.",
+      "why_it_matters": "The results underscore the difficulty of entering the high-stakes pneumococcal vaccine market and provide a competitive reprieve for Pfizer's dominant franchise.",
       "what_happened": {
-       "strategy": "Expanding its renal denervation platform to provide alternative vascular access options for patients with uncontrolled hypertension.",
-       "event": "Medtronic received FDA approval for Symplicity Spyral™+, the first renal denervation catheter in the U.S. optimized for radial access.",
-       "why": "Radial access optimization allows physicians greater flexibility and procedural convenience when treating patients with uncontrolled hypertension."
+       "strategy": "Vaxcyte is developing VAX-31, a pneumococcal vaccine intended to compete with Pfizer’s multi-billion dollar Prevnar franchise in the infant market.",
+       "event": "Shares fell 22.72% after the experimental vaccine missed immune-response benchmarks on four serotypes compared to Pfizer’s established vaccine.",
+       "why": "The trial failed to meet non-inferiority criteria for specific strains, raising concerns about the drug's competitive profile and regulatory path."
       },
-      "url": "https://finance.yahoo.com/healthcare/articles/medtronic-announces-fda-approval-symplicity-212000936.html",
-      "source": "PR Newswire",
-      "image": "https://media.zenfs.com/en/prnewswire.com/69c810dd3f4142be00ffb4d5e61f0bc1.jpg",
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/healthcare/articles/vaxcyte-stocks-plunge-22-72-194302528.html",
+      "source": "GuruFocus.com",
+      "image": "https://s.yimg.com/lo/mysterio/api/4424dcb7df5a99a3a9a3255a0aa13502be8a6635a5a4054aaafe548b6134a8b8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fuserupload.gurufocus.com%2F2127803219655737344.png",
+      "published": "2026-12-01",
       "related": [
-       "MDT"
+       "PCVX",
+       "PFE"
       ],
       "link_verified": true,
-      "symbol": "MDT",
+      "symbol": "PCVX",
       "growth": {
-       "w1": -5.94,
-       "y1": -10.05,
-       "y5": -11.21,
-       "as_of": "2026-11-30"
+       "w1": -20.86,
+       "y1": 9.84,
+       "y5": 144.38,
+       "as_of": "2026-12-01"
       },
       "facts": {
-       "name": "Medtronic plc",
+       "name": "Vaxcyte, Inc.",
        "currency": "USD",
-       "price": 94.74,
-       "market_cap": 121185525760,
-       "country": "Ireland",
-       "industry": "Medical Devices",
-       "website": "https://www.medtronic.com",
-       "logo": "https://www.google.com/s2/favicons?domain=medtronic.com&sz=128",
-       "exchange": "NYSE",
+       "price": 50.0,
+       "market_cap": 7914999296,
+       "country": "United States",
+       "industry": "Biotechnology",
+       "website": "https://vaxcyte.com",
+       "logo": "https://www.google.com/s2/favicons?domain=vaxcyte.com&sz=128",
+       "exchange": "NasdaqGS",
        "partial": false,
        "consensus": {
-        "rating": "Buy",
-        "mean": 1.77,
-        "analysts": 26,
-        "target_mean": 107.73,
-        "upside": 13.7,
+        "rating": null,
+        "mean": null,
+        "analysts": 10,
+        "target_mean": 116.4,
+        "upside": 132.8,
         "breakdown": {
-         "buy": 20,
-         "hold": 10,
+         "buy": 10,
+         "hold": 1,
          "sell": 0
         }
        },
-       "ratings_ticker": "MDT",
+       "ratings_ticker": "PCVX",
        "ratings": [
+        {
+         "firm": "Cantor Fitzgerald",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "reit",
+         "date": "2026-10-12",
+         "target": 120.0
+        },
         {
          "firm": "BTIG",
          "grade": "Buy",
          "rating": "buy",
-         "action": "main",
-         "date": "2026-10-12",
-         "target": 99.0
+         "action": "reit",
+         "date": "2026-10-05",
+         "target": 89.0
         },
         {
-         "firm": "Barclays",
-         "grade": "Equal-Weight",
-         "rating": "hold",
-         "action": "init",
-         "date": "2026-10-07",
-         "target": 95.0
-        },
-        {
-         "firm": "TD Cowen",
+         "firm": "Needham",
          "grade": "Buy",
          "rating": "buy",
-         "action": "reit",
-         "date": "2026-09-30",
-         "target": 110.0
+         "action": "main",
+         "date": "2026-10-05",
+         "target": 122.0
         }
        ]
       }
      },
      {
-      "headline": "Vertex Stock Declines Following Delays to IgA Nephropathy Program",
-      "company": "Vertex Pharmaceuticals Incorporated",
-      "ticker": "VRTX",
-      "country": "United States",
-      "profile": "Vertex Pharmaceuticals Incorporated is a major American biotechnology company specializing in therapies for cystic fibrosis and serious diseases.",
-      "why_it_matters": "Regulatory scrutiny and timeline pushbacks present risks to Vertex's revenue diversification strategy beyond its core cystic fibrosis franchise.",
+      "headline": "Abbott Receives FDA Approval for Next-Generation Amulet 360 Heart Device",
+      "company": "Abbott Laboratories",
+      "ticker": "ABT",
+      "country": "USA",
+      "profile": "A diversified global healthcare leader in medical devices, diagnostics, and nutrition, based in Illinois.",
+      "why_it_matters": "This approval strengthens Abbott's competitive position in the high-growth structural heart market, directly challenging Boston Scientific's market-leading Watchman device.",
       "what_happened": {
-       "strategy": "Diversifying its pipeline beyond cystic fibrosis into renal conditions, including investigational therapies for IgA nephropathy.",
-       "event": "Vertex stock fell following delays to its IgA nephropathy program over potential FDA blood monitoring requirements.",
-       "why": "Concerns that prospective FDA safety monitoring requirements could lengthen development timelines and reduce the drug's commercial competitiveness."
+       "strategy": "Abbott aims to capture market share in the structural heart segment by iterating on its Left Atrial Appendage Occluder (LAAO) technology.",
+       "event": "The FDA approved the Amulet 360 device, a next-generation LAAO designed to reduce stroke risk in patients with atrial fibrillation.",
+       "why": "The approval was granted based on the device's improved sealing and stability features intended for patients not suitable for blood thinners."
       },
-      "url": "https://finance.yahoo.com/healthcare/articles/vertex-sinks-kidney-drug-delay-154000384.html",
-      "source": "BioPharma Dive",
-      "image": "https://media.zenfs.com/en/biopharma_dive_768/e36d70a3849ea73409df7aca9613c259",
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/healthcare/articles/abbott-receives-fda-approval-next-140000215.html",
+      "source": "PR Newswire",
+      "image": "https://s.yimg.com/lo/mysterio/api/61aa5e1a6e51c2d66ce9c464a56697b4a510680c0ba7b926230546d4e38a3755/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2Fcb5313e87143be22bcf18de0a265b6e5.png",
+      "published": "2026-12-01",
       "related": [
-       "VRTX",
-       "BAYN.DE",
-       "JNJ",
-       "IDYA"
+       "ABT"
       ],
       "link_verified": true,
-      "symbol": "VRTX",
+      "symbol": "ABT",
       "growth": {
-       "w1": -3.86,
-       "y1": 19.4,
-       "y5": 176.95,
-       "as_of": "2026-11-30"
+       "w1": -0.51,
+       "y1": -18.09,
+       "y5": -17.27,
+       "as_of": "2026-12-01"
       },
       "facts": {
-       "name": "Vertex Pharmaceuticals Incorporated",
+       "name": "Abbott Laboratories",
        "currency": "USD",
-       "price": 517.73,
-       "market_cap": 131264061440,
+       "price": 104.85,
+       "market_cap": 181594079232,
        "country": "United States",
-       "industry": "Biotechnology",
-       "website": "https://www.vrtx.com",
-       "logo": "https://www.google.com/s2/favicons?domain=vrtx.com&sz=128",
-       "exchange": "NasdaqGS",
+       "industry": "Medical Devices",
+       "website": "https://www.abbott.com",
+       "logo": "https://www.google.com/s2/favicons?domain=abbott.com&sz=128",
+       "exchange": "NYSE",
        "partial": false,
        "consensus": {
         "rating": "Buy",
-        "mean": 1.62,
-        "analysts": 28,
-        "target_mean": 595.36,
-        "upside": 15.0,
+        "mean": 1.54,
+        "analysts": 26,
+        "target_mean": 119.25,
+        "upside": 13.7,
         "breakdown": {
-         "buy": 26,
+         "buy": 23,
          "hold": 5,
-         "sell": 1
+         "sell": 0
         }
        },
-       "ratings_ticker": "VRTX",
+       "ratings_ticker": "ABT",
        "ratings": [
         {
-         "firm": "Barclays",
+         "firm": "Argus Research",
+         "grade": "Hold",
+         "rating": "hold",
+         "action": "down",
+         "date": "2026-10-27",
+         "target": null
+        },
+        {
+         "firm": "Wells Fargo",
          "grade": "Overweight",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-04",
-         "target": 626.0
+         "date": "2026-10-23",
+         "target": 120.0
         },
         {
-         "firm": "JP Morgan",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-03",
-         "target": 570.0
-        },
-        {
-         "firm": "Goldman Sachs",
+         "firm": "Citigroup",
          "grade": "Buy",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-03",
-         "target": 725.0
+         "date": "2026-10-22",
+         "target": 122.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Novo Nordisk Cuts Strategy Roles to Accelerate Obesity Restructuring",
+      "company": "Novo Nordisk A/S",
+      "ticker": "NVO",
+      "country": "Denmark",
+      "profile": "A leading global healthcare company specializing in diabetes and obesity treatments, headquartered in Bagsværd, Denmark.",
+      "why_it_matters": "Restructuring at the top of the obesity market signals that even leaders must optimize costs and strategy as the sector's most lucrative segment becomes increasingly crowded.",
+      "what_happened": {
+       "strategy": "Novo Nordisk is the market leader in GLP-1 therapies but faces intensifying competition and pricing pressure in the obesity market.",
+       "event": "The company is eliminating roles within its product and portfolio strategy department in Denmark as part of an operational restructuring.",
+       "why": "The move is intended to streamline the organization and regain market share as competitors like Eli Lilly ramp up production and new entries."
+      },
+      "url": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-trims-product-strategy-153436932.html",
+      "source": "Investing.com",
+      "image": null,
+      "published": "2026-12-01",
+      "related": [
+       "NVO",
+       "LLY",
+       "NVO"
+      ],
+      "link_verified": true,
+      "symbol": "NOVO-B.CO",
+      "growth": {
+       "w1": 5.22,
+       "y1": -11.59,
+       "y5": -20.46,
+       "as_of": "2026-11-30"
+      },
+      "facts": {
+       "name": "Novo Nordisk A/S",
+       "currency": "DKK",
+       "price": 284.4,
+       "market_cap": 1252823662592,
+       "country": "Denmark",
+       "industry": "Drug Manufacturers - General",
+       "website": "https://www.novonordisk.com",
+       "logo": "https://www.google.com/s2/favicons?domain=novonordisk.com&sz=128",
+       "exchange": "Copenhagen",
+       "partial": false,
+       "consensus": {
+        "rating": "Hold",
+        "mean": 3.04,
+        "analysts": 24,
+        "target_mean": 297.2,
+        "upside": 4.5,
+        "breakdown": {
+         "buy": 5,
+         "hold": 14,
+         "sell": 7
+        }
+       },
+       "ratings_ticker": "NVO",
+       "ratings": [
+        {
+         "firm": "BMO Capital",
+         "grade": "Market Perform",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-12",
+         "target": 40.0
+        },
+        {
+         "firm": "Morgan Stanley",
+         "grade": "Underweight",
+         "rating": "sell",
+         "action": "down",
+         "date": "2026-09-11",
+         "target": 40.0
+        },
+        {
+         "firm": "Goldman Sachs",
+         "grade": "Neutral",
+         "rating": "hold",
+         "action": "down",
+         "date": "2026-03-02",
+         "target": 41.0
         }
        ]
       }
@@ -2552,175 +2620,126 @@
    },
    "XLI": {
     "name": "Industrials",
-    "updated_at": "2026-12-01T05:07:35Z",
+    "updated_at": "2026-12-02T05:25:20Z",
     "items": [
      {
-      "headline": "Uber Secures 87% Stake in Delivery Hero Takeover",
-      "company": "Uber Technologies, Inc.",
-      "ticker": "UBER",
-      "country": "United States",
-      "profile": "Uber Technologies, Inc. is a U.S.-based global mobility and delivery platform operator, ranking as the world's largest ride-hailing and food delivery provider.",
-      "why_it_matters": "This major cross-border acquisition consolidates international food delivery markets, enhancing Uber's scale and improving long-term unit economics in ground transportation and delivery services.",
+      "headline": "FedEx Orders 16 Boeing 777 Freighters to Modernize Air Fleet",
+      "company": "FedEx Corporation",
+      "ticker": "FDX",
+      "country": "USA",
+      "profile": "A global leader in express delivery and logistics services, operating one of the world's largest civil aircraft fleets from its US headquarters.",
+      "why_it_matters": "This is a significant capital commitment that signals long-term confidence in air cargo demand and provides a major order win for Boeing's freighter program.",
       "what_happened": {
-       "strategy": "Uber has been expanding its global delivery footprint and consolidating market share in international food and quick-commerce delivery markets.",
-       "event": "Uber secured an 87% stake in Delivery Hero following the conclusion of the additional acceptance period of its takeover offer on November 24.",
-       "why": "The transaction expands Uber's geographic scale and delivery density across key international consumer markets."
+       "strategy": "Modernizing its global air fleet to improve fuel efficiency and operational reliability while phasing out older, less efficient aircraft models.",
+       "event": "FedEx ordered 16 Boeing 777 freighters, including eight 777F models and eight new-model variants, to replace its aging MD-11 fleet by 2032.",
+       "why": "To accelerate the transition away from aging tri-jet aircraft and leverage more efficient, long-range cargo technology for its global logistics network."
       },
-      "url": "https://finance.yahoo.com/news/uber-secures-87-delivery-hero-145957501.html",
-      "source": "Verdict Food Service",
-      "image": "https://media.zenfs.com/en/verdict_food_service_772/addad3ba84cdae2b4560fc55e90706dd.jpg",
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fedex-orders-16-boeing-cargo-162821459.html",
+      "source": "Investing.com",
+      "image": null,
+      "published": "2026-12-01",
       "related": [
-       "UBER",
-       "DHER.DE"
+       "FDX",
+       "BA",
+       "AIR.PA"
       ],
       "link_verified": true,
-      "symbol": "UBER",
+      "symbol": "FDX",
       "growth": {
-       "w1": 2.76,
-       "y1": -24.79,
-       "y5": 73.26,
-       "as_of": "2026-11-30"
+       "w1": 4.61,
+       "y1": 46.42,
+       "y5": 75.71,
+       "as_of": "2026-12-01"
       },
       "facts": {
-       "name": "Uber Technologies, Inc.",
+       "name": "FedEx Corporation",
        "currency": "USD",
-       "price": 65.84,
-       "market_cap": 134438567936,
+       "price": 322.5,
+       "market_cap": 75529289728,
        "country": "United States",
-       "industry": "Software - Application",
-       "website": "https://www.uber.com",
-       "logo": "https://www.google.com/s2/favicons?domain=uber.com&sz=128",
+       "industry": "Integrated Freight & Logistics",
+       "website": "https://www.fedex.com",
+       "logo": "https://www.google.com/s2/favicons?domain=fedex.com&sz=128",
        "exchange": "NYSE",
        "partial": false,
        "consensus": {
         "rating": "Buy",
-        "mean": 1.58,
-        "analysts": 46,
-        "target_mean": 98.16,
-        "upside": 49.1,
+        "mean": 1.72,
+        "analysts": 26,
+        "target_mean": 354.38,
+        "upside": 9.9,
         "breakdown": {
-         "buy": 41,
-         "hold": 8,
-         "sell": 1
+         "buy": 22,
+         "hold": 5,
+         "sell": 2
         }
        },
-       "ratings_ticker": "UBER",
+       "ratings_ticker": "FDX",
        "ratings": [
         {
-         "firm": "UBS",
+         "firm": "Citigroup",
          "grade": "Buy",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-06",
-         "target": 107.0
+         "date": "2026-11-02",
+         "target": 374.0
         },
         {
-         "firm": "Rosenblatt",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-05",
-         "target": 95.0
-        },
-        {
-         "firm": "Barclays",
+         "firm": "JP Morgan",
          "grade": "Overweight",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-05",
-         "target": 100.0
+         "date": "2026-10-29",
+         "target": 400.0
+        },
+        {
+         "firm": "B of A Securities",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-27",
+         "target": 359.0
         }
        ]
       }
      },
      {
-      "headline": "Airbus Agrees to Sell U.S. Space Unit to Cerberus Capital",
-      "company": "Airbus SE",
-      "ticker": "AIR.PA",
-      "country": "France",
-      "profile": "Airbus SE is a European aerospace manufacturer and the world's largest commercial aircraft maker.",
-      "why_it_matters": "The divestment allows Airbus to reallocate capital toward core aircraft production while restructuring its defense and space division amid changing U.S. defense procurement dynamics.",
-      "what_happened": {
-       "strategy": "Airbus has sought to streamline its space and defense portfolio to focus resources on core commercial aerospace programs and European defense operations.",
-       "event": "Airbus agreed to sell its U.S. space unit to global investment firm Cerberus Capital Management.",
-       "why": "Cerberus aims to invest capital into strengthening domestic satellite engineering, expanding product offerings, and fortifying the local supply chain."
-      },
-      "url": "https://finance.yahoo.com/technology/articles/airbus-sell-us-space-unit-164911873.html",
-      "source": "Manufacturing Dive",
-      "image": "https://media.zenfs.com/en/manufacturing_dive_692/edafb9fb0de12116d62cd93eff4910b0",
-      "published": "2026-11-30",
-      "related": [
-       "AIR.PA",
-       "BA"
-      ],
-      "link_verified": true,
-      "symbol": "AIR.PA",
-      "growth": {
-       "w1": 3.03,
-       "y1": -4.13,
-       "y5": 96.98,
-       "as_of": "2026-11-27"
-      },
-      "facts": {
-       "name": "Airbus SE",
-       "currency": "EUR",
-       "price": 193.54,
-       "market_cap": 152730386432,
-       "country": "Netherlands",
-       "industry": "Aerospace & Defense",
-       "website": "https://www.airbus.com",
-       "logo": "https://www.google.com/s2/favicons?domain=airbus.com&sz=128",
-       "exchange": "Paris",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 1.79,
-        "analysts": 24,
-        "target_mean": 231.54,
-        "upside": 19.6,
-        "breakdown": {
-         "buy": 18,
-         "hold": 6,
-         "sell": 0
-        }
-       },
-       "ratings_ticker": "AIR.PA",
-       "ratings": []
-      }
-     },
-     {
-      "headline": "New York Approves $228 Million Offshore Wind Port Investment Signaling Demand for GE Vernova",
+      "headline": "US House Passes BAAJA Bill to Streamline Infrastructure Permitting",
       "company": "GE Vernova Inc.",
       "ticker": "GEV",
-      "country": "United States",
-      "profile": "GE Vernova Inc. is a U.S.-based energy equipment manufacturer and leading global provider of power generation, grid, and electrification technologies.",
-      "why_it_matters": "State-level port infrastructure investments relieve supply chain bottlenecks for heavy offshore equipment, providing a clear demand catalyst for wind turbine equipment makers like GE Vernova.",
+      "country": "USA",
+      "profile": "A global leader in the electric power industry, providing equipment and services for power generation, transmission, and storage.",
+      "why_it_matters": "Streamlined permitting is a major tailwind for the industrials sector, potentially shortening the cycle from order to installation for massive grid and infrastructure projects.",
       "what_happened": {
-       "strategy": "GE Vernova manufactures wind turbines and power equipment to supply large-scale offshore wind developments along the U.S. East Coast.",
-       "event": "New York state approved a $228 million offshore wind port investment to fund heavy lift capacity, storage, and grid connections at key ports.",
-       "why": "State funding targets critical infrastructure upgrades required to support staging and construction activity for future coastal offshore wind installations."
+       "strategy": "Executing on a massive $9 billion grid modernization deal while navigating lengthy utility interconnection queues that delay project delivery.",
+       "event": "The US House passed the BAAJA permitting bill, which streamlines regulatory approvals for energy, data center, and other critical infrastructure projects.",
+       "why": "Lawmakers aim to reduce interconnection delays that stretch up to 60 months, facilitating the rapid expansion of power infrastructure required for AI."
       },
-      "url": "https://finance.yahoo.com/energy/articles/does-ge-vernova-gev-mean-231459484.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/11bd19fd910728db9a0674706725b4c7.jpg",
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/m/64279bb8-1510-3f2e-a37a-2967a390ec4d/republicans-pass-11th-hour.html",
+      "source": "Investor's Business Daily",
+      "image": "https://media.zenfs.com/en/ibd.com/6cb5b96be7757902ad055ef6b3debdb1.jpg_up.jpg",
+      "published": "2026-12-01",
       "related": [
-       "GEV"
+       "BTC-USD",
+       "CAT",
+       "CRWV",
+       "GEV",
+       "IREN",
+       "WULF"
       ],
       "link_verified": true,
       "symbol": "GEV",
       "growth": {
-       "w1": 2.58,
-       "y1": 29.43,
+       "w1": 11.39,
+       "y1": 39.14,
        "y5": null,
-       "as_of": "2026-11-30"
+       "as_of": "2026-12-01"
       },
       "facts": {
        "name": "GE Vernova Inc.",
        "currency": "USD",
-       "price": 776.26,
-       "market_cap": 205458227200,
+       "price": 802.72,
+       "market_cap": 212461568000,
        "country": "United States",
        "industry": "Specialty Industrial Machinery",
        "website": "https://www.gevernova.com",
@@ -2732,7 +2751,7 @@
         "mean": 1.46,
         "analysts": 33,
         "target_mean": 1148.46,
-        "upside": 47.9,
+        "upside": 43.1,
         "breakdown": {
          "buy": 32,
          "hold": 5,
@@ -2769,153 +2788,242 @@
       }
      },
      {
-      "headline": "Boeing Faces Operational Setbacks From U.S. Visa Restrictions",
-      "company": "The Boeing Company",
-      "ticker": "BA",
-      "country": "United States",
-      "profile": "The Boeing Company is a U.S. aerospace manufacturer and one of the world's largest defense contractors and commercial airplane builders.",
-      "why_it_matters": "Immigration policy hurdles compound existing aerospace labor shortages, threatening development timelines and factory output for major U.S. defense and commercial manufacturers.",
+      "headline": "Caterpillar Reports Record $78 Billion Backlog Amid AI Demand",
+      "company": "Caterpillar Inc.",
+      "ticker": "CAT",
+      "country": "USA",
+      "profile": "The world's leading manufacturer of construction and mining equipment, diesel and natural gas engines, and industrial gas turbines.",
+      "why_it_matters": "The massive backlog provides high revenue visibility through 2027, though the scale of orders presents a significant execution and manufacturing capacity test.",
       "what_happened": {
-       "strategy": "Boeing relies heavily on global engineering talent and specialized technical workforce visas to maintain production schedules across aerospace programs.",
-       "event": "Boeing encountered operational setbacks stemming from tightened visa and immigration restrictions enforced by the Trump administration.",
-       "why": "Restrictive federal visa policies have curtailed foreign engineering talent availability and international technical staff assignments."
+       "strategy": "Leveraging its dominant position in heavy machinery and power systems to capture surging demand from global infrastructure and data center construction.",
+       "event": "Reported a record $78 billion order backlog, nearly doubling year-over-year, including a massive 2-gigawatt order for data center power systems.",
+       "why": "Unprecedented demand for AI data center capacity and infrastructure projects has created a historic surge in orders for heavy equipment and power solutions."
       },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-faces-surprising-setback-trumps-135808137.html",
-      "source": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/market-missed-cat-stocks-drop-180214032.html",
+      "source": "Trefis",
       "image": null,
-      "published": "2026-11-30",
+      "published": "2026-12-01",
       "related": [
-       "BA"
+       "CAT"
       ],
       "link_verified": true,
-      "symbol": "BA",
+      "symbol": "CAT",
       "growth": {
-       "w1": 5.31,
-       "y1": -9.51,
-       "y5": -13.56,
-       "as_of": "2026-11-30"
+       "w1": 9.13,
+       "y1": 3.86,
+       "y5": 208.15,
+       "as_of": "2026-12-01"
       },
       "facts": {
-       "name": "The Boeing Company",
+       "name": "Caterpillar Inc.",
        "currency": "USD",
-       "price": 171.02,
-       "market_cap": 135524786176,
+       "price": 590.01,
+       "market_cap": 269985136640,
        "country": "United States",
-       "industry": "Aerospace & Defense",
-       "website": "https://www.boeing.com",
-       "logo": "https://www.google.com/s2/favicons?domain=boeing.com&sz=128",
+       "industry": "Farm & Heavy Construction Machinery",
+       "website": "https://www.caterpillar.com",
+       "logo": "https://www.google.com/s2/favicons?domain=caterpillar.com&sz=128",
        "exchange": "NYSE",
        "partial": false,
        "consensus": {
-        "rating": "Strong Buy",
-        "mean": 1.39,
-        "analysts": 27,
-        "target_mean": 233.04,
-        "upside": 36.3,
+        "rating": "Buy",
+        "mean": 1.97,
+        "analysts": 26,
+        "target_mean": 807.26,
+        "upside": 36.8,
         "breakdown": {
-         "buy": 25,
-         "hold": 3,
-         "sell": 0
+         "buy": 17,
+         "hold": 11,
+         "sell": 1
         }
        },
-       "ratings_ticker": "BA",
+       "ratings_ticker": "CAT",
        "ratings": [
         {
-         "firm": "Bernstein",
+         "firm": "Evercore ISI Group",
          "grade": "Outperform",
          "rating": "buy",
          "action": "main",
-         "date": "2026-10-29",
-         "target": 223.0
+         "date": "2026-11-10",
+         "target": 833.0
         },
         {
-         "firm": "Jefferies",
+         "firm": "Freedom Broker",
          "grade": "Buy",
          "rating": "buy",
          "action": "main",
-         "date": "2026-10-28",
-         "target": 230.0
+         "date": "2026-11-02",
+         "target": 800.0
         },
         {
-         "firm": "UBS",
-         "grade": "Buy",
-         "rating": "buy",
+         "firm": "DA Davidson",
+         "grade": "Neutral",
+         "rating": "hold",
          "action": "main",
-         "date": "2026-10-28",
-         "target": 240.0
+         "date": "2026-11-02",
+         "target": 685.0
         }
        ]
       }
      },
      {
-      "headline": "Daktronics Appoints Vandana Sriram as Chief Financial Officer",
-      "company": "Daktronics, Inc.",
-      "ticker": "DAKT",
-      "country": "United States",
-      "profile": "Daktronics, Inc. is a U.S.-based designer and manufacturer of electronic scoreboards, programmable display systems, and large-screen video displays.",
-      "why_it_matters": "C-suite leadership transitions at specialized industrial equipment providers guide financial execution and capital allocation through shifting demand and supply chain environments.",
+      "headline": "Uber Launches Fully Driverless Testing and Expands Robotaxi Network",
+      "company": "Uber Technologies, Inc.",
+      "ticker": "UBER",
+      "country": "USA",
+      "profile": "The world's largest ride-hailing and delivery platform, increasingly acting as a marketplace for autonomous vehicle technology.",
+      "why_it_matters": "Uber is consolidating its position as the essential platform for autonomous deployment, reducing reliance on human drivers and improving its long-term margin profile.",
       "what_happened": {
-       "strategy": "Daktronics is focusing on margin enhancement, working capital management, and execution across dynamic electronic display and scoreboard markets.",
-       "event": "Daktronics officially appointed Vandana Sriram as Chief Financial Officer.",
-       "why": "The executive appointment aims to strengthen financial control, strategic planning, and operational growth execution for the company."
+       "strategy": "Transitioning from a human-driven ride-hailing model to a multi-partner autonomous vehicle platform to improve long-term margins and scalability.",
+       "event": "Started fully driverless testing in the Bay Area with partners Nuro and Lucid, while also adding Amazon’s Zoox robotaxis to its network.",
+       "why": "Uber aims to become the primary marketplace for autonomous fleets, leveraging its massive user base to attract robotaxi manufacturers like Zoox and Lucid."
       },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/daktronics-appoints-vandana-sriram-chief-150000203.html",
-      "source": "GlobeNewswire",
-      "image": "https://media.zenfs.com/en/globenewswire.com/562e8c9513a58c544052b272b1192f5d.jpg",
-      "published": "2026-11-30",
+      "url": "https://finance.yahoo.com/technology/articles/uber-uber-starts-fully-driverless-031445791.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/92bcde4ee40ed436afd630773d9ad7ae.jpg",
+      "published": "2026-12-02",
       "related": [
-       "DAKT",
-       "GE",
-       "QTRX"
+       "UBER",
+       "NURO.PVT",
+       "LCID"
       ],
       "link_verified": true,
-      "symbol": "DAKT",
+      "symbol": "UBER",
       "growth": {
-       "w1": 0.82,
-       "y1": -2.32,
-       "y5": 278.89,
-       "as_of": "2026-11-30"
+       "w1": 1.95,
+       "y1": -23.81,
+       "y5": 83.12,
+       "as_of": "2026-12-01"
       },
       "facts": {
-       "name": "Daktronics, Inc.",
+       "name": "Uber Technologies, Inc.",
        "currency": "USD",
-       "price": 18.49,
-       "market_cap": 889233024,
+       "price": 65.96,
+       "market_cap": 134683598848,
        "country": "United States",
-       "industry": "Electronic Components",
-       "website": "https://www.daktronics.com",
-       "logo": "https://www.google.com/s2/favicons?domain=daktronics.com&sz=128",
-       "exchange": "NasdaqGS",
+       "industry": "Software - Application",
+       "website": "https://www.uber.com",
+       "logo": "https://www.google.com/s2/favicons?domain=uber.com&sz=128",
+       "exchange": "NYSE",
        "partial": false,
        "consensus": {
-        "rating": "Strong Buy",
-        "mean": 1.0,
-        "analysts": 3,
-        "target_mean": 33.67,
-        "upside": 82.1,
+        "rating": "Buy",
+        "mean": 1.58,
+        "analysts": 46,
+        "target_mean": 98.16,
+        "upside": 48.8,
         "breakdown": {
-         "buy": 2,
-         "hold": 0,
-         "sell": 0
+         "buy": 41,
+         "hold": 8,
+         "sell": 1
         }
        },
-       "ratings_ticker": "DAKT",
+       "ratings_ticker": "UBER",
        "ratings": [
         {
-         "firm": "Roth Capital",
+         "firm": "UBS",
          "grade": "Buy",
          "rating": "buy",
          "action": "main",
-         "date": "2026-07-02",
-         "target": 29.0
+         "date": "2026-11-06",
+         "target": 107.0
         },
         {
-         "firm": "Craig-Hallum",
+         "firm": "Rosenblatt",
          "grade": "Buy",
          "rating": "buy",
-         "action": "init",
-         "date": "2025-01-22",
-         "target": 26.0
+         "action": "main",
+         "date": "2026-11-05",
+         "target": 95.0
+        },
+        {
+         "firm": "Barclays",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-05",
+         "target": 100.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Bloom Energy Surges on 4.3GW SpaceX Data Center Power Deal",
+      "company": "Bloom Energy Corporation",
+      "ticker": "BE",
+      "country": "USA",
+      "profile": "A manufacturer of solid oxide fuel cells that provide on-site, 'behind-the-meter' power generation for large-scale industrial and data center users.",
+      "why_it_matters": "This massive order validates the role of fuel cells in solving the power bottleneck for the AI industry, representing a significant growth catalyst for the company.",
+      "what_happened": {
+       "strategy": "Providing solid oxide fuel cell technology for on-site power generation to help industrial customers bypass grid constraints and interconnection delays.",
+       "event": "Shares surged 13% following a SpaceX permit filing for 4.3GW of Bloom fuel cells to power a Texas-based AI data center.",
+       "why": "The deal highlights the shift toward 'behind-the-meter' power solutions as data centers seek to avoid 24-to-60-month utility wait times for AI workloads."
+      },
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-soars-13-spacex-143251353.html",
+      "source": "TIKR",
+      "image": "https://media.zenfs.com/en/tikr_258/f19c76e0c528c7c12e4acdae158c9f9e",
+      "published": "2026-12-01",
+      "related": [
+       "BE",
+       "SPCX",
+       "CAT"
+      ],
+      "link_verified": true,
+      "symbol": "BE",
+      "growth": {
+       "w1": 45.27,
+       "y1": 129.68,
+       "y5": 786.19,
+       "as_of": "2026-12-01"
+      },
+      "facts": {
+       "name": "Bloom Energy Corporation",
+       "currency": "USD",
+       "price": 227.22,
+       "market_cap": 67179118592,
+       "country": "United States",
+       "industry": "Electrical Equipment & Parts",
+       "website": "https://www.bloomenergy.com",
+       "logo": "https://www.google.com/s2/favicons?domain=bloomenergy.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 2.1,
+        "analysts": 26,
+        "target_mean": 279.31,
+        "upside": 22.9,
+        "breakdown": {
+         "buy": 17,
+         "hold": 11,
+         "sell": 1
+        }
+       },
+       "ratings_ticker": "BE",
+       "ratings": [
+        {
+         "firm": "RBC Capital",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "reit",
+         "date": "2026-11-09",
+         "target": 335.0
+        },
+        {
+         "firm": "Barclays",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "up",
+         "date": "2026-11-03",
+         "target": 289.0
+        },
+        {
+         "firm": "Citigroup",
+         "grade": "Neutral",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-29",
+         "target": 284.0
         }
        ]
       }
@@ -2924,19 +3032,78 @@
    },
    "XLB": {
     "name": "Materials",
-    "updated_at": "2026-12-01T05:08:19Z",
+    "updated_at": "2026-12-02T05:25:49Z",
     "items": [
      {
-      "headline": "U.S. Tariff Action Targets 14 Trading Partners, Shifting Pricing Power for Steel Producers",
+      "headline": "Congo Suspends Cobalt Exports Creating Global Supply Risk",
+      "company": "Reliance, Inc.",
+      "ticker": "RS",
+      "country": "USA",
+      "profile": "Reliance, Inc. is a leading global diversified metal solutions provider and the largest metals service center in North America.",
+      "why_it_matters": "As the world's largest cobalt producer, a suspension in Congo could cause a significant supply shock, impacting battery manufacturers and the broader materials sector.",
+      "what_happened": {
+       "strategy": "Secure stable battery metal supply chains.",
+       "event": "The Democratic Republic of Congo moved to suspend cobalt exports, creating significant supply risk for battery metals and potentially supporting prices.",
+       "why": "The government move restricts global supply to address market-related objectives or internal regulatory requirements."
+      },
+      "url": "https://finance.yahoo.com/markets/commodities/articles/etfs-best-capture-congo-cobalt-130944402.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/7752a8352c9fb2f12bbf3309e57467fd.jpg",
+      "published": "2026-12-01",
+      "related": [
+       "RS",
+       "SILJ",
+       "CDE",
+       "XME",
+       "IYM",
+       "LIN"
+      ],
+      "link_verified": true,
+      "symbol": "RELIANCE.NS",
+      "growth": {
+       "w1": -2.06,
+       "y1": -12.98,
+       "y5": 17.43,
+       "as_of": "2026-12-02"
+      },
+      "facts": {
+       "name": "Reliance Industries Limited",
+       "currency": "INR",
+       "price": 1345.2,
+       "market_cap": 18203881242624,
+       "country": "India",
+       "industry": "Oil & Gas Refining & Marketing",
+       "website": "https://www.ril.com",
+       "logo": "https://www.google.com/s2/favicons?domain=ril.com&sz=128",
+       "exchange": "NSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Strong Buy",
+        "mean": 1.32,
+        "analysts": 25,
+        "target_mean": 1610.0,
+        "upside": 19.7,
+        "breakdown": {
+         "buy": 24,
+         "hold": 1,
+         "sell": 0
+        }
+       },
+       "ratings_ticker": "RELIANCE.NS",
+       "ratings": []
+      }
+     },
+     {
+      "headline": "US Steel Producers Gain Support from New Tariff Proposals",
       "company": "Nucor Corporation",
       "ticker": "NUE",
-      "country": "United States",
-      "profile": "Nucor Corporation is the largest steel producer in the United States, headquartered in Charlotte, North Carolina.",
-      "why_it_matters": "Renewed trade protectionism directly alters pricing power and margin dynamics for domestic steel and aluminum producers. Investors must weigh potential domestic price support against broader supply chain disruptions and geopolitical trade risks.",
+      "country": "USA",
+      "profile": "Nucor Corporation is the largest steel producer in the United States and the biggest 'mini-mill' steelmaker.",
+      "why_it_matters": "Tariffs can fundamentally shift the competitive landscape for steel, allowing domestic producers to raise prices and improve margins against foreign competition.",
       "what_happened": {
-       "strategy": "U.S. steelmakers rely on domestic production capacity and favorable trade policies to maintain pricing power against low-cost imported metals.",
-       "event": "Washington targeted 14 major trading partners with potential tariffs, placing U.S.-listed steel and aluminum producers in the market spotlight.",
-       "why": "Higher trade barriers at the border aim to reduce foreign import competition and alter domestic metal pricing and cost pressures."
+       "strategy": "Protect domestic market share and pricing.",
+       "event": "The U.S. government is targeting 14 trading partners with tariffs, providing significant support for domestic producers like Nucor and Steel Dynamics.",
+       "why": "New trade barriers are intended to reshape pricing power and reduce import pressure on U.S. manufacturers."
       },
       "url": "https://finance.yahoo.com/markets/stocks/articles/3-u-steel-stocks-tariff-100834717.html",
       "source": "Simply Wall St.",
@@ -2951,16 +3118,16 @@
       "link_verified": true,
       "symbol": "NUE",
       "growth": {
-       "w1": 4.32,
-       "y1": 62.31,
-       "y5": 143.62,
-       "as_of": "2026-11-30"
+       "w1": 8.39,
+       "y1": 67.29,
+       "y5": 156.79,
+       "as_of": "2026-12-01"
       },
       "facts": {
        "name": "Nucor Corporation",
        "currency": "USD",
-       "price": 258.87,
-       "market_cap": 58231296000,
+       "price": 268.83,
+       "market_cap": 60471738368,
        "country": "United States",
        "industry": "Steel",
        "website": "https://nucor.com",
@@ -2972,7 +3139,7 @@
         "mean": 1.47,
         "analysts": 16,
         "target_mean": 304.56,
-        "upside": 17.7,
+        "upside": 13.3,
         "breakdown": {
          "buy": 16,
          "hold": 0,
@@ -3009,91 +3176,179 @@
       }
      },
      {
-      "headline": "SpaceX Starship Launch Scale-Up Could Boost Linde Space Revenue Up to 700% by 2030",
-      "company": "Linde plc",
-      "ticker": "LIN",
-      "country": "United Kingdom",
-      "profile": "Linde plc is the world's largest industrial gas supplier by revenue and market capitalization, headquartered in Woking, United Kingdom.",
-      "why_it_matters": "Commercial space exploration represents a high-margin, high-growth industrial gas application for Linde. Strong expansion in niche technological end-markets helps insulate the industrial gas leader from macroeconomic cyclicality in basic manufacturing.",
+      "headline": "CRH Expands Australian Footprint with Karreman Acquisition",
+      "company": "CRH plc",
+      "ticker": "CRH",
+      "country": "Ireland",
+      "profile": "CRH plc is a leading global building materials group providing solutions for the construction industry.",
+      "why_it_matters": "This acquisition demonstrates CRH's commitment to geographic diversification and its strategy to capture high-growth infrastructure spending in the Australian market.",
       "what_happened": {
-       "strategy": "Linde supplies specialty industrial gases and propellants to aerospace contractors, seeking secular growth outside traditional industrial and chemical manufacturing.",
-       "event": "Morningstar estimated Linde's space revenue could grow up to 700% by 2030 if SpaceX achieves its Starship launch targets.",
-       "why": "Achieving ambitious rocket launch targets requires significant industrial gas supplies, though implementation faces practical architectural and operational hurdles."
+       "strategy": "Expand Australian aggregates footprint for infrastructure growth.",
+       "event": "CRH acquired Karreman Quarries, adding 2.5 million tons of annual production capacity to its Australian operations.",
+       "why": "The deal provides increased exposure to infrastructure projects and strengthens the company's regional market position."
       },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-spacex-starship-could-174603357.html",
-      "source": "Benzinga Prediction Markets",
-      "image": "https://media.zenfs.com/en/benzinga_prediction_markets_613/22cb15cf76c8059eb10393f558797b65.jpg",
-      "published": "2026-11-27",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/crh-strengthen-australian-aggregates-business-164200032.html",
+      "source": "Zacks",
+      "image": "https://media.zenfs.com/en/zacks.com/66de84a4786faab0c6277e9e06d65b1e.jpg_up.jpg",
+      "published": "2026-12-01",
       "related": [
-       "LIN",
-       "SPCX"
+       "CRH",
+       "CX",
+       "VMC"
       ],
       "link_verified": true,
-      "symbol": "0M2B.L",
+      "symbol": "CRH",
       "growth": {
-       "w1": 3.53,
-       "y1": 37.53,
-       "y5": 73.32,
-       "as_of": "2026-11-30"
+       "w1": 2.27,
+       "y1": -19.96,
+       "y5": 99.48,
+       "as_of": "2026-12-01"
       },
       "facts": {
-       "name": "Linde plc",
-       "currency": "EUR",
-       "price": 489.0,
-       "market_cap": null,
-       "country": "United Kingdom",
-       "industry": "",
-       "website": "https://www.linde.com",
-       "logo": "https://www.google.com/s2/favicons?domain=linde.com&sz=128",
-       "exchange": "LSE",
+       "name": "CRH plc",
+       "currency": "USD",
+       "price": 95.79,
+       "market_cap": 63722450944,
+       "country": "Ireland",
+       "industry": "Building Materials",
+       "website": "https://www.crh.com",
+       "logo": "https://www.google.com/s2/favicons?domain=crh.com&sz=128",
+       "exchange": "NYSE",
        "partial": false,
        "consensus": {
-        "rating": null,
-        "mean": null,
-        "analysts": null,
-        "target_mean": null,
-        "upside": null
+        "rating": "Strong Buy",
+        "mean": 1.35,
+        "analysts": 24,
+        "target_mean": 120.79,
+        "upside": 26.1,
+        "breakdown": {
+         "buy": 22,
+         "hold": 1,
+         "sell": 0
+        }
        },
-       "ratings_ticker": "LIN",
+       "ratings_ticker": "CRH",
        "ratings": [
         {
-         "firm": "UBS",
+         "firm": "Wells Fargo",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-06",
+         "target": 107.0
+        },
+        {
+         "firm": "Morgan Stanley",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-04",
+         "target": 129.0
+        },
+        {
+         "firm": "Truist Securities",
          "grade": "Buy",
          "rating": "buy",
          "action": "main",
-         "date": "2026-10-31",
-         "target": 585.0
-        },
-        {
-         "firm": "Citigroup",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-30",
-         "target": 580.0
-        },
-        {
-         "firm": "RBC Capital",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-30",
-         "target": 568.0
+         "date": "2026-11-03",
+         "target": 120.0
         }
        ]
       }
      },
      {
-      "headline": "Freeport-McMoRan Shares Pressured as Copper Heads for Worst Month Since 2022",
+      "headline": "Cemex Extends Cost Savings to Sustain Margin Gains",
+      "company": "Cemex S.A.B. de C.V.",
+      "ticker": "CX",
+      "country": "Mexico",
+      "profile": "Cemex S.A.B. de C.V. is a global building materials company and one of the world's largest cement producers.",
+      "why_it_matters": "Operational efficiency is critical for cement producers facing pricing headwinds; Cemex's ability to maintain margins will be a key differentiator for investors.",
+      "what_happened": {
+       "strategy": "Offset pricing pressures through cost-saving initiatives.",
+       "event": "Cemex is extending cost-reduction programs into 2027 to sustain margin gains and counter falling earnings estimates.",
+       "why": "Management aims to leverage Mexican demand and operational efficiency to close its valuation discount relative to industry peers."
+      },
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cemex-sustain-margin-gains-cost-154800856.html",
+      "source": "Zacks",
+      "image": "https://media.zenfs.com/en/zacks.com/03161e03d3f2a7930395250292bf28c9.jpg_up.jpg",
+      "published": "2026-11-30",
+      "related": [
+       "CX",
+       "CX",
+       "VMC",
+       "MLM"
+      ],
+      "link_verified": true,
+      "symbol": "CEMEXCPO.MX",
+      "growth": {
+       "w1": 10.71,
+       "y1": 5.84,
+       "y5": 54.03,
+       "as_of": "2026-12-01"
+      },
+      "facts": {
+       "name": "CEMEX, S.A.B. de C.V.",
+       "currency": "MXN",
+       "price": 20.47,
+       "market_cap": 295372357632,
+       "country": "Mexico",
+       "industry": "Building Materials",
+       "website": "https://www.cemex.com",
+       "logo": "https://www.google.com/s2/favicons?domain=cemex.com&sz=128",
+       "exchange": "Mexico",
+       "partial": false,
+       "consensus": {
+        "rating": "Strong Buy",
+        "mean": 1.33,
+        "analysts": 6,
+        "target_mean": 27.09,
+        "upside": 32.3,
+        "breakdown": {
+         "buy": 6,
+         "hold": 0,
+         "sell": 0
+        }
+       },
+       "ratings_ticker": "CX",
+       "ratings": [
+        {
+         "firm": "Scotiabank",
+         "grade": "Sector Outperform",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-27",
+         "target": 13.8
+        },
+        {
+         "firm": "RBC Capital",
+         "grade": "Sector Perform",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-27",
+         "target": 13.75
+        },
+        {
+         "firm": "Citigroup",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "up",
+         "date": "2026-10-15",
+         "target": 12.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Copper Prices Hit Worst Monthly Performance Since 2022",
       "company": "Freeport-McMoRan Inc.",
       "ticker": "FCX",
-      "country": "United States",
+      "country": "USA",
       "profile": "Freeport-McMoRan Inc. is one of the world's largest publicly traded copper producers, headquartered in Phoenix, Arizona.",
-      "why_it_matters": "Freeport-McMoRan's valuation and free cash flow generation are acutely sensitive to copper price swings. A sharp monthly downturn highlights ongoing volatility in industrial metals driven by shifting macroeconomic and global demand sentiment.",
+      "why_it_matters": "As a bellwether for global economic health, the slump in copper prices directly impacts the profitability and stock valuations of major diversified miners.",
       "what_happened": {
-       "strategy": "Freeport-McMoRan relies on global copper demand from infrastructure, industrial, and clean-energy applications to drive its cash flows and earnings.",
-       "event": "Copper headed for its worst monthly decline since 2022, pushing Freeport-McMoRan stock down significantly despite 54% analyst price upside.",
-       "why": "Four distinct market forces combined to depress benchmark copper prices during the month, creating sharp downward pressure on mining equities."
+       "strategy": "Maintain leadership in global copper production.",
+       "event": "Copper prices are experiencing their worst monthly performance since 2022, significantly impacting Freeport-McMoRan's stock price.",
+       "why": "A combination of four distinct market forces is driving the sharp decline in copper prices despite long-term demand optimism."
       },
       "url": "https://finance.yahoo.com/markets/commodities/articles/copper-headed-worst-month-since-170712664.html",
       "source": "24/7 Wall St.",
@@ -3108,16 +3363,16 @@
       "link_verified": true,
       "symbol": "FCX",
       "growth": {
-       "w1": 2.01,
-       "y1": 17.99,
-       "y5": 36.76,
-       "as_of": "2026-11-30"
+       "w1": 9.83,
+       "y1": 21.71,
+       "y5": 44.69,
+       "as_of": "2026-12-01"
       },
       "facts": {
        "name": "Freeport-McMoRan Inc.",
        "currency": "USD",
-       "price": 50.71,
-       "market_cap": 72765603840,
+       "price": 52.42,
+       "market_cap": 75219345408,
        "country": "United States",
        "industry": "Copper",
        "website": "https://fcx.com",
@@ -3129,7 +3384,7 @@
         "mean": 1.74,
         "analysts": 22,
         "target_mean": 78.22,
-        "upside": 54.3,
+        "upside": 49.2,
         "breakdown": {
          "buy": 18,
          "hold": 4,
@@ -3161,88 +3416,6 @@
          "action": "main",
          "date": "2026-10-28",
          "target": 90.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Cemex Extends Cost Savings to 2027 to Offset Pricing Pressure and Earnings Headwinds",
-      "company": "CEMEX, S.A.B. de C.V.",
-      "ticker": "CX",
-      "country": "Mexico",
-      "profile": "Cemex is a major global building materials company and one of the largest cement producers in North America, headquartered in Monterrey, Mexico.",
-      "why_it_matters": "Extending cost-reduction programs demonstrates the aggressive margin defense required by heavy building materials companies facing softening global demand. It also highlights regional performance gaps, where strength in Mexico partially mitigates weakness elsewhere.",
-      "what_happened": {
-       "strategy": "Cemex has pursued operational efficiency and cost savings to support recovery and offset construction market cyclicality.",
-       "event": "Cemex extended its cost-savings initiatives into 2027 to defend operating margins amid earnings headwinds and heavy valuation discounts.",
-       "why": "Downward revisions in earnings estimates and persistent pricing pressures forced the company to extend cost cuts despite solid Mexican demand."
-      },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cemex-sustain-margin-gains-cost-154800856.html",
-      "source": "Zacks",
-      "image": "https://media.zenfs.com/en/zacks.com/03161e03d3f2a7930395250292bf28c9.jpg_up.jpg",
-      "published": "2026-11-30",
-      "related": [
-       "CX",
-       "CX",
-       "VMC",
-       "MLM"
-      ],
-      "link_verified": true,
-      "symbol": "CX",
-      "growth": {
-       "w1": 6.47,
-       "y1": -5.38,
-       "y5": 66.02,
-       "as_of": "2026-11-30"
-      },
-      "facts": {
-       "name": "CEMEX, S.A.B. de C.V.",
-       "currency": "USD",
-       "price": 10.21,
-       "market_cap": 14732545024,
-       "country": "Mexico",
-       "industry": "Building Materials",
-       "website": "https://www.cemex.com",
-       "logo": "https://www.google.com/s2/favicons?domain=cemex.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 1.8,
-        "analysts": 15,
-        "target_mean": 14.74,
-        "upside": 44.3,
-        "breakdown": {
-         "buy": 12,
-         "hold": 3,
-         "sell": 0
-        }
-       },
-       "ratings_ticker": "CX",
-       "ratings": [
-        {
-         "firm": "Scotiabank",
-         "grade": "Sector Outperform",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-27",
-         "target": 13.8
-        },
-        {
-         "firm": "RBC Capital",
-         "grade": "Sector Perform",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-27",
-         "target": 13.75
-        },
-        {
-         "firm": "Citigroup",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "up",
-         "date": "2026-10-15",
-         "target": 12.0
         }
        ]
       }
@@ -3619,7 +3792,8 @@
        ]
       }
      }
-    ]
+    ],
+    "stale": true
    },
    "XLU": {
     "name": "Utilities",
@@ -3869,7 +4043,8 @@
        ]
       }
      }
-    ]
+    ],
+    "stale": true
    },
    "XLRE": {
     "name": "Real Estate",
@@ -4141,7 +4316,8 @@
        "ratings": []
       }
      }
-    ]
+    ],
+    "stale": true
    }
   }
  },
@@ -4160,19 +4336,25 @@
    "gemini-flash-lite-latest"
   ],
   "errors": {
-   "gemini-3.8-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-   "gemini-3.7-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   "gemini-3.8-flash": "no answer within 150s",
+   "gemini-3.7-flash": "no answer within 150s",
+   "gemini-3.6-flash": "no answer within 150s",
+   "gemini-3.5-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+   "gemini-2.5-flash": "404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest featu",
+   "gemini-flash-latest": "no answer within 150s",
+   "gemini-3-flash-preview": "no answer within 150s"
   },
   "ok_calls": {
-   "gemini-3.6-flash": 12
+   "gemini-3.5-flash": 1,
+   "gemini-3-flash-preview": 8
   },
   "last_429": {},
   "probe": null,
   "flash_models_listed": [
-   "gemini-2.5-flash",
    "gemini-2.5-flash-preview-tts",
    "gemini-flash-latest",
    "gemini-flash-lite-latest",
+   "gemini-2.5-flash",
    "gemini-2.5-flash-lite",
    "gemini-2.5-flash-image",
    "gemini-3-flash-preview",

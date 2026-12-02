@@ -99,17 +99,12 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Wall Street futures gained pre-bell on chip stocks while EU officials claimed Europe could challenge the U.S. in industrial AI.",
+    "line": "Apollo's Sløk warned that Fed's Warsh is about to make a major policy mistake reminiscent of Europe's 2011 playbook.",
     "links": [
      {
-      "title": "Chip Still Hip on Wall Street Pre-Bell; Asia, Europe Up",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/chip-still-hip-wall-street-111906913.html",
-      "publisher": "MT Newswires"
-     },
-     {
-      "title": "Europe can beat US and China in industrial AI race, says EU envoy",
-      "url": "https://finance.yahoo.com/technology/ai/articles/europe-beat-us-china-industrial-100003694.html",
-      "publisher": "Financial Times"
+      "title": "Fed's Warsh is 'about to make a big mistake' straight out of Europe's 2011 playbook, Apollo's Sløk warns",
+      "url": "https://finance.yahoo.com/economy/article/feds-warsh-is-about-to-make-a-big-mistake-straight-out-of-europes-2011-playbook-apollos-sl%C3%B8k-warns-183404688.html",
+      "publisher": "Yahoo Finance"
      }
     ]
    }
@@ -177,17 +172,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Rising U.S.-China supply chain risks prompt battery strategy shifts, as trade tensions persist around Nvidia's advanced AI chips.",
+    "line": "Nvidia's role in the AI chip market sparked ongoing debate regarding US export strategies and potential fallout or retaliation risks involving China.",
     "links": [
      {
-      "title": "3 Critical Materials Stocks As US China Supply Chain Risks Reset Battery Investing",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-critical-materials-stocks-us-031225902.html",
-      "publisher": "Simply Wall St."
+      "title": "Jensen Huang has argued chip sales to China will help the US. Not everyone agrees",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-argued-chip-sales-011628966.html",
+      "publisher": "Associated Press"
      },
      {
-      "title": "Trump Says Jensen Huang Has ‘Other Chips in His Brain’ Nobody Knows About, Calls Nvidia Blackwell AI Chips ‘Impossible to Pirate’: ‘China Can’t Copy’",
-      "url": "https://finance.yahoo.com/technology/ai/articles/trump-says-jensen-huang-other-023006859.html",
-      "publisher": "Benzinga"
+      "title": "Nvidia Fallout Raises China Retaliation Risk. Here’s What to Monitor.",
+      "url": "https://finance.yahoo.com/m/ee1f68ae-af6b-3a02-90c7-0027ef46bd98/nvidia-fallout-raises-china.html",
+      "publisher": "Barrons.com"
      }
     ]
    }
@@ -321,8 +316,14 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "An ex-trade chief warned that rushing a US trade deal could negatively impact Canada.",
+    "links": [
+     {
+      "title": "Rushing US Trade Deal Could Hurt Canada, Ex-Trade Chief Warns",
+      "url": "https://finance.yahoo.com/economy/policy/articles/rushing-us-trade-deal-could-231413168.html",
+      "publisher": "Bloomberg"
+     }
+    ]
    }
   },
   {
@@ -388,8 +389,19 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "The US dollar held near a 21-month high as Asian foreign exchange weakened and rate hike persistence kept pressure on the yen.",
+    "links": [
+     {
+      "title": "Asia FX weakens with yen above 160; dollar steady as rate hike bets persist",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-weakens-yen-above-052119303.html",
+      "publisher": "Investing.com"
+     },
+     {
+      "title": "Dollar holds near 21-month high, yen faces rising intervention risk",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-holds-near-21-month-023637039.html",
+      "publisher": "Reuters"
+     }
+    ]
    }
   },
   {
@@ -455,17 +467,12 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "TSMC stock rose after U.S. tariff proposals omitted chips, despite warnings that U.S. rules on Chinese designers could freeze orders.",
+    "line": "SemiAnalysis flagged order cancellations and freezes for TSMC following a new US rule targeting Chinese chip designers.",
     "links": [
      {
       "title": "Warning for TSMC: SemiAnalysis Sees “Order Cancellations and Freezes” After a US Rule on Chinese Chip Designers",
       "url": "https://finance.yahoo.com/technology/articles/warning-tsmc-semianalysis-sees-order-030801482.html",
       "publisher": "TIKR"
-     },
-     {
-      "title": "TSMC Stocks Climb 1.84% as U.S. Tariff Proposal Leaves Chips Off the List",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-climb-1-84-194609822.html",
-      "publisher": "GuruFocus.com"
      }
     ]
    }
@@ -530,19 +537,8 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "The Bank of England warned of rising risks from AI borrowing, while Jamie Dimon criticized U.K. tax hikes affecting JPMorgan.",
-    "links": [
-     {
-      "title": "Bank of England sees growing financial risks as AI borrowing surges",
-      "url": "https://finance.yahoo.com/economy/policy/articles/bank-england-sees-growing-financial-153906001.html",
-      "publisher": "Reuters"
-     },
-     {
-      "title": "Jamie Dimon Loved Britain—Until It Raised Taxes on JPMorgan",
-      "url": "https://finance.yahoo.com/m/1894eda5-8c04-3156-ac60-152e6305696f/jamie-dimon-loved.html",
-      "publisher": "The Wall Street Journal"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -608,19 +604,8 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Microsoft-backed OpenAI challenged an AI copyright ruling in India, where stronger-than-expected GDP growth was reported.",
-    "links": [
-     {
-      "title": "Microsoft-Backed OpenAI Challenges India's AI Copyright Ruling",
-      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-backed-openai-challenges-indias-180004819.html",
-      "publisher": "GuruFocus.com"
-     },
-     {
-      "title": "India's GDP growth beats forecasts as consumers keep spending",
-      "url": "https://finance.yahoo.com/economy/articles/indias-gdp-grows-7-9-104548799.html",
-      "publisher": "Reuters"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -687,17 +672,12 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Oil prices edged up after major OPEC+ members failed to agree on 2027 production targets.",
+    "line": "Oil futures settled mixed as traders assessed OPEC+ decisions and supply outlooks affecting energy markets.",
     "links": [
      {
-      "title": "Seven OPEC+ Producers End Meeting Without Disclosing 2027 Targets",
-      "url": "https://finance.yahoo.com/energy/articles/seven-opec-producers-end-meeting-160500251.html",
-      "publisher": "CNW Group"
-     },
-     {
-      "title": "Major OPEC+ Members Fail to Agree on 2027 Production Targets Amid the Iran War. Oil Prices are Edging Up.",
-      "url": "https://finance.yahoo.com/energy/articles/major-opec-members-fail-agree-125233524.html",
-      "publisher": "International Business Times"
+      "title": "Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook",
+      "url": "https://finance.yahoo.com/m/7e5a147d-cb4d-3fb5-bf26-fd6cfd3fe9d7/oil-settles-mixed-as-traders.html",
+      "publisher": "The Wall Street Journal"
      }
     ]
    }
@@ -764,19 +744,8 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "U.S. defense contractors including Boeing and Redwire report growing defense opportunities linked to Ukraine supply needs.",
-    "links": [
-     {
-      "title": "Redwire Qualifies For Canada’s Defence Drone Marketplace After Supplying 300-Plus Drones To Ukraine – What Investors Need To Know",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/redwire-qualifies-canada-defence-drone-133927217.html",
-      "publisher": "Stocktwits"
-     },
-     {
-      "title": "Can Boeing's Growing Defense Business Support Its Turnaround?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/boeings-growing-defense-business-support-113900510.html",
-      "publisher": "Zacks"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   }
  ],
@@ -800,16 +769,16 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "New U.S. tariffs test the U.S.-China trade truce while Federal Reserve signals and rising Treasury yields impact U.S. stock indexes.",
+   "line": "US equity indexes rose as communication services and technology boosted the AI trade, while Treasury yields climbed amid economic data and policy developments.",
    "links": [
     {
-     "title": "Federal Reserve sends strong signal to stock market investors",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/federal-sends-strong-signal-stock-171700913.html",
-     "publisher": "TheStreet"
+     "title": "Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-communication-221403740.html",
+     "publisher": "MT Newswires"
     },
     {
-     "title": "New Tariffs Test U.S.-China Trade Truce",
-     "url": "https://finance.yahoo.com/m/c5bb096b-2b14-3273-9c02-871792854451/new-tariffs-test-u.s.-china.html",
+     "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
+     "url": "https://finance.yahoo.com/m/25498860-9cc0-3228-b7c7-fbf43edc163f/u.s.-treasury-yields-rise-on.html",
      "publisher": "The Wall Street Journal"
     }
    ]
@@ -827,15 +796,20 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-11-28T05:31:51Z",
- "week_updated_at": "2026-12-01T05:16:27Z",
- "generated_at": "2026-12-01T05:16:27Z",
+ "week_updated_at": "2026-12-02T05:46:11Z",
+ "generated_at": "2026-12-02T05:46:11Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.6-flash": 1
+   "gemini-3.5-flash-lite": 1
   },
   "errors": {
    "gemini-3.8-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-   "gemini-3.7-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   "gemini-3.7-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+   "gemini-3.6-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+   "gemini-3.5-flash": "no answer within 150s",
+   "gemini-2.5-flash": "404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest featu",
+   "gemini-flash-latest": "no answer within 150s",
+   "gemini-3-flash-preview": "no answer within 150s"
   }
  },
  "raw": {
