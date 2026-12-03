@@ -31,9 +31,8 @@
    ]
   },
   "worldbank": {
-   "error1": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=120)",
-   "error2": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=120)",
-   "error3": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=120)"
+   "status": 200,
+   "found": 11
   }
  },
  "players": [
@@ -100,7 +99,7 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Tesla's European vehicle sales rose in November, driven primarily by strong performance in France.",
+    "line": "US EV maker Tesla saw its European sales rise in November, led by strong growth in France.",
     "links": [
      {
       "title": "Tesla's November Europe Sales Rise as France Leads the Growth",
@@ -173,17 +172,12 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "DOJ subpoenas and investigations into Nvidia's chip diversions to China sent shares of Nvidia, Intel, and Sandisk lower.",
+    "line": "Chinese tech giants are rethinking billions in spending on US chipmaker Nvidia following new US export restrictions.",
     "links": [
      {
-      "title": "Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-sinks-5-chip-stocks-154858700.html",
-      "publisher": "TIKR"
-     },
-     {
-      "title": "NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-falls-3-doj-subpoenas-145812238.html",
-      "publisher": "24/7 Wall St."
+      "title": "China's Tech Giants Rethink Billions in Nvidia Spending After New US Export Curbs",
+      "url": "https://finance.yahoo.com/technology/ai/articles/chinas-tech-giants-rethink-billions-231301648.html",
+      "publisher": "International Business Times"
      }
     ]
    }
@@ -251,7 +245,7 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Shell began water injection operations at its Vito field in the US Gulf of Mexico to enhance oil recovery.",
+    "line": "Shell initiated water injection operations at the Vito field in the US Gulf of Mexico to boost oil recovery.",
     "links": [
      {
       "title": "Shell begins water injection at Vito field in US Gulf of Mexico",
@@ -328,14 +322,8 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Canada is taking US President Trump's threat of new tariffs seriously as officials prepare for potential trade disruptions.",
-    "links": [
-     {
-      "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says",
-      "url": "https://finance.yahoo.com/news/canada-taking-trumps-threat-tariffs-152613439.html",
-      "publisher": "Reuters"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -401,10 +389,15 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "The US dollar strengthened against the yen on Federal Reserve interest-rate hike expectations as intervention concerns mounted.",
+    "line": "The US dollar reached a 20-month high on Fed rate expectations, prompting US and Japanese finance chiefs to hold talks.",
     "links": [
      {
-      "title": "Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus",
+      "title": "Japan, US finance chiefs to hold online meeting Thursday as yen slumps",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/japan-us-finance-chiefs-hold-014517015.html",
+      "publisher": "Reuters"
+     },
+     {
+      "title": "Dollar gains on Fed expectations, yen eyed for intervention",
       "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-holds-near-21-month-023637039.html",
       "publisher": "Reuters"
      }
@@ -474,17 +467,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Increased Washington scrutiny and DOJ probes into chip smuggling pulled down US semiconductor stocks including Nvidia, Intel, and AMD.",
+    "line": "Tesla is considering Intel to manufacture its AI chips as its Terafab joint venture faces production delays.",
     "links": [
      {
-      "title": "NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-falls-3-doj-subpoenas-145812238.html",
-      "publisher": "24/7 Wall St."
+      "title": "Update: Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing",
+      "url": "https://finance.yahoo.com/technology/articles/market-chatter-tesla-spacex-joint-204242146.html",
+      "publisher": "MT Newswires"
      },
      {
-      "title": "Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-after-a-2-trillion-rebound-as-washington-scrutiny-builds-alphacheck-144328031.html",
-      "publisher": "Yahoo Finance"
+      "title": "Plot Twist: Tesla Weighs Intel to Make Its AI Chips as Musk’s Terafab Slips",
+      "url": "https://finance.yahoo.com/technology/ai/articles/plot-twist-tesla-weighs-intel-202233430.html",
+      "publisher": "TIKR"
      }
     ]
    }
@@ -549,14 +542,8 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "The Bank of England flagged mounting financial stability risks associated with a surge in borrowing for artificial intelligence investments.",
-    "links": [
-     {
-      "title": "Bank of England sees growing financial risks as AI borrowing surges",
-      "url": "https://finance.yahoo.com/economy/policy/articles/bank-england-sees-growing-financial-153906001.html",
-      "publisher": "Reuters"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -622,7 +609,7 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Honda redirected its electric vehicle growth plans to India after scrapping its expansion strategy in the US.",
+    "line": "Honda redirected its electric vehicle growth strategy to India after scrapping its plans for the US market.",
     "links": [
      {
       "title": "Honda turns to India for EV growth after scrapping US plans",
@@ -696,7 +683,7 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Brent crude climbed above $95 as US oil major ExxonMobil prepared to boost upstream production amid OPEC decisions.",
+    "line": "Brent crude oil climbed above $95 per barrel as US major ExxonMobil moved to boost upstream production.",
     "links": [
      {
       "title": "Oil Market Midweek Wrap: Brent Rises Above $95, OPEC Delays 2027 Production Numbers, ExxonMobil To Boost Upstream Production",
@@ -768,7 +755,7 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "SpaceX stock dropped as Ukrainian organizations challenged Elon Musk's Starlink deal with the Federal Communications Commission.",
+    "line": "SpaceX stock fell as Ukrainian groups challenged the company's Starlink deal with the US FCC.",
     "links": [
      {
       "title": "SpaceX Stock Falls as Ukraine Groups Challenge Musk's Starlink Deal With the FCC",
@@ -799,11 +786,16 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "Trump targeted 14 trading partners with new tariffs, presenting economic challenges that Wall Street may find difficult to overcome.",
+   "line": "The 10-Year Treasury yield rose back above 5% following elevated labor data, posing a warning sign for US stock markets.",
    "links": [
     {
-     "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks.",
-     "url": "https://finance.yahoo.com/economy/policy/articles/trump-just-targeted-14-trading-163607959.html",
+     "title": "Treasury Yields Remain Elevated as Labor Data Comes In",
+     "url": "https://finance.yahoo.com/m/3df3d8b1-6b8c-3934-b53c-7297b4b13a79/treasury-yields-remain.html",
+     "publisher": "The Wall Street Journal"
+    },
+    {
+     "title": "The 10-Year Treasury Yield Is Back Above 5%, and That’s a Warning Sign for Stocks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/10-treasury-yield-back-above-204214844.html",
      "publisher": "24/7 Wall St."
     }
    ]
@@ -821,15 +813,15 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-11-28T05:31:51Z",
- "week_updated_at": "2026-12-02T19:40:05Z",
- "generated_at": "2026-12-02T19:40:05Z",
+ "week_updated_at": "2026-12-03T05:25:34Z",
+ "generated_at": "2026-12-03T05:25:34Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.6-flash": 1
   },
   "errors": {
    "gemini-3.8-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-   "gemini-3.7-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   "gemini-3.7-flash": "429 quota=GenerateRequestsPerDayPerProjectPerModel-FreeTier limit=20 retry=9427s msg=You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https:/"
   }
  },
  "raw": {
