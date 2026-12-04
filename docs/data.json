@@ -1,8 +1,6 @@
 {
  "generated_at": "2026-12-04T05:01:18Z",
- "notices": [
-  "Stories not refreshed for: Communication Services, Utilities (showing previous stories where available)."
- ],
+ "notices": [],
  "model": "gemini-3.5-flash-lite",
  "market": {
   "rows": [
@@ -191,7 +189,7 @@
   }
  },
  "stories": {
-  "updated_at": "2026-12-04T05:17:45Z",
+  "updated_at": "2026-12-04T14:09:14Z",
   "sectors": {
    "XLK": {
     "name": "Information Technology",
@@ -497,283 +495,121 @@
    },
    "XLC": {
     "name": "Communication Services",
-    "updated_at": "2026-12-03T05:10:28Z",
+    "updated_at": "2026-12-04T14:03:36Z",
     "items": [
      {
-      "headline": "GTA VI Generates Estimated $4.7 Billion in Record-Breaking Launch Week",
-      "company": "Take-Two Interactive",
-      "ticker": "TTWO",
-      "country": "USA",
-      "profile": "A leading global developer and publisher of interactive entertainment, known for the Grand Theft Auto and NBA 2K franchises.",
-      "why_it_matters": "The massive financial success of GTA VI sets a new benchmark for the industry and validates high-budget 'tentpole' gaming strategies for investors.",
+      "headline": "YouTube Weighs Opening Ad Inventory to Third-Party Platforms",
+      "company": "Alphabet Inc.",
+      "ticker": "GOOGL",
+      "country": "United States",
+      "profile": "Alphabet Inc. is a global technology conglomerate and the world's largest digital advertising provider, headquartered in Mountain View, California.",
+      "why_it_matters": "Opening YouTube inventory to independent ad-tech platforms would represent a major strategic shift, unlocking new programmatic demand while potentially easing antitrust pressures on Alphabet's advertising ecosystem.",
       "what_happened": {
-       "strategy": "Launching Grand Theft Auto VI as a generation-defining title to drive long-term engagement and record-breaking revenue for the interactive entertainment segment.",
-       "event": "Research firm Alinea Analytics estimated GTA VI sold 53 million copies in its first week, generating $4.7 billion in revenue.",
-       "why": "Massive consumer anticipation for the sequel to the second-best-selling video game of all time drove unprecedented launch-week demand."
+       "strategy": "Alphabet historically maintained a walled-garden approach, restricting YouTube's ad inventory predominantly to its proprietary buying tools to protect margins.",
+       "event": "YouTube is considering opening its advertising inventory to third-party ad platforms, prompting an 8% surge in Trade Desk shares.",
+       "why": "Alphabet faces mounting regulatory scrutiny over its ad-tech dominance and seeks to tap incremental digital advertiser budgets through external demand channels."
       },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/gta-6-marks-biggest-us-180516965.html",
-      "source": "Stocktwits",
-      "image": "https://media.zenfs.com/en/stocktwits_383/f2a45e2fab8487b05a10c7ec63699f41.jpg_up.jpg",
-      "published": "2026-12-02",
+      "url": "https://finance.yahoo.com/media-advertising/articles/trade-desk-jumps-8-youtube-134227334.html",
+      "source": "Investing.com",
+      "image": null,
+      "published": "2026-12-04",
       "related": [
-       "TTWO",
-       "7974.T"
+       "TTD",
+       "GOOGN"
       ],
       "link_verified": true,
-      "symbol": "TTWO",
+      "symbol": "GOOGL",
       "growth": {
-       "w1": 5.7,
-       "y1": -2.65,
-       "y5": 48.9,
-       "as_of": "2026-12-02"
+       "w1": 6.81,
+       "y1": -8.74,
+       "y5": 105.43,
+       "as_of": "2026-12-03"
       },
       "facts": {
-       "name": "Take-Two Interactive Software, Inc.",
+       "name": "Alphabet Inc.",
        "currency": "USD",
-       "price": 240.29,
-       "market_cap": 44985528320,
+       "price": 291.71,
+       "market_cap": 3586282487808,
        "country": "United States",
-       "industry": "Electronic Gaming & Multimedia",
-       "website": "https://www.take2games.com",
-       "logo": "https://www.google.com/s2/favicons?domain=take2games.com&sz=128",
+       "industry": "Internet Content & Information",
+       "website": "https://abc.xyz",
+       "logo": "https://www.google.com/s2/favicons?domain=abc.xyz&sz=128",
        "exchange": "NasdaqGS",
        "partial": false,
        "consensus": {
         "rating": "Strong Buy",
-        "mean": 1.21,
-        "analysts": 28,
-        "target_mean": 287.64,
-        "upside": 19.7,
+        "mean": 1.39,
+        "analysts": 54,
+        "target_mean": 394.39,
+        "upside": 35.2,
         "breakdown": {
-         "buy": 27,
-         "hold": 0,
-         "sell": 1
+         "buy": 53,
+         "hold": 6,
+         "sell": 0
         }
        },
-       "ratings_ticker": "TTWO",
+       "ratings_ticker": "GOOGL",
        "ratings": [
         {
-         "firm": "UBS",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-10",
-         "target": 295.0
-        },
-        {
-         "firm": "BTIG",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "reit",
-         "date": "2026-11-10",
-         "target": 262.0
-        },
-        {
-         "firm": "Macquarie",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "init",
-         "date": "2026-11-07",
-         "target": 300.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Netflix Named Final Bidder for 2030 World Cup Rights",
-      "company": "Netflix",
-      "ticker": "NFLX",
-      "country": "USA",
-      "profile": "The world's largest subscription video-on-demand service, providing movies, television series, and increasingly, live sports content.",
-      "why_it_matters": "A $2 billion bid for the World Cup signals a major escalation in the streaming 'sports wars,' impacting content cost structures across the sector.",
-      "what_happened": {
-       "strategy": "Transitioning from a pure-play entertainment streamer to a live sports destination to capture broader audiences and higher advertising premiums.",
-       "event": "Netflix emerged as one of three final bidders for the 2030 World Cup US rights, with FIFA seeking $2 billion.",
-       "why": "The company seeks high-profile global events to sustain subscriber growth and compete with tech rivals like Amazon and Apple in sports."
-      },
-      "url": "https://finance.yahoo.com/media-advertising/articles/netflix-one-three-final-bidders-203516638.html",
-      "source": "TIKR",
-      "image": "https://media.zenfs.com/en/tikr_258/23bfad8226c816d5d4bc7c6915720b97",
-      "published": "2026-12-02",
-      "related": [
-       "NFLX",
-       "AMZN",
-       "FOXA",
-       "AAPL"
-      ],
-      "link_verified": true,
-      "symbol": "NFLX",
-      "growth": {
-       "w1": 1.33,
-       "y1": -44.95,
-       "y5": -2.35,
-       "as_of": "2026-12-02"
-      },
-      "facts": {
-       "name": "Netflix, Inc.",
-       "currency": "USD",
-       "price": 60.2,
-       "market_cap": 247200825344,
-       "country": "United States",
-       "industry": "Entertainment",
-       "website": "https://www.netflix.com",
-       "logo": "https://www.google.com/s2/favicons?domain=netflix.com&sz=128",
-       "exchange": "NasdaqGS",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 1.92,
-        "analysts": 43,
-        "target_mean": 84.55,
-        "upside": 40.4,
-        "breakdown": {
-         "buy": 33,
-         "hold": 16,
-         "sell": 2
-        }
-       },
-       "ratings_ticker": "NFLX",
-       "ratings": [
-        {
-         "firm": "Wolfe Research",
-         "grade": "Peer Perform",
-         "rating": "hold",
-         "action": "down",
-         "date": "2026-10-22",
-         "target": null
-        },
-        {
-         "firm": "Argus Research",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-22",
-         "target": 95.0
-        },
-        {
-         "firm": "Pivotal Research",
-         "grade": "Hold",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-22",
-         "target": 65.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "AT&T Challenges SpaceX's $8 Billion Airwaves Bid at FCC",
-      "company": "AT&T",
-      "ticker": "T",
-      "country": "USA",
-      "profile": "A major American telecommunications holding company, providing wireless and broadband services as one of the largest carriers in the United States.",
-      "why_it_matters": "The dispute highlights intensifying competition for spectrum and the blurring lines between traditional carriers and satellite providers like SpaceX.",
-      "what_happened": {
-       "strategy": "Acquiring critical mid-band spectrum to enhance 5G network capacity and compete with T-Mobile and Verizon in the wireless market.",
-       "event": "AT&T petitioned the FCC to investigate whether SpaceX used Grain Management as a 'stalking horse' in an $8 billion airwaves auction.",
-       "why": "AT&T alleges the arrangement allowed SpaceX to secure better terms, potentially distorting the competitive landscape for terrestrial and satellite spectrum."
-      },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-stock-slips-overnight-t-014737824.html",
-      "source": "Stocktwits",
-      "image": "https://media.zenfs.com/en/stocktwits_383/104020682c3cd91eb6ead99d31e3646f.jpg",
-      "published": "2026-12-03",
-      "related": [
-       "SPCX",
-       "T",
-       "TMUS"
-      ],
-      "link_verified": true,
-      "symbol": "T",
-      "growth": {
-       "w1": 0.35,
-       "y1": -9.68,
-       "y5": 32.4,
-       "as_of": "2026-12-02"
-      },
-      "facts": {
-       "name": "AT&T Inc.",
-       "currency": "USD",
-       "price": 23.05,
-       "market_cap": 155275706368,
-       "country": "United States",
-       "industry": "Telecom Services",
-       "website": "https://www.att.com",
-       "logo": "https://www.google.com/s2/favicons?domain=att.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 2.21,
-        "analysts": 23,
-        "target_mean": 27.41,
-        "upside": 18.9,
-        "breakdown": {
-         "buy": 13,
-         "hold": 9,
-         "sell": 2
-        }
-       },
-       "ratings_ticker": "T",
-       "ratings": [
-        {
-         "firm": "Evercore ISI Group",
-         "grade": "In-Line",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-11-02",
-         "target": 25.0
-        },
-        {
-         "firm": "Morgan Stanley",
+         "firm": "Wells Fargo",
          "grade": "Overweight",
          "rating": "buy",
          "action": "main",
-         "date": "2026-10-22",
-         "target": 25.0
+         "date": "2026-11-02",
+         "target": 365.0
         },
         {
-         "firm": "Barclays",
-         "grade": "Equal-Weight",
+         "firm": "Citigroup",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-30",
+         "target": 375.0
+        },
+        {
+         "firm": "Bernstein",
+         "grade": "Market Perform",
          "rating": "hold",
          "action": "main",
-         "date": "2026-10-22",
-         "target": 21.0
+         "date": "2026-10-29",
+         "target": 325.0
         }
        ]
       }
      },
      {
-      "headline": "Disney Completes Integration of Hulu and Live TV into Disney+",
+      "headline": "Disney Appoints Former Walmart CEO Doug McMillon to Board",
       "company": "The Walt Disney Company",
       "ticker": "DIS",
-      "country": "USA",
-      "profile": "A global media and entertainment conglomerate with a dominant presence in film, television, theme parks, and direct-to-consumer streaming.",
-      "why_it_matters": "Platform consolidation is a key trend in streaming to improve margins; this move pressures rivals to offer similar 'super-app' experiences.",
+      "country": "United States",
+      "profile": "The Walt Disney Company is a premier global entertainment and media enterprise operating theme parks, streaming services, and studio entertainment, based in Burbank, California.",
+      "why_it_matters": "Adding a seasoned retail leader strengthens Disney's board oversight during ongoing direct-to-consumer monetization efforts and adds key strategic weight ahead of its upcoming CEO transition.",
       "what_happened": {
-       "strategy": "Consolidating multiple streaming platforms into a single, more efficient user interface to reduce churn and improve user experience.",
-       "event": "The company fully integrated Hulu content and Hulu + Live TV into the Disney+ app, creating a unified streaming hub for subscribers.",
-       "why": "Consolidation aims to simplify the user experience, increase engagement across different content types, and improve the overall profitability of the streaming segment."
+       "strategy": "Disney is actively refreshing its board oversight and corporate governance while navigating streaming profitability, park investments, and long-term CEO succession.",
+       "event": "Disney's board of directors appointed Doug McMillon, former president and CEO of Walmart Inc., as a director effective February 2, 2027.",
+       "why": "The appointment brings deep consumer retail, digital supply chain, and global operational leadership to Disney's board during a transformative strategic phase."
       },
-      "url": "https://finance.yahoo.com/media-advertising/articles/walt-disney-dis-integrates-hulu-221547490.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/e60c085746ac31b56e71607e949cb4ba.jpg",
-      "published": "2026-12-02",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-company-board-appoints-211500887.html",
+      "source": "Business Wire",
+      "image": null,
+      "published": "2026-12-03",
       "related": [
-       "DIS"
+       "DIS",
+       "WMT"
       ],
       "link_verified": true,
       "symbol": "DIS",
       "growth": {
-       "w1": 4.58,
-       "y1": 25.3,
-       "y5": -10.77,
-       "as_of": "2026-12-02"
+       "w1": 3.46,
+       "y1": 22.9,
+       "y5": -11.13,
+       "as_of": "2026-12-03"
       },
       "facts": {
        "name": "The Walt Disney Company",
        "currency": "USD",
-       "price": 131.35,
-       "market_cap": 224349716480,
+       "price": 129.95,
+       "market_cap": 221958455296,
        "country": "United States",
        "industry": "Entertainment",
        "website": "https://thewaltdisneycompany.com",
@@ -785,7 +621,7 @@
         "mean": 1.56,
         "analysts": 31,
         "target_mean": 131.34,
-        "upside": -0.0,
+        "upside": 1.1,
         "breakdown": {
          "buy": 27,
          "hold": 4,
@@ -822,39 +658,37 @@
       }
      },
      {
-      "headline": "Meta Negotiates for Massive Google TPU Capacity for AI Training",
-      "company": "Meta Platforms",
+      "headline": "Meta Platforms Declares $0.525 Quarterly Cash Dividend",
+      "company": "Meta Platforms, Inc.",
       "ticker": "META",
-      "country": "USA",
-      "profile": "The world's largest social media company, operating platforms like Facebook and Instagram while investing heavily in artificial intelligence.",
-      "why_it_matters": "Cross-competitor infrastructure deals show the extreme demand for AI compute and potential shifts in the semiconductor and cloud landscape for communication giants.",
+      "country": "United States",
+      "profile": "Meta Platforms, Inc. is the world's largest social media company, operating Facebook, Instagram, WhatsApp, and Reality Labs from Menlo Park, California.",
+      "why_it_matters": "The dividend declaration demonstrates Meta's resilient cash flow generation and commitment to shareholder returns even amidst elevated AI infrastructure spending.",
       "what_happened": {
-       "strategy": "Investing heavily in artificial intelligence infrastructure to power next-generation social features, advertising tools, and the metaverse.",
-       "event": "Meta is reportedly negotiating for massive TPU compute capacity through Crux AI, a joint venture involving Alphabet and Blackstone.",
-       "why": "The move reflects Meta's urgent need for specialized AI hardware to train large-scale models while diversifying its supply chain beyond Nvidia."
+       "strategy": "Meta balances heavy capital expenditures in artificial intelligence infrastructure with disciplined capital returns to maintain shareholder support.",
+       "event": "Meta's board of directors declared a quarterly cash dividend of $0.525 per share of common stock.",
+       "why": "The payout reflects strong operational cash flows and management's commitment to returning excess capital alongside large-scale computing investments."
       },
-      "url": "https://finance.yahoo.com/technology/ai/articles/meta-eyes-massive-google-tpu-202612570.html",
-      "source": "Stocktwits",
-      "image": "https://media.zenfs.com/en/stocktwits_383/0996e0fcdfc6ff7e0f32917eb538490d.jpg",
-      "published": "2026-12-02",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-announces-quarterly-cash-dividend-230000923.html",
+      "source": "PR Newswire",
+      "image": "https://media.zenfs.com/en/prnewswire.com/64fe8cdb6495af4d30ad65e73ef01175.jpg",
+      "published": "2026-12-03",
       "related": [
-       "META",
-       "GOOGN",
-       "NVDA"
+       "META"
       ],
       "link_verified": true,
       "symbol": "META",
       "growth": {
-       "w1": 5.97,
-       "y1": -0.12,
-       "y5": 108.22,
-       "as_of": "2026-12-02"
+       "w1": 2.89,
+       "y1": -1.89,
+       "y5": 104.51,
+       "as_of": "2026-12-03"
       },
       "facts": {
        "name": "Meta Platforms, Inc.",
        "currency": "USD",
-       "price": 646.3,
-       "market_cap": 1652098596864,
+       "price": 627.51,
+       "market_cap": 1604066869248,
        "country": "United States",
        "industry": "Internet Content & Information",
        "website": "https://www.meta.com",
@@ -866,7 +700,7 @@
         "mean": 1.4,
         "analysts": 58,
         "target_mean": 844.26,
-        "upside": 30.6,
+        "upside": 34.5,
         "breakdown": {
          "buy": 56,
          "hold": 5,
@@ -901,9 +735,166 @@
         }
        ]
       }
+     },
+     {
+      "headline": "T-Mobile US Declares $1.17 Quarterly Dividend",
+      "company": "T-Mobile US, Inc.",
+      "ticker": "TMUS",
+      "country": "United States",
+      "profile": "T-Mobile US, Inc. is a leading nationwide wireless telecommunications carrier headquartered in Bellevue, Washington.",
+      "why_it_matters": "The dividend affirms T-Mobile's strong cash generation profile within the U.S. telecom sector, offering dependable income and signaling confidence in its medium-term financial outlook.",
+      "what_happened": {
+       "strategy": "T-Mobile leverages expanding free cash flow from its nationwide 5G network integration to sustain an aggressive multi-year capital return framework.",
+       "event": "T-Mobile's board declared a quarterly cash dividend of $1.17 per share of common stock, payable March 11, 2027.",
+       "why": "The distribution is supported by consistent postpaid mobile subscriber gains and strong operational cash generation in core wireless services."
+      },
+      "url": "https://finance.yahoo.com/markets/stocks/articles/t-mobile-declares-quarterly-cash-213000234.html",
+      "source": "Business Wire",
+      "image": "https://media.zenfs.com/en/business-wire.com/da80c618860e4408fb063d73c554b80c.jpg",
+      "published": "2026-12-03",
+      "related": [
+       "TMUS"
+      ],
+      "link_verified": true,
+      "symbol": "TMUS",
+      "growth": {
+       "w1": 1.49,
+       "y1": -19.08,
+       "y5": 49.61,
+       "as_of": "2026-12-03"
+      },
+      "facts": {
+       "name": "T-Mobile US, Inc.",
+       "currency": "USD",
+       "price": 168.72,
+       "market_cap": 178720473088,
+       "country": "United States",
+       "industry": "Telecom Services",
+       "website": "https://www.t-mobile.com",
+       "logo": "https://www.google.com/s2/favicons?domain=t-mobile.com&sz=128",
+       "exchange": "NasdaqGS",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 1.68,
+        "analysts": 25,
+        "target_mean": 224.2,
+        "upside": 32.9,
+        "breakdown": {
+         "buy": 24,
+         "hold": 3,
+         "sell": 1
+        }
+       },
+       "ratings_ticker": "TMUS",
+       "ratings": [
+        {
+         "firm": "JP Morgan",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-29",
+         "target": 235.0
+        },
+        {
+         "firm": "Citigroup",
+         "grade": "Neutral",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-29",
+         "target": 165.0
+        },
+        {
+         "firm": "TD Cowen",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-29",
+         "target": 258.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Verizon Activates 5G Network in New York City Subway Tunnels",
+      "company": "Verizon Communications Inc.",
+      "ticker": "VZ",
+      "country": "United States",
+      "profile": "Verizon Communications Inc. is a major American telecommunications provider delivering wireless, broadband, and wireline connectivity, based in New York City.",
+      "why_it_matters": "Eliminating transit dead zones enhances Verizon's network reliability in the nation's largest urban transit system, supporting customer retention in a highly competitive wireless market.",
+      "what_happened": {
+       "strategy": "Verizon aims to reinforce its network quality leadership and boost customer retention by eliminating coverage dead zones in high-traffic urban areas.",
+       "event": "Verizon switched on 5G service across key New York City Subway tunnels through an infrastructure partnership with Boldyn Networks.",
+       "why": "The expansion addresses problematic transit dead zones to deliver uninterrupted cellular connectivity to underground subway commuters."
+      },
+      "url": "https://finance.yahoo.com/markets/stocks/articles/verizon-communications-vz-undervalued-york-111301671.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/4edd46307db99786f6bc09f625af9cd1.jpg",
+      "published": "2026-12-04",
+      "related": [
+       "VZ"
+      ],
+      "link_verified": true,
+      "symbol": "VZ",
+      "growth": {
+       "w1": 0.32,
+       "y1": 16.62,
+       "y5": -7.76,
+       "as_of": "2026-12-03"
+      },
+      "facts": {
+       "name": "Verizon Communications Inc.",
+       "currency": "USD",
+       "price": 47.43,
+       "market_cap": 196578295808,
+       "country": "United States",
+       "industry": "Telecom Services",
+       "website": "https://www.verizon.com",
+       "logo": "https://www.google.com/s2/favicons?domain=verizon.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 2.25,
+        "analysts": 22,
+        "target_mean": 50.1,
+        "upside": 5.6,
+        "breakdown": {
+         "buy": 10,
+         "hold": 14,
+         "sell": 0
+        }
+       },
+       "ratings_ticker": "VZ",
+       "ratings": [
+        {
+         "firm": "Freedom Broker",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "up",
+         "date": "2026-10-28",
+         "target": 55.0
+        },
+        {
+         "firm": "Citigroup",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-28",
+         "target": 53.0
+        },
+        {
+         "firm": "TD Cowen",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-27",
+         "target": 55.0
+        }
+       ]
+      }
      }
-    ],
-    "stale": true
+    ]
    },
    "XLY": {
     "name": "Consumer Discretionary",
@@ -3637,40 +3628,119 @@
    },
    "XLU": {
     "name": "Utilities",
-    "updated_at": "2026-12-03T05:18:05Z",
+    "updated_at": "2026-12-04T14:09:01Z",
     "items": [
      {
-      "headline": "Duke Energy Seeks 20-Year License Extension for Brunswick Nuclear Plant",
+      "headline": "U.S. Congress Passes Permitting Reform Legislation Impacting Utility Grid Upgrades",
+      "company": "American Electric Power Company, Inc.",
+      "ticker": "AEP",
+      "country": "United States",
+      "profile": "American Electric Power Company, Inc. is one of the largest regulated electric utilities in the United States, serving over 5.6 million customers across 11 states.",
+      "why_it_matters": "Federal permitting reform accelerates construction timelines for high-voltage transmission lines, helping electric utilities onboard data center capacity faster while shifting infrastructure costs to developers.",
+      "what_happened": {
+       "strategy": "AEP focuses on expanding transmission grid capacity to accommodate surging industrial and data center power demand across its service territory.",
+       "event": "Congress passed the Bipartisan American Affordability and Jobs Act of 2026 to streamline federal permitting for energy infrastructure.",
+       "why": "The law aims to reduce permitting delays and clarify grid cost-allocation rules for data centers connecting to the electric system."
+      },
+      "url": "https://finance.yahoo.com/energy/articles/aep-applauds-passage-bipartisan-american-000500258.html",
+      "source": "PR Newswire",
+      "image": "https://media.zenfs.com/en/prnewswire.com/6883b82e885a0e836034ac8a7fd88a62.jpg",
+      "published": "2026-12-02",
+      "related": [
+       "AEP"
+      ],
+      "link_verified": true,
+      "symbol": "AEP",
+      "growth": {
+       "w1": 2.12,
+       "y1": 10.37,
+       "y5": 58.25,
+       "as_of": "2026-12-03"
+      },
+      "facts": {
+       "name": "American Electric Power Company, Inc.",
+       "currency": "USD",
+       "price": 130.3,
+       "market_cap": 70951780352,
+       "country": "United States",
+       "industry": "Utilities - Regulated Electric",
+       "website": "https://www.aep.com",
+       "logo": "https://www.google.com/s2/favicons?domain=aep.com&sz=128",
+       "exchange": "NasdaqGS",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 1.83,
+        "analysts": 22,
+        "target_mean": 142.02,
+        "upside": 9.0,
+        "breakdown": {
+         "buy": 15,
+         "hold": 8,
+         "sell": 0
+        }
+       },
+       "ratings_ticker": "AEP",
+       "ratings": [
+        {
+         "firm": "Barclays",
+         "grade": "Equal-Weight",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-11-02",
+         "target": 132.0
+        },
+        {
+         "firm": "Wells Fargo",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-29",
+         "target": 149.0
+        },
+        {
+         "firm": "Jefferies",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-22",
+         "target": 146.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Duke Energy Files for 20-Year License Extension for Brunswick Nuclear Plant",
       "company": "Duke Energy Corporation",
       "ticker": "DUK",
       "country": "United States",
-      "profile": "Duke Energy is one of the largest electric power holding companies in the United States, headquartered in Charlotte, North Carolina.",
-      "why_it_matters": "Extending nuclear licenses is a capital-efficient way for utilities to maintain vital carbon-free baseload capacity amid surging power demand from data centers and electrification.",
+      "profile": "Duke Energy Corporation is a major U.S. energy holding company providing electricity to 8.4 million customers across six states.",
+      "why_it_matters": "Extending nuclear plant operating licenses preserves low-cost, zero-carbon baseload power, enabling utilities to satisfy surging power demand without deploying capital for replacement generation.",
       "what_happened": {
-       "strategy": "Expanding long-term baseload nuclear generation capacity to meet growing regional electricity demand.",
-       "event": "Duke Energy submitted an application to the NRC to extend the operating life of its 1.9 GW Brunswick nuclear plant by 20 years into the 2050s.",
-       "why": "Rising electricity demand across its service territory drives the need to secure long-term generation assets."
+       "strategy": "Duke Energy plans to extend the lifespan of clean baseload nuclear generation to meet growing regional electricity demand.",
+       "event": "Duke Energy filed a subsequent license renewal application requesting an additional 20 years of operation for the Brunswick Nuclear Plant in North Carolina.",
+       "why": "Extending the facility's operational life allows Duke Energy to maintain reliable, zero-carbon electricity generation into the 2050s."
       },
-      "url": "https://finance.yahoo.com/energy/articles/duke-energy-seeks-20-extension-025000822.html",
-      "source": "Oilprice.com",
-      "image": "https://media.zenfs.com/en/oilprice.com/1826822f1528a1230686c285338a4dac.jpg_up.jpg",
-      "published": "2026-12-03",
+      "url": "https://finance.yahoo.com/energy/articles/duke-energy-seeks-add-20-190000292.html",
+      "source": "PR Newswire",
+      "image": "https://media.zenfs.com/en/prnewswire.com/02dbe83e58aa54b64d86800d534c6bea.jpg",
+      "published": "2026-12-02",
       "related": [
        "DUK"
       ],
       "link_verified": true,
       "symbol": "DUK",
       "growth": {
-       "w1": -0.45,
-       "y1": 9.71,
-       "y5": 34.47,
-       "as_of": "2026-12-02"
+       "w1": -0.42,
+       "y1": 10.73,
+       "y5": 31.51,
+       "as_of": "2026-12-03"
       },
       "facts": {
        "name": "Duke Energy Corporation",
        "currency": "USD",
-       "price": 131.31,
-       "market_cap": 102383493120,
+       "price": 131.35,
+       "market_cap": 102414688256,
        "country": "United States",
        "industry": "Utilities - Regulated Electric",
        "website": "https://www.duke-energy.com",
@@ -3681,8 +3751,8 @@
         "rating": "Buy",
         "mean": 2.13,
         "analysts": 19,
-        "target_mean": 134.66,
-        "upside": 2.5,
+        "target_mean": 135.03,
+        "upside": 2.8,
         "breakdown": {
          "buy": 11,
          "hold": 12,
@@ -3719,201 +3789,197 @@
       }
      },
      {
-      "headline": "Bloom Energy Lands 4.3 GW Fuel Cell Deal With SpaceX",
-      "company": "Bloom Energy Corporation",
-      "ticker": "BE",
+      "headline": "American Electric Power Completes $2.76 Billion West Virginia Rate Relief Bond Issuance",
+      "company": "American Electric Power Company, Inc.",
+      "ticker": "AEP",
       "country": "United States",
-      "profile": "Bloom Energy manufactures solid-oxide fuel cell systems for on-site power generation, headquartered in San Jose, California.",
-      "why_it_matters": "This massive multi-gigawatt deal highlights how alternative distributed generation providers are capturing heavy loads from AI infrastructure directly, bypassing traditional utility interconnection bottlenecks.",
+      "profile": "American Electric Power Company, Inc. is a major regulated electric utility operating extensive transmission and distribution networks in the United States.",
+      "why_it_matters": "Large-scale securitizations bolster utility cash flows and balance sheet liquidity, insulating earnings from regulatory lag while funding ongoing grid modernization programs.",
       "what_happened": {
-       "strategy": "Marketing high-capacity fuel cell solutions as an off-grid or supplemental power source for high-load energy users.",
-       "event": "Bloom Energy shares climbed 7% following revelations that Elon Musk's SpaceX tapped the company for a massive 4.3 GW deployment at a Texas AI campus.",
-       "why": "Aggressive expansion of energy-intensive AI data centers and tech campuses has outpaced traditional grid interconnections, prompting direct corporate supply deals."
+       "strategy": "AEP utilizes securitized rate relief bonds to manage capital recovery and mitigate customer rate impacts from grid investments.",
+       "event": "American Electric Power completed a $2.76 billion consumer rate relief bond issuance in West Virginia.",
+       "why": "The securitization enables the immediate recovery of deferred costs while providing liquidity for ongoing utility capital projects."
       },
-      "url": "https://finance.yahoo.com/technology/ai/articles/bloom-energy-climbs-7-elon-140601981.html",
-      "source": "24/7 Wall St.",
-      "image": "https://media.zenfs.com/en/24_7_wall_st__718/6c9172c924051b7c417de63491b54664.jpg",
-      "published": "2026-12-01",
-      "related": [
-       "BE",
-       "SPCX",
-       "PLUG",
-       "FCEL",
-       "AEP",
-       "^GSPC"
-      ],
-      "link_verified": true,
-      "symbol": "BE",
-      "growth": {
-       "w1": 47.68,
-       "y1": 115.04,
-       "y5": 761.47,
-       "as_of": "2026-12-02"
-      },
-      "facts": {
-       "name": "Bloom Energy Corporation",
-       "currency": "USD",
-       "price": 225.79,
-       "market_cap": 66756325376,
-       "country": "United States",
-       "industry": "Electrical Equipment & Parts",
-       "website": "https://www.bloomenergy.com",
-       "logo": "https://www.google.com/s2/favicons?domain=bloomenergy.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 2.1,
-        "analysts": 26,
-        "target_mean": 278.73,
-        "upside": 23.4,
-        "breakdown": {
-         "buy": 17,
-         "hold": 11,
-         "sell": 1
-        }
-       },
-       "ratings_ticker": "BE",
-       "ratings": [
-        {
-         "firm": "RBC Capital",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "reit",
-         "date": "2026-11-09",
-         "target": 335.0
-        },
-        {
-         "firm": "Barclays",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "up",
-         "date": "2026-11-03",
-         "target": 289.0
-        },
-        {
-         "firm": "Citigroup",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-29",
-         "target": 284.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "NextEra Energy Outlines Duane Arnold Nuclear Restart Plan",
-      "company": "NextEra Energy, Inc.",
-      "ticker": "NEE",
-      "country": "United States",
-      "profile": "NextEra Energy is the world's largest producer of wind and solar energy, headquartered in Juno Beach, Florida.",
-      "why_it_matters": "Nuclear plant restarts represent a major new trend for the utility sector, offering massive clean generation capacity to satisfy tech sector power needs faster than building greenfield plants.",
-      "what_happened": {
-       "strategy": "Reviving idled clean energy assets to capture premium power prices and meet skyrocketing demand from corporate data center clients.",
-       "event": "NextEra outlined plans to restart the 615 MW Duane Arnold nuclear plant by early 2029, backed by federally guaranteed financing.",
-       "why": "Unprecedented corporate demand for 24/7 carbon-free energy has made the recommissioning of closed nuclear facilities economically viable."
-      },
-      "url": "https://finance.yahoo.com/energy/articles/nextera-energy-nee-back-focus-090810769.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-american-electric-052226126.html",
       "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/1f218dcc5e7126afb31c102dbd93a5fe.jpg",
-      "published": "2026-12-01",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/2656ca359341ad1de9ebfc67a3bc75f9.jpg",
+      "published": "2026-12-04",
       "related": [
-       "NEE",
-       "D"
+       "AEP"
       ],
       "link_verified": true,
-      "symbol": "NEE",
+      "symbol": "AEP",
       "growth": {
-       "w1": 2.41,
-       "y1": 3.42,
-       "y5": -1.3,
-       "as_of": "2026-12-02"
+       "w1": 2.12,
+       "y1": 10.37,
+       "y5": 58.25,
+       "as_of": "2026-12-03"
       },
       "facts": {
-       "name": "NextEra Energy, Inc.",
+       "name": "American Electric Power Company, Inc.",
        "currency": "USD",
-       "price": 87.47,
-       "market_cap": 183451369472,
+       "price": 130.3,
+       "market_cap": 70951780352,
        "country": "United States",
        "industry": "Utilities - Regulated Electric",
-       "website": "https://www.nexteraenergy.com",
-       "logo": "https://www.google.com/s2/favicons?domain=nexteraenergy.com&sz=128",
-       "exchange": "NYSE",
+       "website": "https://www.aep.com",
+       "logo": "https://www.google.com/s2/favicons?domain=aep.com&sz=128",
+       "exchange": "NasdaqGS",
        "partial": false,
        "consensus": {
         "rating": "Buy",
-        "mean": 1.91,
-        "analysts": 19,
-        "target_mean": 94.31,
-        "upside": 7.8,
+        "mean": 1.83,
+        "analysts": 22,
+        "target_mean": 142.02,
+        "upside": 9.0,
         "breakdown": {
-         "buy": 14,
-         "hold": 7,
-         "sell": 1
+         "buy": 15,
+         "hold": 8,
+         "sell": 0
         }
        },
-       "ratings_ticker": "NEE",
+       "ratings_ticker": "AEP",
        "ratings": [
         {
          "firm": "Barclays",
          "grade": "Equal-Weight",
          "rating": "hold",
          "action": "main",
-         "date": "2026-10-23",
-         "target": 79.0
+         "date": "2026-11-02",
+         "target": 132.0
+        },
+        {
+         "firm": "Wells Fargo",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-29",
+         "target": 149.0
+        },
+        {
+         "firm": "Jefferies",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-22",
+         "target": 146.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Vistra Secures 15-Year Power Supply Deal with Diamondback Energy for AI Data Center",
+      "company": "Vistra Corp.",
+      "ticker": "VST",
+      "country": "United States",
+      "profile": "Vistra Corp. is a leading competitive power generator and retail electricity provider operating across major U.S. wholesale electricity markets.",
+      "why_it_matters": "Long-term bilateral contracts with data center operators de-risk merchant generation revenue, driving higher revenue visibility and expanding earnings multiples for independent power producers.",
+      "what_happened": {
+       "strategy": "Vistra aims to lock in high-margin, long-term contracts for its power generation assets with expanding technology and industrial loads.",
+       "event": "Vistra signed a 15-year power supply agreement for a West Texas AI data-center campus with Diamondback Energy.",
+       "why": "The contract addresses the massive power and reliability requirements of expanding artificial intelligence computing facilities in Texas."
+      },
+      "url": "https://finance.yahoo.com/markets/stocks/articles/vistra-constellation-energy-soar-11-104842676.html",
+      "source": "TIKR",
+      "image": "https://media.zenfs.com/en/tikr_258/b58ce5471c179132482a6b01a4aaea26",
+      "published": "2026-12-03",
+      "related": [
+       "VST",
+       "CEG",
+       "FANG"
+      ],
+      "link_verified": true,
+      "symbol": "VST",
+      "growth": {
+       "w1": 10.22,
+       "y1": -22.1,
+       "y5": 545.68,
+       "as_of": "2026-12-03"
+      },
+      "facts": {
+       "name": "Vistra Corp.",
+       "currency": "USD",
+       "price": 133.72,
+       "market_cap": 45383856128,
+       "country": "United States",
+       "industry": "Utilities - Independent Power Producers",
+       "website": "https://vistracorp.com",
+       "logo": "https://www.google.com/s2/favicons?domain=vistracorp.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Strong Buy",
+        "mean": 1.36,
+        "analysts": 23,
+        "target_mean": 197.14,
+        "upside": 47.4,
+        "breakdown": {
+         "buy": 23,
+         "hold": 1,
+         "sell": 1
+        }
+       },
+       "ratings_ticker": "VST",
+       "ratings": [
+        {
+         "firm": "Scotiabank",
+         "grade": "Sector Outperform",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-09",
+         "target": 169.0
         },
         {
          "firm": "Bernstein",
          "grade": "Outperform",
          "rating": "buy",
          "action": "reit",
-         "date": "2026-10-21",
-         "target": 108.0
+         "date": "2026-11-06",
+         "target": 181.0
         },
         {
-         "firm": "BMO Capital",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-20",
-         "target": 88.0
+         "firm": "Keybanc",
+         "grade": "Sector Weight",
+         "rating": "hold",
+         "action": "down",
+         "date": "2026-11-04",
+         "target": null
         }
        ]
       }
      },
      {
-      "headline": "Alabama Power Lowers Rates as PSC Extends Freeze Through 2028",
+      "headline": "Southern Power Brings System's Largest Solar Facility Online in Texas",
       "company": "The Southern Company",
       "ticker": "SO",
       "country": "United States",
-      "profile": "Southern Company is a major U.S. gas and electric utility holding company headquartered in Atlanta, Georgia.",
-      "why_it_matters": "Regulatory decisions capping or lowering specific customer charges highlight the ongoing pressure utilities face to balance affordability with massive capital expenditure programs.",
+      "profile": "The Southern Company is a top U.S. energy provider supplying electricity and natural gas to over 9 million customers across the Southeast.",
+      "why_it_matters": "Operationalizing major wholesale solar installations expands contracted renewable earnings and expands the utility's rate-base equivalent cash flows.",
       "what_happened": {
-       "strategy": "Managing consumer pricing and regulatory rate structures while maintaining adequate return on equity for utility investments.",
-       "event": "The Alabama Public Service Commission approved a rate reduction for Alabama Power starting in January and extended a freeze on several other charges through 2028.",
-       "why": "Regulatory oversight and periodic rate case settlements dictate adjustments to customer bills based on fuel costs and operating expenses."
+       "strategy": "Southern Power seeks to grow its contracted wholesale power portfolio by building and operating large utility-scale renewable energy assets.",
+       "event": "Southern Power commenced full commercial operations at the Millers Branch Solar Facility in Texas, the largest in Southern Company's system.",
+       "why": "The facility was brought online to expand wholesale solar generation capacity and fulfill long-term power purchase commitments."
       },
-      "url": "https://finance.yahoo.com/energy/articles/alabama-power-rates-fall-january-194300965.html",
+      "url": "https://finance.yahoo.com/energy/articles/southern-powers-millers-branch-solar-154000738.html",
       "source": "PR Newswire",
-      "image": "https://s.yimg.com/lo/mysterio/api/dfa369f5d6ec764be8f120790d598c40aae16ccd765594dbaf74b90b20b028ef/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2Ffdc9420fb168383b3979fdb12dde31f9.jpg",
-      "published": "2026-12-01",
+      "image": "https://media.zenfs.com/en/prnewswire.com/6d6f10ac5b0b8ee29b4dd9b786e8a4eb.jpg",
+      "published": "2026-12-03",
       "related": [
        "SO"
       ],
       "link_verified": true,
       "symbol": "SO",
       "growth": {
-       "w1": 0.94,
-       "y1": 7.69,
-       "y5": 54.64,
-       "as_of": "2026-12-02"
+       "w1": 1.21,
+       "y1": 9.29,
+       "y5": 53.03,
+       "as_of": "2026-12-03"
       },
       "facts": {
        "name": "The Southern Company",
        "currency": "USD",
-       "price": 95.89,
-       "market_cap": 111640985600,
+       "price": 96.15,
+       "market_cap": 111943696384,
        "country": "United States",
        "industry": "Utilities - Regulated Electric",
        "website": "https://www.southerncompany.com",
@@ -3925,7 +3991,7 @@
         "mean": 2.57,
         "analysts": 20,
         "target_mean": 97.38,
-        "upside": 1.5,
+        "upside": 1.3,
         "breakdown": {
          "buy": 8,
          "hold": 12,
@@ -3960,88 +4026,8 @@
         }
        ]
       }
-     },
-     {
-      "headline": "ComEd Announces $155 Million in Customer Credits for 2027",
-      "company": "Exelon Corporation",
-      "ticker": "EXC",
-      "country": "United States",
-      "profile": "Exelon is a Fortune 500 electric utility holding company serving millions of customers through several subsidiaries, headquartered in Chicago, Illinois.",
-      "why_it_matters": "State-mandated consumer credit mechanisms can introduce earnings and cash flow variability for regulated utilities operating nuclear assets under specific legislative frameworks.",
-      "what_happened": {
-       "strategy": "Complying with state legislative frameworks that mandate consumer financial relief when wholesale power prices exceed certain thresholds.",
-       "event": "ComEd announced that over $155 million will be returned to customers in 2027 under Illinois' Climate and Equitable Jobs Act (CEJA).",
-       "why": "The 2021 CEJA legislation explicitly requires nuclear generation plants to pass along savings or credits to retail customers when market price conditions trigger the rule."
-      },
-      "url": "https://finance.yahoo.com/energy/articles/comed-announces-155-million-credits-160000168.html",
-      "source": "Business Wire",
-      "image": null,
-      "published": "2026-12-01",
-      "related": [
-       "EXC"
-      ],
-      "link_verified": true,
-      "symbol": "EXC",
-      "growth": {
-       "w1": -0.84,
-       "y1": 2.49,
-       "y5": 22.18,
-       "as_of": "2026-12-02"
-      },
-      "facts": {
-       "name": "Exelon Corporation",
-       "currency": "USD",
-       "price": 46.12,
-       "market_cap": 47729434624,
-       "country": "United States",
-       "industry": "Utilities - Regulated Electric",
-       "website": "https://www.exeloncorp.com",
-       "logo": "https://www.google.com/s2/favicons?domain=exeloncorp.com&sz=128",
-       "exchange": "NasdaqGS",
-       "partial": false,
-       "consensus": {
-        "rating": "Hold",
-        "mean": 2.73,
-        "analysts": 17,
-        "target_mean": 48.06,
-        "upside": 4.2,
-        "breakdown": {
-         "buy": 4,
-         "hold": 17,
-         "sell": 1
-        }
-       },
-       "ratings_ticker": "EXC",
-       "ratings": [
-        {
-         "firm": "HSBC",
-         "grade": "Hold",
-         "rating": "hold",
-         "action": "init",
-         "date": "2026-10-22",
-         "target": 44.0
-        },
-        {
-         "firm": "Morgan Stanley",
-         "grade": "Equal-Weight",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-21",
-         "target": 49.0
-        },
-        {
-         "firm": "JP Morgan",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-19",
-         "target": 46.0
-        }
-       ]
-      }
      }
-    ],
-    "stale": true
+    ]
    },
    "XLRE": {
     "name": "Real Estate",
@@ -4312,5 +4298,6 @@
    "gemini-3.8-flash-tts",
    "gemini-3.8-flash-lite-tts"
   ]
- }
+ },
+ "catchup_at": "2026-12-04T14:00:33Z"
 }

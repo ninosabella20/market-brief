@@ -99,8 +99,19 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Concerns over AI growth and employment outlooks pressured Wall Street and European equities ahead of key U.S. jobs data.",
+    "links": [
+     {
+      "title": "OpenAI, Job Outlooks Cramp Wall Street Pre-Bell; Asia, Europe Off",
+      "url": "https://finance.yahoo.com/markets/articles/openai-job-outlooks-cramp-wall-111350970.html",
+      "publisher": "MT Newswires"
+     },
+     {
+      "title": "Europe's STOXX 600 muted ahead of US jobs data; AI growth doubts hit tech",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-tech-weakness-081030034.html",
+      "publisher": "Reuters"
+     }
+    ]
    }
   },
   {
@@ -166,17 +177,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Nvidia's CEO confirmed a secret acquisition-related China deal, while Beijing threatened to punish companies complying with U.S. regulations.",
+    "line": "Tesla secured partial regulatory approval in China to roll out assisted driving features for eligible vehicles ahead of its planned Full Self-Driving launch.",
     "links": [
      {
-      "title": "Nvidia CEO Confirms Secret China Deal Related to Acquisition",
-      "url": "https://finance.yahoo.com/m/6b5ad8d4-71a8-3fb5-8951-e132c9671e83/nvidia-ceo-confirms-secret.html",
-      "publisher": "The Wall Street Journal"
+      "title": "Tesla Gets Partial China Nod for Advanced Driver Assistance",
+      "url": "https://finance.yahoo.com/technology/articles/tesla-gets-partial-china-nod-105752635.html",
+      "publisher": "Bloomberg"
      },
      {
-      "title": "Beijing threatens to punish firms for playing by US rules",
-      "url": "https://finance.yahoo.com/economy/policy/articles/beijing-threatens-punish-firms-playing-073626596.html",
-      "publisher": "IntelliNews"
+      "title": "Update: Tesla to Roll Out Assisted Driving Features for Eligible Models in China",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tesla-roll-assisted-driving-features-123633438.html",
+      "publisher": "MT Newswires"
      }
     ]
    }
@@ -377,7 +388,7 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "U.S. Treasury Secretary Bessent and Japan's finance minister reaffirmed bilateral foreign exchange cooperation amid a slump in the yen.",
+    "line": "U.S. Treasury Secretary Bessent and Japan's finance minister discussed the yen's outlook and reaffirmed foreign exchange cooperation amid currency volatility.",
     "links": [
      {
       "title": "Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
@@ -455,19 +466,8 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Donald Trump prepared to attend a chip-plant groundbreaking as U.S. semiconductor stocks diverged, with Nvidia slipping amid a Senate hearing.",
-    "links": [
-     {
-      "title": "Trump Set to Attend Chip-Plant Groundbreaking Friday",
-      "url": "https://finance.yahoo.com/m/14ac0729-cc81-3343-8a85-350935b81df5/trump-set-to-attend.html",
-      "publisher": "The Wall Street Journal"
-     },
-     {
-      "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
-      "url": "https://finance.yahoo.com/technology/articles/amd-rises-6-intel-advances-160559925.html",
-      "publisher": "24/7 Wall St."
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -731,7 +731,7 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "A U.S.-backed deal for assets of Russia's Lukoil could generate billions of dollars, though officials say it may take a year.",
+    "line": "A U.S.-backed deal to acquire assets of Russian oil producer Lukoil could generate billions of dollars, though officials caution completion may take a year.",
     "links": [
      {
       "title": "US-backed deal for assets of Russia's Lukoil may produce billions but take a year, officials tell AP",
@@ -762,17 +762,17 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "Trump targeted 14 trading partners with new tariffs, complicating monetary policy for Federal Reserve chair Kevin Warsh and raising inflation concerns for the S&P 500.",
+   "line": "Expectations that the Federal Reserve will hike interest rates next week weighed on stock market sentiment and gold prices.",
    "links": [
     {
-     "title": "Donald Trump's New Proposed Tariffs Could Make Kevin Warsh's Job Harder. Here's What That Could Mean for the S&P 500.",
-     "url": "https://finance.yahoo.com/economy/policy/articles/donald-trumps-proposed-tariffs-could-211602103.html",
-     "publisher": "Motley Fool"
+     "title": "Gold Falls 1.8% as Federal Reserve Rate Expectations Weigh on Prices Despite Weekly Gains",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/gold-falls-1-8-federal-095007893.html",
+     "publisher": "InvestorsHub"
     },
     {
-     "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks.",
-     "url": "https://finance.yahoo.com/economy/policy/articles/trump-just-targeted-14-trading-163607959.html",
-     "publisher": "24/7 Wall St."
+     "title": "The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News)",
+     "url": "https://finance.yahoo.com/economy/policy/articles/federal-looks-certain-hike-interest-094702121.html",
+     "publisher": "Motley Fool"
     }
    ]
   }
@@ -789,8 +789,8 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-11-28T05:31:51Z",
- "week_updated_at": "2026-12-04T05:20:15Z",
- "generated_at": "2026-12-04T05:20:15Z",
+ "week_updated_at": "2026-12-04T14:12:34Z",
+ "generated_at": "2026-12-04T14:12:34Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.8-flash": 1
