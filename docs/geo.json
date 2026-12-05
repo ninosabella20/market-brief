@@ -99,7 +99,7 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Concerns over AI growth and employment outlooks pressured Wall Street and European equities ahead of key U.S. jobs data.",
+    "line": "OpenAI concerns and weak job outlooks weighed on Wall Street pre-market trading, even as global equity funds experienced renewed inflows led by European purchases.",
     "links": [
      {
       "title": "OpenAI, Job Outlooks Cramp Wall Street Pre-Bell; Asia, Europe Off",
@@ -107,8 +107,8 @@
       "publisher": "MT Newswires"
      },
      {
-      "title": "Europe's STOXX 600 muted ahead of US jobs data; AI growth doubts hit tech",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-tech-weakness-081030034.html",
+      "title": "Weekly inflows return to global equity funds, led by purchases in Europe",
+      "url": "https://finance.yahoo.com/news/weekly-inflows-return-global-equity-102301758.html",
       "publisher": "Reuters"
      }
     ]
@@ -177,17 +177,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Tesla secured partial regulatory approval in China to roll out assisted driving features for eligible vehicles ahead of its planned Full Self-Driving launch.",
+    "line": "A tech dispute with China disrupted SK Hynix’s planned $45 billion chip plant in New York, while scrutiny intensified over Nvidia’s China-linked partners.",
     "links": [
      {
-      "title": "Tesla Gets Partial China Nod for Advanced Driver Assistance",
-      "url": "https://finance.yahoo.com/technology/articles/tesla-gets-partial-china-nod-105752635.html",
-      "publisher": "Bloomberg"
+      "title": "China tech spat sinks SK Hynix’s planned $45B chip plant in New York: sources",
+      "url": "https://finance.yahoo.com/technology/articles/china-tech-spat-sinks-sk-222204843.html",
+      "publisher": "NY Post"
      },
      {
-      "title": "Update: Tesla to Roll Out Assisted Driving Features for Eligible Models in China",
-      "url": "https://finance.yahoo.com/technology/ai/articles/tesla-roll-assisted-driving-features-123633438.html",
-      "publisher": "MT Newswires"
+      "title": "Beijing-Linked Tech Distributor Reportedly Emerges As Key Nvidia Partner",
+      "url": "https://finance.yahoo.com/technology/articles/beijing-linked-tech-distributor-reportedly-200806777.html",
+      "publisher": "Stocktwits"
      }
     ]
    }
@@ -255,8 +255,19 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Walmart expanded its AI store rollout in Mexico while adding Texas locations, and Shell initiated water injection at its Vito field in the US Gulf of Mexico.",
+    "links": [
+     {
+      "title": "Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands",
+      "url": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html",
+      "publisher": "Simply Wall St."
+     },
+     {
+      "title": "Shell begins water injection at Vito field in US Gulf of Mexico",
+      "url": "https://finance.yahoo.com/news/shell-begins-water-injection-vito-124757399.html",
+      "publisher": "Offshore Technology"
+     }
+    ]
    }
   },
   {
@@ -321,8 +332,14 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Canada announced an investment partnership with US truck manufacturer PACCAR to strengthen heavy-duty vehicle manufacturing in Quebec.",
+    "links": [
+     {
+      "title": "Government of Canada announces investment with PACCAR to strengthen heavy-duty truck manufacturing in Quebec",
+      "url": "https://finance.yahoo.com/economy/policy/articles/government-canada-announces-investment-paccar-214600481.html",
+      "publisher": "CNW Group"
+     }
+    ]
    }
   },
   {
@@ -388,17 +405,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "U.S. Treasury Secretary Bessent and Japan's finance minister discussed the yen's outlook and reaffirmed foreign exchange cooperation amid currency volatility.",
+    "line": "A strengthening Japanese yen supported US Treasuries, while intervention risks mounted ahead of upcoming Federal Reserve and Bank of Japan policy meetings.",
     "links": [
      {
-      "title": "Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
-      "url": "https://finance.yahoo.com/m/ed63a1dc-4fe6-372c-8748-2ef1b2602827/treasury%E2%80%99s-bessent%2C-japan.html",
-      "publisher": "The Wall Street Journal"
+      "title": "Yen Boost Is Good News for Treasuries",
+      "url": "https://finance.yahoo.com/m/62c19dfd-d1cf-33ff-a72b-b918947f98e7/yen-boost-is-good-news-for.html",
+      "publisher": "Barrons.com"
      },
      {
-      "title": "Japan, US finance chiefs reaffirm FX cooperation as yen slumps",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/japan-us-finance-chiefs-hold-014517015.html",
-      "publisher": "Reuters"
+      "title": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings",
+      "url": "https://finance.yahoo.com/m/e25aae4c-f0f2-319a-9f7a-913650a49f3a/yen-again-facing-intervention.html",
+      "publisher": "The Wall Street Journal"
      }
     ]
    }
@@ -466,8 +483,19 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "US semiconductor equipment stocks like Lam Research drew focus amid ongoing expansion and investment debates surrounding TSMC's chip manufacturing buildout in Arizona.",
+    "links": [
+     {
+      "title": "3 Stocks Retail Investors Are Watching As TSMC Expands Its Arizona Chip Buildout",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-retail-investors-watching-001542364.html",
+      "publisher": "Simply Wall St."
+     },
+     {
+      "title": "3 Semiconductor Stocks Riding TSMC Arizona Spending Including Lam Research Stock",
+      "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-riding-tsmc-221139247.html",
+      "publisher": "Simply Wall St."
+     }
+    ]
    }
   },
   {
@@ -530,8 +558,19 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "US investor Cathie Wood backed Bitcoin against potential AI cyber threats as the Bank of England urged lenders to upgrade quantum security.",
+    "links": [
+     {
+      "title": "Exclusive-Bank of England urged lenders to upgrade quantum security as soon as possible -sources",
+      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-bank-england-urged-lenders-161847028.html",
+      "publisher": "Reuters"
+     },
+     {
+      "title": "Cathie Wood Backs Bitcoin Against AI Hackers as Bank of England Plans Cyber Drill",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/cathie-wood-backs-bitcoin-against-142715098.html",
+      "publisher": "CCN"
+     }
+    ]
    }
   },
   {
@@ -597,8 +636,19 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "India clarified tax rules for global startup investors following a setback for Tiger Global, while US firm Andersen Group expanded its tax operations in Bangalore.",
+    "links": [
+     {
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "url": "https://finance.yahoo.com/small-business/articles/india-gives-global-startup-investors-205106728.html",
+      "publisher": "TechCrunch"
+     },
+     {
+      "title": "Andersen Group Inc. Expands Presence in India with New Tax Firm",
+      "url": "https://finance.yahoo.com/economy/policy/articles/andersen-group-inc-expands-presence-140000578.html",
+      "publisher": "Business Wire"
+     }
+    ]
    }
   },
   {
@@ -665,8 +715,19 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Alphabet's Saudi data centers secured political violence insurance ahead of refinancing, while OPEC+ market share disputes continue to influence global energy markets.",
+    "links": [
+     {
+      "title": "Market Chatter: Alphabet's Saudi Data Centers Secure Political Violence Insurance Ahead of Refinancing",
+      "url": "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-saudi-095520518.html",
+      "publisher": "MT Newswires"
+     },
+     {
+      "title": "OPEC+ Is Fighting Over Market Share Before the Glut Even Arrives",
+      "url": "https://finance.yahoo.com/energy/articles/opec-fighting-over-market-share-010000627.html",
+      "publisher": "Oilprice.com"
+     }
+    ]
    }
   },
   {
@@ -731,12 +792,17 @@
    },
    "profile_as_of": "2026-11-28T05:31:51Z",
    "week": {
-    "line": "A U.S.-backed deal to acquire assets of Russian oil producer Lukoil could generate billions of dollars, though officials caution completion may take a year.",
+    "line": "US defense contractors like RTX and L3Harris gained investor attention amid expanding Tomahawk missile production and NATO reports on Russia.",
     "links": [
      {
-      "title": "US-backed deal for assets of Russia's Lukoil may produce billions but take a year, officials tell AP",
-      "url": "https://finance.yahoo.com/energy/articles/us-backed-deal-assets-russias-160810662.html",
-      "publisher": "Associated Press"
+      "title": "Can Tomahawk Production Expansion Support L3Harris' Growth?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tomahawk-production-expansion-support-l3harris-125400056.html",
+      "publisher": "Zacks"
+     },
+     {
+      "title": "Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine",
+      "url": "https://finance.yahoo.com/m/a857b876-83f6-32b0-9062-a32e0f0bbf0f/rubio-told-nato-officials.html",
+      "publisher": "The Wall Street Journal"
      }
     ]
    }
@@ -762,17 +828,17 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "Expectations that the Federal Reserve will hike interest rates next week weighed on stock market sentiment and gold prices.",
+   "line": "US Treasury yields fell and the dollar weakened after a softer nonfarm payrolls report, as the Federal Reserve updated its interest rate policy.",
    "links": [
     {
-     "title": "Gold Falls 1.8% as Federal Reserve Rate Expectations Weigh on Prices Despite Weekly Gains",
-     "url": "https://finance.yahoo.com/markets/commodities/articles/gold-falls-1-8-federal-095007893.html",
-     "publisher": "InvestorsHub"
+     "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
+     "url": "https://finance.yahoo.com/economy/policy/articles/global-bond-yields-fall-crypto-100200237.html",
+     "publisher": "The Wall Street Journal"
     },
     {
-     "title": "The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News)",
-     "url": "https://finance.yahoo.com/economy/policy/articles/federal-looks-certain-hike-interest-094702121.html",
-     "publisher": "Motley Fool"
+     "title": "US Dollar Weakens Against The Loonie on Lower US Nonfarm Payrolls Report as Treasury Yields Fall",
+     "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-weakens-against-loonie-185637870.html",
+     "publisher": "MT Newswires"
     }
    ]
   }
@@ -789,13 +855,16 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-11-28T05:31:51Z",
- "week_updated_at": "2026-12-04T14:12:34Z",
- "generated_at": "2026-12-04T14:12:34Z",
+ "week_updated_at": "2026-12-05T05:19:32Z",
+ "generated_at": "2026-12-05T05:19:32Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.8-flash": 1
+   "gemini-3.6-flash": 1
   },
-  "errors": {}
+  "errors": {
+   "gemini-3.8-flash": "429 quota=GenerateRequestsPerDayPerProjectPerModel-FreeTier limit=20 retry=9737s msg=You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https:/",
+   "gemini-3.7-flash": "429 quota=GenerateRequestsPerDayPerProjectPerModel-FreeTier limit=20 retry=9725s msg=You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https:/"
+  }
  },
  "raw": {
   "trade": {
