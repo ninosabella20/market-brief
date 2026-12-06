@@ -5,7 +5,7 @@
    "key": "set",
    "2026-11": "exports 204 '' | imports 204 ''",
    "2026-10": "exports 204 '' | imports 204 ''",
-   "2026-09": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"1847530728674\",\"2026-09\"], [\"0003\",\"EUROPEAN UNION\",\"344184157103\",\"2026-09\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"41980632'",
+   "2026-09": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"1847530728674\",\"2026-09\"], [\"0003\",\"EUROPEAN UNION\",\"344184157103\",\"2026-09\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0014\",\"PACIFIC RIM COUNTRIES\",\"8'",
    "rows": "249 export rows / 249 names"
   },
   "tic": {
@@ -97,8 +97,14 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Ford's strategic moves in Europe highlight growing calls from Detroit automakers to ban Chinese electric vehicles in the United States.",
+    "links": [
+     {
+      "title": "Ford's Latest Move in Europe Shows Why Detroit Wants Chinese Cars Banned in America",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fords-latest-move-europe-shows-003502313.html",
+      "publisher": "Motley Fool"
+     }
+    ]
    }
   },
   {
@@ -163,17 +169,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Concerns over Nvidia chip smuggling into China and subsequent tracking efforts are emboldening China hawks and testing President Trump's trade truce.",
+    "line": "Beijing threatened to punish companies adhering to U.S. rules while Washington faces potential restrictions on acquiring advanced robotics from China.",
     "links": [
      {
-      "title": "Jensen Huang Reveals Nvidia’s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns",
-      "url": "https://finance.yahoo.com/technology/articles/jensen-huang-reveals-nvidia-chip-045539240.html",
-      "publisher": "Stocktwits"
+      "title": "Beijing threatens to punish firms for playing by US rules",
+      "url": "https://finance.yahoo.com/economy/policy/articles/beijing-threatens-punish-firms-playing-073626596.html",
+      "publisher": "IntelliNews"
      },
      {
-      "title": "The Nvidia Scandal Is Emboldening China Hawks—and Testing Trump’s Truce",
-      "url": "https://finance.yahoo.com/m/4e210e87-d15b-32f0-b1a4-f73bee965602/the-nvidia-scandal-is.html",
-      "publisher": "The Wall Street Journal"
+      "title": "Washington Wants Robots. Beijing Won’t Give Them Away Easily.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/washington-wants-robots-beijing-won-181213982.html",
+      "publisher": "Moby"
      }
     ]
    }
@@ -240,8 +246,14 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Walmart is expanding its AI store rollout in Mexico while adding four new locations in Texas.",
+    "links": [
+     {
+      "title": "Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands",
+      "url": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html",
+      "publisher": "Simply Wall St."
+     }
+    ]
    }
   },
   {
@@ -372,17 +384,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "The yen faces renewed intervention risks ahead of upcoming central bank meetings, with currency movements poised to affect US Treasuries.",
+    "line": "A strengthening Japanese yen is expected to benefit U.S. Treasuries as investors weigh potential economic downturn risks.",
     "links": [
+     {
+      "title": "Is a Japan-Style Downturn Possible in the U.S.?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/japan-style-downturn-possible-u-012002363.html",
+      "publisher": "Motley Fool"
+     },
      {
       "title": "Yen Boost Is Good News for Treasuries",
       "url": "https://finance.yahoo.com/m/62c19dfd-d1cf-33ff-a72b-b918947f98e7/yen-boost-is-good-news-for.html",
       "publisher": "Barrons.com"
-     },
-     {
-      "title": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings",
-      "url": "https://finance.yahoo.com/m/e25aae4c-f0f2-319a-9f7a-913650a49f3a/yen-again-facing-intervention.html",
-      "publisher": "The Wall Street Journal"
      }
     ]
    }
@@ -450,7 +462,7 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "TSMC refuted claims from the Trump administration that it had expanded its Arizona chip manufacturing investment to $365 billion, maintaining it remains $265 billion.",
+    "line": "TSMC denied reports that its Arizona investment increased to $365 billion, confirming the planned spending remains at $265 billion.",
     "links": [
      {
       "title": "Trump Said $365 Billion. TSMC Says Its Arizona Investment Is Still $265 Billion",
@@ -593,8 +605,14 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Walmart shares traded higher as the retail giant reshapes its business in India ahead of PhonePe's $15 billion IPO.",
+    "links": [
+     {
+      "title": "Walmart Is Up 12% in 2026 and Reshaping India Ahead of PhonePe’s $15 Billion IPO",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-12-2026-reshaping-india-172026947.html",
+      "publisher": "TIKR"
+     }
+    ]
    }
   },
   {
@@ -660,17 +678,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Saudi Arabia cut January crude prices amid an impending global supply glut and market-share battles within OPEC+, impacting energy markets.",
+    "line": "Alphabet's Saudi data centers secured political violence insurance ahead of refinancing, while OPEC's market influence faces dilution in the Trump era.",
     "links": [
      {
-      "title": "Saudi Arabia cuts January oil prices for Asia as supply recovery weighs",
-      "url": "https://finance.yahoo.com/energy/articles/saudi-arabia-cuts-january-oil-095431480.html",
-      "publisher": "Investing.com"
+      "title": "OPEC Remains Relevant In Trump Era But Its Influence Is Being 'Diluted', Expert Claims: Exclusive",
+      "url": "https://finance.yahoo.com/energy/articles/opecs-influence-being-diluted-remains-111731887.html",
+      "publisher": "International Business Times"
      },
      {
-      "title": "OPEC+ Is Fighting Over Market Share Before the Glut Even Arrives",
-      "url": "https://finance.yahoo.com/energy/articles/opec-fighting-over-market-share-010000627.html",
-      "publisher": "Oilprice.com"
+      "title": "Market Chatter: Alphabet's Saudi Data Centers Secure Political Violence Insurance Ahead of Refinancing",
+      "url": "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-saudi-095520518.html",
+      "publisher": "MT Newswires"
      }
     ]
    }
@@ -737,8 +755,19 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Tomahawk production expansion and emerging space threats are putting U.S. defense stocks like L3Harris and RTX in focus for growth.",
+    "links": [
+     {
+      "title": "Can Tomahawk Production Expansion Support L3Harris' Growth?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tomahawk-production-expansion-support-l3harris-125400056.html",
+      "publisher": "Zacks"
+     },
+     {
+      "title": "China’s New Space Weapon Just Put These 5 U.S. Defense Stocks in the Crosshairs for Massive Growth",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/china-space-weapon-just-put-203548545.html",
+      "publisher": "Insider Monkey"
+     }
+    ]
    }
   }
  ],
@@ -762,7 +791,7 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "The Federal Reserve is widely expected to hike interest rates in December as inflation persists, shaping market expectations and Treasury yields.",
+   "line": "The Federal Reserve is expected to raise interest rates in December as inflation bites, creating potential headwinds for bond markets.",
    "links": [
     {
      "title": "US Federal Reserve expected to raise rates as inflation bites",
@@ -789,13 +818,16 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-06T05:18:17Z",
- "week_updated_at": "2026-12-06T05:18:17Z",
- "generated_at": "2026-12-06T05:18:17Z",
+ "week_updated_at": "2026-12-06T13:24:22Z",
+ "generated_at": "2026-12-06T13:24:22Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.8-flash": 4
+   "gemini-3.6-flash": 1
   },
-  "errors": {}
+  "errors": {
+   "gemini-3.8-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+   "gemini-3.7-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  }
  },
  "raw": {
   "trade": {

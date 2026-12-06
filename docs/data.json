@@ -1,8 +1,6 @@
 {
  "generated_at": "2026-12-06T05:01:15Z",
- "notices": [
-  "Stories not refreshed for: Financials (showing previous stories where available)."
- ],
+ "notices": [],
  "model": "gemini-3.8-flash",
  "market": {
   "rows": [
@@ -191,7 +189,7 @@
   }
  },
  "stories": {
-  "updated_at": "2026-12-06T05:12:34Z",
+  "updated_at": "2026-12-06T13:19:29Z",
   "sectors": {
    "XLK": {
     "name": "Information Technology",
@@ -1836,177 +1834,19 @@
    },
    "XLF": {
     "name": "Financials",
-    "updated_at": "2026-12-05T05:06:37Z",
+    "updated_at": "2026-12-06T13:19:24Z",
     "items": [
      {
-      "headline": "Visa Closes $2.4 Billion Acquisition of Fraud Intelligence Specialist BioCatch",
-      "company": "Visa Inc.",
-      "ticker": "V",
-      "country": "United States",
-      "profile": "Visa Inc. is the world's largest payment card network processor, headquartered in San Francisco, California.",
-      "why_it_matters": "Value-added services represent a vital high-margin revenue driver for payment processors. Adding BioCatch enhances Visa's defensive moats against fraud and strengthens competitive differentiation against peer networks.",
-      "what_happened": {
-       "strategy": "Visa has focused on expanding its high-margin value-added services, particularly fraud prevention and risk management, beyond its core payment processing rails.",
-       "event": "Visa completed the acquisition of behavioral fraud intelligence provider BioCatch for US$2.4 billion, integrating device, network, and behavioral analytics.",
-       "why": "The deal deepens Visa's risk services portfolio by leveraging behavioral analytics to combat increasingly sophisticated digital payment fraud."
-      },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/visa-v-closes-2-4-151859456.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/536b2c9c60d99497e560934f2ca8a9d6.jpg",
-      "published": "2026-12-04",
-      "related": [
-       "V"
-      ],
-      "link_verified": true,
-      "symbol": "V",
-      "growth": {
-       "w1": 0.33,
-       "y1": 31.75,
-       "y5": 119.52,
-       "as_of": "2026-12-04"
-      },
-      "facts": {
-       "name": "Visa Inc.",
-       "currency": "USD",
-       "price": 430.97,
-       "market_cap": 804103847936,
-       "country": "United States",
-       "industry": "Credit Services",
-       "website": "https://corporate.visa.com",
-       "logo": "https://www.google.com/s2/favicons?domain=corporate.visa.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Strong Buy",
-        "mean": 1.48,
-        "analysts": 38,
-        "target_mean": 456.24,
-        "upside": 5.9,
-        "breakdown": {
-         "buy": 37,
-         "hold": 4,
-         "sell": 1
-        }
-       },
-       "ratings_ticker": "V",
-       "ratings": [
-        {
-         "firm": "Bernstein",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-11",
-         "target": 486.0
-        },
-        {
-         "firm": "Citigroup",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-10",
-         "target": 490.0
-        },
-        {
-         "firm": "Truist Securities",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-05",
-         "target": 470.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Bank of America Faces Investor Scrutiny Over CEO Brian Moynihan's Leadership",
-      "company": "Bank of America Corporation",
-      "ticker": "BAC",
-      "country": "United States",
-      "profile": "Bank of America Corporation is the second-largest banking institution in the United States, headquartered in Charlotte, North Carolina.",
-      "why_it_matters": "Leadership pressure at the second-largest U.S. lender signals growing shareholder impatience with underperforming capital allocation. Any management succession could trigger shifts toward more aggressive loan growth and market positioning.",
-      "what_happened": {
-       "strategy": "Bank of America has adhered to a conservative 'responsible growth' framework under CEO Brian Moynihan following the global financial crisis.",
-       "event": "Investors privately questioned whether it is time for Chief Executive Officer Brian Moynihan to step down from the bank.",
-       "why": "Shareholders expressed frustration that Moynihan's cautious management style has lagged peers and cost the bank valuable commercial opportunities."
-      },
-      "url": "https://finance.yahoo.com/m/a06d02c2-2d03-3943-a56e-a45b411738f2/bank-of-america-investors.html",
-      "source": "The Wall Street Journal",
-      "image": "https://media.zenfs.com/en/wsj.com/7c81ff26a6bdb30415259a1d4e91970a.jpg_up.jpg",
-      "published": "2026-12-05",
-      "related": [
-       "BAC"
-      ],
-      "link_verified": true,
-      "symbol": "BAC",
-      "growth": {
-       "w1": -4.63,
-       "y1": -13.59,
-       "y5": 6.68,
-       "as_of": "2026-12-04"
-      },
-      "facts": {
-       "name": "Bank of America Corporation",
-       "currency": "USD",
-       "price": 46.8,
-       "market_cap": 322929786880,
-       "country": "United States",
-       "industry": "Banks - Diversified",
-       "website": "https://www.bankofamerica.com",
-       "logo": "https://www.google.com/s2/favicons?domain=bankofamerica.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 1.58,
-        "analysts": 23,
-        "target_mean": 61.85,
-        "upside": 32.2,
-        "breakdown": {
-         "buy": 21,
-         "hold": 5,
-         "sell": 0
-        }
-       },
-       "ratings_ticker": "BAC",
-       "ratings": [
-        {
-         "firm": "UBS",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-02",
-         "target": 62.0
-        },
-        {
-         "firm": "JP Morgan",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-30",
-         "target": 59.5
-        },
-        {
-         "firm": "Citigroup",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-15",
-         "target": 60.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Morgan Stanley Prepares Tokenized Stock Trading Infrastructure for Clients",
+      "headline": "Morgan Stanley Explores Tokenized Stock Trading Infrastructure",
       "company": "Morgan Stanley",
       "ticker": "MS",
       "country": "United States",
-      "profile": "Morgan Stanley is a leading global investment bank and wealth management institution based in New York, New York.",
-      "why_it_matters": "Tokenized equity trading by a tier-one Wall Street broker could accelerate the convergence of traditional finance and distributed ledger technology, modernizing clearing, custody, and 24/7 liquidity.",
+      "profile": "Morgan Stanley is a major global investment bank and wealth management firm headquartered in the United States.",
+      "why_it_matters": "This move signals a significant push by major traditional financial institutions into blockchain-based market infrastructure, potentially paving the way for wider institutional adoption of tokenized assets.",
       "what_happened": {
-       "strategy": "Morgan Stanley has been upgrading its wealth management and brokerage platforms to incorporate institutional-grade digital assets and blockchain capabilities.",
-       "event": "Morgan Stanley began early infrastructure development to offer tokenized stock trading, testing digital share issuance, custody, and integrated brokerage access.",
-       "why": "The bank is responding to demand for blockchain-based equity access, enabling clients to trade digital representations of traditional shares."
+       "strategy": "The bank aims to modernize its digital brokerage infrastructure by integrating blockchain technology into mainstream equity trading offerings.",
+       "event": "Morgan Stanley has begun early work on offering tokenized stock trading, testing token issuance and custody for clients.",
+       "why": "Client demand for digital asset access and the potential efficiency gains of blockchain-based settlement are driving the initiative."
       },
       "url": "https://finance.yahoo.com/markets/stocks/articles/could-morgan-stanley-ms-tokenized-002018705.html",
       "source": "Simply Wall St.",
@@ -2076,58 +1916,137 @@
       }
      },
      {
-      "headline": "JPMorgan Nears Potential €250 Million Paris Office Sale to Barclays",
-      "company": "JPMorgan Chase & Co.",
-      "ticker": "JPM",
+      "headline": "Mastercard Increases Quarterly Dividend by Nearly 15%",
+      "company": "Mastercard Incorporated",
+      "ticker": "MA",
       "country": "United States",
-      "profile": "JPMorgan Chase & Co. is the largest banking institution in the United States by assets, headquartered in New York, New York.",
-      "why_it_matters": "The commercial property transaction reflects disciplined balance-sheet management among global lenders and underscores the lasting importance of Paris as a primary post-Brexit European banking hub.",
+      "profile": "Mastercard is a multinational payment technology corporation, ranking as one of the world's largest payment processors, based in the United States.",
+      "why_it_matters": "Double-digit dividend hikes across major payment networks underscore the sector's robust cash generation and management confidence despite macroeconomic uncertainties.",
       "what_happened": {
-       "strategy": "Global banks continuously optimize their corporate real estate portfolios to release capital and improve European operational efficiency post-Brexit.",
-       "event": "JPMorgan neared a potential €250 million sale of its Paris office building directly to its tenant, London-based Barclays.",
-       "why": "Barclays sought to secure permanent ownership of its Paris operational hub while JPMorgan capitalized on commercial property values in the French capital."
+       "strategy": "Management seeks to return capital to shareholders consistently while maintaining double-digit growth in annual payouts.",
+       "event": "Mastercard lifted its quarterly dividend by 14.9% to $1, joining peers Visa and American Express in double-digit rate increases.",
+       "why": "Robust underlying payment volumes and strong financial performance supported management's decision to boost shareholder returns."
       },
-      "url": "https://finance.yahoo.com/real-estate/articles/jpmorgan-nears-potential-250-million-171800106.html",
-      "source": "Investing.com",
-      "image": null,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-lifted-quarterly-dividend-15-223946070.html",
+      "source": "TIKR",
+      "image": "https://media.zenfs.com/en/tikr_258/d71ed065b4c27e0c2c071f66cea0466c",
       "published": "2026-12-04",
       "related": [
-       "BCS",
-       "JPM",
-       "BCS"
+       "MA",
+       "V",
+       "AXP"
       ],
       "link_verified": true,
-      "symbol": "JPM",
+      "symbol": "MA",
       "growth": {
-       "w1": -1.58,
-       "y1": 0.55,
-       "y5": 100.8,
+       "w1": 0.16,
+       "y1": 23.19,
+       "y5": 107.4,
        "as_of": "2026-12-04"
       },
       "facts": {
-       "name": "JPMorgan Chase & Co.",
+       "name": "Mastercard Incorporated",
        "currency": "USD",
-       "price": 317.85,
-       "market_cap": 844085526528,
+       "price": 668.06,
+       "market_cap": 581997953024,
+       "country": "United States",
+       "industry": "Credit Services",
+       "website": "https://www.mastercard.com",
+       "logo": "https://www.google.com/s2/favicons?domain=mastercard.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Strong Buy",
+        "mean": 1.47,
+        "analysts": 40,
+        "target_mean": 729.71,
+        "upside": 9.2,
+        "breakdown": {
+         "buy": 38,
+         "hold": 4,
+         "sell": 1
+        }
+       },
+       "ratings_ticker": "MA",
+       "ratings": [
+        {
+         "firm": "Bernstein",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-11",
+         "target": 764.0
+        },
+        {
+         "firm": "Citigroup",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-10",
+         "target": 800.0
+        },
+        {
+         "firm": "Freedom Broker",
+         "grade": "Hold",
+         "rating": "hold",
+         "action": "down",
+         "date": "2026-11-06",
+         "target": 725.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Bank of America Investors Raise Questions Regarding CEO Succession",
+      "company": "Bank of America Corporation",
+      "ticker": "BAC",
+      "country": "United States",
+      "profile": "Bank of America is one of the largest multinational banking and financial services holding companies in the United States.",
+      "why_it_matters": "Leadership questions at a global systemically important bank can significantly impact strategic direction and investor sentiment across the broader banking sector.",
+      "what_happened": {
+       "strategy": "CEO Brian Moynihan has maintained a cautious risk and operational profile since taking the helm following the financial crisis.",
+       "event": "Private investor discussions emerged questioning CEO Brian Moynihan's future, as some critics argued his cautious approach is costing the bank.",
+       "why": "Recent stock underperformance relative to August highs and shifting competitive dynamics have sparked shareholder scrutiny over executive leadership."
+      },
+      "url": "https://finance.yahoo.com/m/044c5335-d72f-37e2-8a06-27d25031127f/bank-of-america-investors.html",
+      "source": "The Wall Street Journal",
+      "image": "https://media.zenfs.com/en/wsj.com/7c81ff26a6bdb30415259a1d4e91970a.jpg_up.jpg",
+      "published": "2026-12-05",
+      "related": [
+       "BAC"
+      ],
+      "link_verified": true,
+      "symbol": "BAC",
+      "growth": {
+       "w1": -4.63,
+       "y1": -13.59,
+       "y5": 6.68,
+       "as_of": "2026-12-04"
+      },
+      "facts": {
+       "name": "Bank of America Corporation",
+       "currency": "USD",
+       "price": 46.8,
+       "market_cap": 322929786880,
        "country": "United States",
        "industry": "Banks - Diversified",
-       "website": "https://www.jpmorganchase.com",
-       "logo": "https://www.google.com/s2/favicons?domain=jpmorganchase.com&sz=128",
+       "website": "https://www.bankofamerica.com",
+       "logo": "https://www.google.com/s2/favicons?domain=bankofamerica.com&sz=128",
        "exchange": "NYSE",
        "partial": false,
        "consensus": {
         "rating": "Buy",
-        "mean": 2.0,
-        "analysts": 24,
-        "target_mean": 373.12,
-        "upside": 17.4,
+        "mean": 1.58,
+        "analysts": 23,
+        "target_mean": 61.85,
+        "upside": 32.2,
         "breakdown": {
-         "buy": 16,
-         "hold": 11,
+         "buy": 21,
+         "hold": 5,
          "sell": 0
         }
        },
-       "ratings_ticker": "JPM",
+       "ratings_ticker": "BAC",
        "ratings": [
         {
          "firm": "UBS",
@@ -2135,29 +2054,189 @@
          "rating": "buy",
          "action": "main",
          "date": "2026-11-02",
-         "target": 400.0
+         "target": 62.0
+        },
+        {
+         "firm": "JP Morgan",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-30",
+         "target": 59.5
         },
         {
          "firm": "Citigroup",
-         "grade": "Neutral",
-         "rating": "hold",
+         "grade": "Buy",
+         "rating": "buy",
          "action": "main",
          "date": "2026-10-15",
-         "target": 350.0
+         "target": 60.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Flipkart Appoints New CEO Ahead of PhonePe's Planned IPO",
+      "company": "Walmart Inc.",
+      "ticker": "WMT",
+      "country": "United States",
+      "profile": "Walmart is a multinational retail corporation operating a chain of hypermarkets, discount department stores, and grocery stores, based in the United States.",
+      "why_it_matters": "The upcoming fintech IPO highlights the growing trend of retail giants monetizing captive digital payment and lending arms in emerging markets.",
+      "what_happened": {
+       "strategy": "Walmart has pursued the expansion of its digital and financial services footprint in India through Flipkart and PhonePe.",
+       "event": "Flipkart appointed former BlackRock executive Rohit Bhagat as CEO, moved its lending unit into PhonePe, and targeted a $12 billion to $15 billion valuation for PhonePe's early 2027 IPO while Walmart trims its stake by 12%.",
+       "why": "The reorganization aims to streamline fintech operations and unlock value through a public market debut for PhonePe."
+      },
+      "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-12-2026-reshaping-india-172026947.html",
+      "source": "TIKR",
+      "image": "https://media.zenfs.com/en/tikr_258/5e4ee470dd3970a4ea6ed62d5fcfbefe",
+      "published": "2026-12-05",
+      "related": [
+       "WMT",
+       "AMZN",
+       "BLK"
+      ],
+      "link_verified": true,
+      "symbol": "WMT",
+      "growth": {
+       "w1": -4.78,
+       "y1": 10.38,
+       "y5": 176.55,
+       "as_of": "2026-12-04"
+      },
+      "facts": {
+       "name": "Walmart Inc.",
+       "currency": "USD",
+       "price": 126.76,
+       "market_cap": 1003745312768,
+       "country": "United States",
+       "industry": "Discount Stores",
+       "website": "https://www.stock.walmart.com",
+       "logo": "https://www.google.com/s2/favicons?domain=stock.walmart.com&sz=128",
+       "exchange": "NasdaqGS",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 1.55,
+        "analysts": 41,
+        "target_mean": 136.8,
+        "upside": 7.9,
+        "breakdown": {
+         "buy": 38,
+         "hold": 5,
+         "sell": 1
+        }
+       },
+       "ratings_ticker": "WMT",
+       "ratings": [
+        {
+         "firm": "BTIG",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "reit",
+         "date": "2026-11-12",
+         "target": 140.0
         },
         {
-         "firm": "Truist Securities",
-         "grade": "Hold",
-         "rating": "hold",
+         "firm": "Mizuho",
+         "grade": "Outperform",
+         "rating": "buy",
          "action": "main",
-         "date": "2026-10-14",
-         "target": 361.0
+         "date": "2026-11-10",
+         "target": 135.0
+        },
+        {
+         "firm": "UBS",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-09",
+         "target": 149.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Third Point Discloses New Stake in Bank of America While Berkshire Trims",
+      "company": "Bank of America Corporation",
+      "ticker": "BAC",
+      "country": "United States",
+      "profile": "Bank of America is a leading global financial institution offering a full range of banking, investing, and asset management products, based in the United States.",
+      "why_it_matters": "High-profile stake adjustments by major institutional investors provide critical clues on valuation perceptions for bellwether money-center banks.",
+      "what_happened": {
+       "strategy": "Prominent institutional investors continually reallocate capital within large-cap U.S. financial equities based on valuation and macroeconomic views.",
+       "event": "Dan Loeb’s Third Point opened a $109 million Bank of America position in the third quarter, while Berkshire Hathaway sold about 6% of its stake.",
+       "why": "Diverging portfolio adjustments reflect differing institutional perspectives on the bank's valuation following recent pullbacks from yearly highs."
+      },
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dan-loeb-berkshire-hathaway-another-034102241.html",
+      "source": "TIKR",
+      "image": "https://media.zenfs.com/en/tikr_258/946046c6958670fbde9a257e514e6545",
+      "published": "2026-12-06",
+      "related": [
+       "BAC",
+       "BRK-B"
+      ],
+      "link_verified": true,
+      "symbol": "BAC",
+      "growth": {
+       "w1": -4.63,
+       "y1": -13.59,
+       "y5": 6.68,
+       "as_of": "2026-12-04"
+      },
+      "facts": {
+       "name": "Bank of America Corporation",
+       "currency": "USD",
+       "price": 46.8,
+       "market_cap": 322929786880,
+       "country": "United States",
+       "industry": "Banks - Diversified",
+       "website": "https://www.bankofamerica.com",
+       "logo": "https://www.google.com/s2/favicons?domain=bankofamerica.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 1.58,
+        "analysts": 23,
+        "target_mean": 61.85,
+        "upside": 32.2,
+        "breakdown": {
+         "buy": 21,
+         "hold": 5,
+         "sell": 0
+        }
+       },
+       "ratings_ticker": "BAC",
+       "ratings": [
+        {
+         "firm": "UBS",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-02",
+         "target": 62.0
+        },
+        {
+         "firm": "JP Morgan",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-30",
+         "target": 59.5
+        },
+        {
+         "firm": "Citigroup",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-15",
+         "target": 60.0
         }
        ]
       }
      }
-    ],
-    "stale": true
+    ]
    },
    "XLV": {
     "name": "Health Care",
@@ -4375,5 +4454,6 @@
    "gemini-3.8-flash-tts",
    "gemini-3.8-flash-lite-tts"
   ]
- }
+ },
+ "catchup_at": "2026-12-06T13:16:28Z"
 }
