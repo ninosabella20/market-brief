@@ -943,8 +943,8 @@ Return ONLY a JSON array (no prose, no markdown). Each element:
 }}"""
 
 
-# Sectors whose stories get an "In plain English" box explaining jargon (same Gemini call).
-JARGON_SECTORS = {"XLV"}
+# Every sector's stories get an "In plain English" box explaining jargon (same Gemini call).
+JARGON_SECTORS = {e for e, _ in SECTORS}   # all sectors
 JARGON_ADDON = """
 
 ALSO add to each element a field "jargon": a list of up to 5 technical, scientific, medical,
@@ -952,10 +952,11 @@ regulatory or industry terms that ACTUALLY APPEAR in your own headline / profile
 why_it_matters text for that story, each explained for a normal person with no science or
 industry background (max 25 words, no jargon in the explanation):
  "jargon": [{{"term": "Phase 3 trial", "plain": "The final, largest round of human testing before a drug can ask regulators for approval."}}]
-ALWAYS include every disease or medical condition named in the story, translated to everyday
-words (e.g. "Hepatocellular carcinoma" -> "liver cancer", "Erythema" -> "skin redness",
-"Diffuse large B-cell lymphoma" -> "a fast-growing cancer of the white blood cells"), then
-drug types and industry/regulatory terms (e.g. "PDUFA date", "biosimilar", "GLP-1").
+If a disease or medical condition is named, ALWAYS include it, translated to everyday words
+(e.g. "Hepatocellular carcinoma" -> "liver cancer", "Erythema" -> "skin redness",
+"Diffuse large B-cell lymphoma" -> "a fast-growing cancer of the white blood cells").
+Otherwise explain finance, industry, technical or regulatory terms, e.g. "PDUFA date",
+"biosimilar", "net interest margin", "hyperscaler", "upstream", "FFO", "basis points", "EBITDA".
 Pick the terms a layperson would most likely not understand. Use [] if there are none."""
 
 

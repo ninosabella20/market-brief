@@ -62,9 +62,9 @@ builds the day's data; the other sees it's done and skips.
 - **News queries** must be short names ("China", "ECB", "OPEC"): Yahoo's news search matches names, not phrases. Avoid leaders' names, which go stale.
 - **Force a rebuild:** put `[geo]` in a code commit message (all profiles) or `[geo:cn,jp]` (only those).
 
-## "In plain English" box (Health Care)
+## "In plain English" box
 
-Health Care story cards include up to 5 jargon terms from that story explained for a non-expert. Disease names are always translated to everyday words (e.g. *hepatocellular carcinoma* → liver cancer), then drug types and regulatory terms (Phase 3, PDUFA date, biosimilar...). It is written in the same Gemini call as the story (no extra quota), and only terms that actually appear in the story's text are kept. To add the box to other sectors, add their ETF codes to `JARGON_SECTORS` in `scripts/build.py` (e.g. `{"XLV", "XLE"}`).
+Every story card includes up to 5 jargon terms from that story explained for a non-expert. Disease names are always translated to everyday words (e.g. *hepatocellular carcinoma* → liver cancer); otherwise finance, industry and technical terms (Phase 3, net interest margin, hyperscaler, FFO, EBITDA...). It is written in the same Gemini call as the story (no extra quota), and only terms that actually appear in the story's text are kept. To limit it to some sectors, set `JARGON_SECTORS` in `scripts/build.py` (e.g. `{"XLV", "XLE"}`).
 
 ## When Gemini is overloaded
 
