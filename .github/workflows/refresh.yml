@@ -11,7 +11,7 @@ on:
   # Code/workflow changes trigger an immediate run (data-only commits don't).
   # Commit-message tags for such pushes:
   #   [full]          refresh stories for all 11 sectors (default: only XLK, to save quota)
-  #   [sectors:XLV]   refresh stories for just these sectors
+  #   [sectors:XLV]   refresh stories for just these sectors (comma list, e.g. [sectors:XLV,XLE])
   #   [geo] / [geo:cn,jp]  force a rebuild of all / some geopolitics profiles
   #   never [skip ci] when changing THIS file (GitHub may not register the schedule)
   push:
