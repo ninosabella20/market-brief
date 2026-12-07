@@ -97,7 +97,7 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Shopify soared as Meta expanded its AI agent to Europe.",
+    "line": "Shopify shares soared 9% as Meta expanded its Muse AI agent to Europe for personal superintelligence development.",
     "links": [
      {
       "title": "Shopify Soars 9% as Meta Takes Muse AI Agent to Europe in Push for “Personal Superintelligence”",
@@ -169,8 +169,13 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Nvidia shares plunged following reports of a secret China deal and board scrutiny.",
+    "line": "Nvidia shares plunged following reports of a secret China deal and a board lawsuit over CEO Jensen Huang's return.",
     "links": [
+     {
+      "title": "Nvidia's Secret China Deal Promised to Keep Key Technology Out of America: CBS",
+      "url": "https://finance.yahoo.com/technology/articles/nvidias-secret-china-deal-promised-193009127.html",
+      "publisher": "Benzinga Prediction Markets"
+     },
      {
       "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
       "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-plunge-secret-china-190209269.html",
@@ -241,17 +246,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Walmart expanded its Mexico AI store rollout by adding four Texas clubs, while Mexico was spared from new Section 301 tariffs.",
+    "line": "Volvo opened a $700 million truck plant in Monterrey, Mexico, while Mexico was spared from new Section 301 tariffs for now.",
     "links": [
+     {
+      "title": "Volvo opens $700M Class 8 truck plant in Mexico",
+      "url": "https://finance.yahoo.com/economy/articles/volvo-opens-700m-class-8-165607347.html",
+      "publisher": "FreightWaves"
+     },
      {
       "title": "Mexico Was Spared From New Section 301 Tariffs—For Now. Does That Give it a Leg Up on the Competition?",
       "url": "https://finance.yahoo.com/economy/policy/articles/mexico-spared-section-301-tariffs-130000906.html",
       "publisher": "Sourcing Journal"
-     },
-     {
-      "title": "Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands",
-      "url": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html",
-      "publisher": "Simply Wall St."
      }
     ]
    }
@@ -317,8 +322,19 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "The U.S. Lumber Coalition urged the U.S. not to concede to Canada's demands on softwood lumber, alongside currency movements involving the U.S. dollar and Canadian loonie.",
+    "links": [
+     {
+      "title": "U.S. Lumber Coalition: The United States Must Not Concede to Canada's Undue Demands on Softwood Lumber",
+      "url": "https://finance.yahoo.com/economy/policy/articles/u-lumber-coalition-united-states-202300320.html",
+      "publisher": "PR Newswire"
+     },
+     {
+      "title": "US Dollar Edges up Against Canada's Loonie as 10-Year Treasury Yields And Gold Prices Fall",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-edges-against-canada-183234037.html",
+      "publisher": "MT Newswires"
+     }
+    ]
    }
   },
   {
@@ -384,7 +400,7 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Kioxia stocks rose on a buyback and U.S. listing plan, and CORE Biomedicine announced FDA clearance for its IND application.",
+    "line": "Kioxia stocks rose 4% on a massive buyback and U.S. listing plan, and CORE Biomedicine secured FDA clearance for an IND application.",
     "links": [
      {
       "title": "Kioxia Stocks Rise 4.07% on 2.2 Trillion Yen Buyback and U.S. Listing Plan",
@@ -462,7 +478,7 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "TSMC stocks fell sharply following a review of Nvidia's Taiwan shipments, dragging down broader semiconductor markets.",
+    "line": "TSMC stocks fell over 5% as Nvidia's Taiwan shipment review and broader chip sector selloffs weighed heavily on markets.",
     "links": [
      {
       "title": "TSMC Stocks Fall 5.22% as Nvidia's Taiwan Shipment Review Hits Taipei",
@@ -538,8 +554,19 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "UBS and Bank of England officials signaled that a December interest rate hike is in play as market pressure builds.",
+    "links": [
+     {
+      "title": "UBS sees Bank of England raising rates in December as market pressure builds",
+      "url": "https://finance.yahoo.com/economy/policy/articles/ubs-sees-bank-england-raising-113314988.html",
+      "publisher": "Reuters"
+     },
+     {
+      "title": "Bank of England's Breeden says a December rate hike is 'in play' but not assured",
+      "url": "https://finance.yahoo.com/economy/policy/articles/bank-englands-breeden-says-december-132712663.html",
+      "publisher": "Reuters"
+     }
+    ]
    }
   },
   {
@@ -605,8 +632,14 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Economists lifted India's peak rate forecasts following a jumbo rate hike by the Reserve Bank of India.",
+    "links": [
+     {
+      "title": "Economists lift India peak rate forecasts after RBI's jumbo hike",
+      "url": "https://finance.yahoo.com/economy/policy/articles/economists-lift-india-peak-rate-044243414.html",
+      "publisher": "Reuters"
+     }
+    ]
    }
   },
   {
@@ -672,8 +705,14 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Moody's agreed to secure a minority stake in Tassnief, Saudi Arabia's first licensed domestic credit rating agency.",
+    "links": [
+     {
+      "title": "Moody’s to Acquire Minority Stake in Tassnief, Saudi Arabia’s First Licensed Domestic Credit Rating Agency",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/moody-acquire-minority-stake-tassnief-130000327.html",
+      "publisher": "Business Wire"
+     }
+    ]
    }
   },
   {
@@ -763,17 +802,17 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "Wall Street futures fell sharply as Tesla and Nvidia declined ahead of the Federal Reserve rate decision and treasury yields slipped.",
+   "line": "CME Group launched CME Securities Clearing ahead of the central clearing mandate for the U.S. Treasury market, while Audi backed a $4 billion plant to offset tariffs.",
    "links": [
     {
-     "title": "Wall Street Futures Fall Sharply as Tesla and Nvidia Decline Ahead of Federal Reserve Rate Decision: Dow Jones, S&P, Nasdaq",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-futures-fall-sharply-141739976.html",
-     "publisher": "InvestorsHub"
+     "title": "CME Group Launches CME Securities Clearing Ahead of Central Clearing Mandate for U.S. Treasury Market",
+     "url": "https://finance.yahoo.com/markets/options/articles/cme-group-launches-cme-securities-180000463.html",
+     "publisher": "PR Newswire"
     },
     {
-     "title": "Treasury Yields Slip Ahead of Fed Meeting",
-     "url": "https://finance.yahoo.com/m/61a36d90-76c3-3487-913a-cc0ecfa4159c/treasury-yields-slip-ahead-of.html",
-     "publisher": "The Wall Street Journal"
+     "title": "Audi board unanimously backs $4 billion Georgia plant to offset U.S. tariffs",
+     "url": "https://finance.yahoo.com/economy/policy/articles/audi-board-unanimously-backs-4-172645425.html",
+     "publisher": "Investing.com"
     }
    ]
   }
@@ -790,15 +829,14 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-06T05:18:17Z",
- "week_updated_at": "2026-12-07T19:19:39Z",
- "generated_at": "2026-12-07T19:19:39Z",
+ "week_updated_at": "2026-12-07T20:44:53Z",
+ "generated_at": "2026-12-07T20:44:53Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.5-flash-lite": 1
   },
   "errors": {
-   "gemini-3.8-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-   "gemini-3.7-flash": "no answer within 150s"
+   "gemini-3.8-flash": "no answer within 150s"
   }
  },
  "raw": {
