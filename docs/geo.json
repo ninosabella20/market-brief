@@ -5,7 +5,7 @@
    "key": "set",
    "2026-11": "exports 204 '' | imports 204 ''",
    "2026-10": "exports 204 '' | imports 204 ''",
-   "2026-09": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"1847530728674\",\"2026-09\"], [\"0003\",\"EUROPEAN UNION\",\"344184157103\",\"2026-09\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0014\",\"PACIFIC RIM COUNTRIES\",\"8'",
+   "2026-09": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"1847530728674\",\"2026-09\"], [\"0003\",\"EUROPEAN UNION\",\"344184157103\",\"2026-09\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"41980632'",
    "rows": "249 export rows / 249 names"
   },
   "tic": {
@@ -97,11 +97,11 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Ford's strategic moves in Europe highlight growing calls from Detroit automakers to ban Chinese electric vehicles in the United States.",
+    "line": "Iceye bids to buy Avio as Europe attempts to catch up to SpaceX.",
     "links": [
      {
-      "title": "Ford's Latest Move in Europe Shows Why Detroit Wants Chinese Cars Banned in America",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/fords-latest-move-europe-shows-003502313.html",
+      "title": "Iceye Bids to Buy Avio: Is This How Europe Finally Catches Up to SpaceX?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/iceye-bids-buy-avio-europe-122702350.html",
       "publisher": "Motley Fool"
      }
     ]
@@ -169,17 +169,12 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Beijing threatened to punish companies adhering to U.S. rules while Washington faces potential restrictions on acquiring advanced robotics from China.",
+    "line": "Proposed U.S. curbs force a rethink of China biotech deals.",
     "links": [
      {
-      "title": "Beijing threatens to punish firms for playing by US rules",
-      "url": "https://finance.yahoo.com/economy/policy/articles/beijing-threatens-punish-firms-playing-073626596.html",
-      "publisher": "IntelliNews"
-     },
-     {
-      "title": "Washington Wants Robots. Beijing Won’t Give Them Away Easily.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/washington-wants-robots-beijing-won-181213982.html",
-      "publisher": "Moby"
+      "title": "Proposed US curbs force rethink of China biotech deals",
+      "url": "https://finance.yahoo.com/healthcare/articles/proposed-us-curbs-force-rethink-081203049.html",
+      "publisher": "Reuters"
      }
     ]
    }
@@ -246,12 +241,12 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Walmart is expanding its AI store rollout in Mexico while adding four new locations in Texas.",
+    "line": "Shell begins water injection at Vito field in the U.S. Gulf of Mexico.",
     "links": [
      {
-      "title": "Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands",
-      "url": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html",
-      "publisher": "Simply Wall St."
+      "title": "Shell begins water injection at Vito field in US Gulf of Mexico",
+      "url": "https://finance.yahoo.com/news/shell-begins-water-injection-vito-124757399.html",
+      "publisher": "Offshore Technology"
      }
     ]
    }
@@ -317,8 +312,14 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Higher bond yields are testing Royal Bank of Canada and global banks.",
+    "links": [
+     {
+      "title": "Higher Bond Yields Are Testing Royal Bank Of Canada Stock And Global Banks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/higher-bond-yields-testing-royal-151235708.html",
+      "publisher": "Simply Wall St."
+     }
+    ]
    }
   },
   {
@@ -384,13 +385,8 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "A strengthening Japanese yen is expected to benefit U.S. Treasuries as investors weigh potential economic downturn risks.",
+    "line": "A yen boost provides good news for U.S. Treasuries.",
     "links": [
-     {
-      "title": "Is a Japan-Style Downturn Possible in the U.S.?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/japan-style-downturn-possible-u-012002363.html",
-      "publisher": "Motley Fool"
-     },
      {
       "title": "Yen Boost Is Good News for Treasuries",
       "url": "https://finance.yahoo.com/m/62c19dfd-d1cf-33ff-a72b-b918947f98e7/yen-boost-is-good-news-for.html",
@@ -462,17 +458,12 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "TSMC denied reports that its Arizona investment increased to $365 billion, confirming the planned spending remains at $265 billion.",
+    "line": "Taiwan stocks tumble 5% as Nvidia reviews chip shipments.",
     "links": [
      {
-      "title": "Trump Said $365 Billion. TSMC Says Its Arizona Investment Is Still $265 Billion",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-said-365-billion-tsmc-125703796.html",
-      "publisher": "24/7 Wall St."
-     },
-     {
-      "title": "TSMC says it has not increased investment in Arizona factory",
-      "url": "https://finance.yahoo.com/technology/articles/tsmc-says-not-increased-investment-014625801.html",
-      "publisher": "Reuters"
+      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
+      "publisher": "Bloomberg"
      }
     ]
    }
@@ -538,8 +529,14 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Bank of England official notes economics is too male and too white.",
+    "links": [
+     {
+      "title": "Economics is ‘too male, too white’, says Bank of England official",
+      "url": "https://finance.yahoo.com/economy/policy/articles/economics-too-male-too-white-151443966.html",
+      "publisher": "The Telegraph"
+     }
+    ]
    }
   },
   {
@@ -605,7 +602,7 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Walmart shares traded higher as the retail giant reshapes its business in India ahead of PhonePe's $15 billion IPO.",
+    "line": "Walmart is up 12% in 2026 and reshaping India ahead of PhonePe’s $15 billion IPO.",
     "links": [
      {
       "title": "Walmart Is Up 12% in 2026 and Reshaping India Ahead of PhonePe’s $15 Billion IPO",
@@ -678,17 +675,12 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Alphabet's Saudi data centers secured political violence insurance ahead of refinancing, while OPEC's market influence faces dilution in the Trump era.",
+    "line": "OPEC remains relevant in the Trump era, though its influence is being diluted.",
     "links": [
      {
       "title": "OPEC Remains Relevant In Trump Era But Its Influence Is Being 'Diluted', Expert Claims: Exclusive",
       "url": "https://finance.yahoo.com/energy/articles/opecs-influence-being-diluted-remains-111731887.html",
       "publisher": "International Business Times"
-     },
-     {
-      "title": "Market Chatter: Alphabet's Saudi Data Centers Secure Political Violence Insurance Ahead of Refinancing",
-      "url": "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-saudi-095520518.html",
-      "publisher": "MT Newswires"
      }
     ]
    }
@@ -755,17 +747,12 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Tomahawk production expansion and emerging space threats are putting U.S. defense stocks like L3Harris and RTX in focus for growth.",
+    "line": "CIA Director states Putin does not want peace in Ukraine for now, despite Trump hopes.",
     "links": [
      {
-      "title": "Can Tomahawk Production Expansion Support L3Harris' Growth?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tomahawk-production-expansion-support-l3harris-125400056.html",
-      "publisher": "Zacks"
-     },
-     {
-      "title": "China’s New Space Weapon Just Put These 5 U.S. Defense Stocks in the Crosshairs for Massive Growth",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/china-space-weapon-just-put-203548545.html",
-      "publisher": "Insider Monkey"
+      "title": "CIA Director Says Putin Doesn’t Want Peace in Ukraine for Now, Despite Trump Hopes",
+      "url": "https://finance.yahoo.com/m/6cee24eb-2aee-33b6-860e-16b863fe9703/cia-director-says-putin.html",
+      "publisher": "The Wall Street Journal"
      }
     ]
    }
@@ -791,17 +778,12 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "The Federal Reserve is expected to raise interest rates in December as inflation bites, creating potential headwinds for bond markets.",
+   "line": "Citi expects Federal Reserve rate hikes in December and January before three cuts in 2027.",
    "links": [
     {
-     "title": "US Federal Reserve expected to raise rates as inflation bites",
-     "url": "https://finance.yahoo.com/economy/policy/articles/us-federal-expected-raise-rates-012356735.html",
-     "publisher": "AFP"
-    },
-    {
-     "title": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It.",
-     "url": "https://finance.yahoo.com/economy/policy/articles/federal-december-rate-hike-looks-174002926.html",
-     "publisher": "Motley Fool"
+     "title": "Citi Expects Federal Reserve Rate Hikes in December and January Before Three Cuts in 2027",
+     "url": "https://finance.yahoo.com/economy/policy/articles/citi-expects-federal-rate-hikes-135500694.html",
+     "publisher": "InvestorsHub"
     }
    ]
   }
@@ -818,15 +800,14 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-06T05:18:17Z",
- "week_updated_at": "2026-12-06T13:24:22Z",
- "generated_at": "2026-12-06T13:24:22Z",
+ "week_updated_at": "2026-12-07T05:11:05Z",
+ "generated_at": "2026-12-07T05:11:05Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.6-flash": 1
+   "gemini-3.5-flash-lite": 1
   },
   "errors": {
-   "gemini-3.8-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-   "gemini-3.7-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   "gemini-3.8-flash": "no answer within 150s"
   }
  },
  "raw": {
