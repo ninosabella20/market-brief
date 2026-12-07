@@ -1,8 +1,6 @@
 {
  "generated_at": "2026-12-07T05:01:16Z",
- "notices": [
-  "Stories not refreshed for: Financials (showing previous stories where available)."
- ],
+ "notices": [],
  "model": "gemini-3.5-flash-lite",
  "market": {
   "rows": [
@@ -191,7 +189,7 @@
   }
  },
  "stories": {
-  "updated_at": "2026-12-07T05:07:14Z",
+  "updated_at": "2026-12-07T15:07:40Z",
   "sectors": {
    "XLK": {
     "name": "Information Technology",
@@ -1151,59 +1149,59 @@
    },
    "XLF": {
     "name": "Financials",
-    "updated_at": "2026-12-06T13:19:24Z",
+    "updated_at": "2026-12-07T15:07:34Z",
     "items": [
      {
-      "headline": "Morgan Stanley Explores Tokenized Stock Trading Infrastructure",
-      "company": "Morgan Stanley",
-      "ticker": "MS",
+      "headline": "JPMorgan CEO Jamie Dimon Warns AI Threat Could Force $25 Billion Bank Encryption Rush",
+      "company": "JPMorgan Chase & Co.",
+      "ticker": "JPM",
       "country": "United States",
-      "profile": "Morgan Stanley is a major global investment bank and wealth management firm headquartered in the United States.",
-      "why_it_matters": "This move signals a significant push by major traditional financial institutions into blockchain-based market infrastructure, potentially paving the way for wider institutional adoption of tokenized assets.",
+      "profile": "JPMorgan Chase & Co. is the largest financial institution in the United States, offering global investment banking, commercial banking, and asset management services.",
+      "why_it_matters": "Escalating cyber threats driven by generative AI pose major compliance and cost risks for global banks, threatening to significantly inflate technology expenditures across the financial sector.",
       "what_happened": {
-       "strategy": "The bank aims to modernize its digital brokerage infrastructure by integrating blockchain technology into mainstream equity trading offerings.",
-       "event": "Morgan Stanley has begun early work on offering tokenized stock trading, testing token issuance and custody for clients.",
-       "why": "Client demand for digital asset access and the potential efficiency gains of blockchain-based settlement are driving the initiative."
+       "strategy": "Integrate artificial intelligence across banking operations while protecting critical systems against escalating digital and cyber threats.",
+       "event": "CEO Jamie Dimon warned AI threats could force banks into a $25 billion encryption rush and increase operational errors tenfold.",
+       "why": "Rapidly advancing AI tools deployed by cyber attackers threaten financial security, requiring costly defensive encryption upgrades."
       },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/could-morgan-stanley-ms-tokenized-002018705.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/cfd8a8da54607b96b1552093988b77c5.jpg",
-      "published": "2026-12-05",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jamie-dimon-says-buying-fire-103514930.html",
+      "source": "24/7 Wall St.",
+      "image": "https://media.zenfs.com/en/24_7_wall_st__718/f2f18d9fe0d0f6a6c81a5a9c0f71d704.jpg",
+      "published": "2026-12-07",
       "related": [
-       "MS"
+       "JPM"
       ],
       "link_verified": true,
-      "symbol": "MS",
+      "symbol": "JPM",
       "growth": {
-       "w1": -0.57,
-       "y1": -2.85,
-       "y5": 73.0,
-       "as_of": "2026-12-04"
+       "w1": -1.99,
+       "y1": 0.27,
+       "y5": 94.3,
+       "as_of": "2026-12-07"
       },
       "facts": {
-       "name": "Morgan Stanley",
+       "name": "JPMorgan Chase & Co.",
        "currency": "USD",
-       "price": 169.9,
-       "market_cap": 265561145344,
+       "price": 315.88,
+       "market_cap": 838857588736,
        "country": "United States",
-       "industry": "Capital Markets",
-       "website": "https://www.morganstanley.com",
-       "logo": "https://www.google.com/s2/favicons?domain=morganstanley.com&sz=128",
+       "industry": "Banks - Diversified",
+       "website": "https://www.jpmorganchase.com",
+       "logo": "https://www.google.com/s2/favicons?domain=jpmorganchase.com&sz=128",
        "exchange": "NYSE",
        "partial": false,
        "consensus": {
         "rating": "Buy",
-        "mean": 2.31,
-        "analysts": 22,
-        "target_mean": 210.82,
-        "upside": 24.1,
+        "mean": 2.0,
+        "analysts": 24,
+        "target_mean": 373.12,
+        "upside": 18.1,
         "breakdown": {
-         "buy": 11,
-         "hold": 14,
-         "sell": 1
+         "buy": 16,
+         "hold": 11,
+         "sell": 0
         }
        },
-       "ratings_ticker": "MS",
+       "ratings_ticker": "JPM",
        "ratings": [
         {
          "firm": "UBS",
@@ -1211,140 +1209,140 @@
          "rating": "buy",
          "action": "main",
          "date": "2026-11-02",
-         "target": 240.0
-        },
-        {
-         "firm": "BMO Capital",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-19",
-         "target": 210.0
-        },
-        {
-         "firm": "JP Morgan",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-16",
-         "target": 198.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Mastercard Increases Quarterly Dividend by Nearly 15%",
-      "company": "Mastercard Incorporated",
-      "ticker": "MA",
-      "country": "United States",
-      "profile": "Mastercard is a multinational payment technology corporation, ranking as one of the world's largest payment processors, based in the United States.",
-      "why_it_matters": "Double-digit dividend hikes across major payment networks underscore the sector's robust cash generation and management confidence despite macroeconomic uncertainties.",
-      "what_happened": {
-       "strategy": "Management seeks to return capital to shareholders consistently while maintaining double-digit growth in annual payouts.",
-       "event": "Mastercard lifted its quarterly dividend by 14.9% to $1, joining peers Visa and American Express in double-digit rate increases.",
-       "why": "Robust underlying payment volumes and strong financial performance supported management's decision to boost shareholder returns."
-      },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-lifted-quarterly-dividend-15-223946070.html",
-      "source": "TIKR",
-      "image": "https://media.zenfs.com/en/tikr_258/d71ed065b4c27e0c2c071f66cea0466c",
-      "published": "2026-12-04",
-      "related": [
-       "MA",
-       "V",
-       "AXP"
-      ],
-      "link_verified": true,
-      "symbol": "MA",
-      "growth": {
-       "w1": 0.16,
-       "y1": 23.19,
-       "y5": 107.4,
-       "as_of": "2026-12-04"
-      },
-      "facts": {
-       "name": "Mastercard Incorporated",
-       "currency": "USD",
-       "price": 668.06,
-       "market_cap": 581997953024,
-       "country": "United States",
-       "industry": "Credit Services",
-       "website": "https://www.mastercard.com",
-       "logo": "https://www.google.com/s2/favicons?domain=mastercard.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Strong Buy",
-        "mean": 1.47,
-        "analysts": 40,
-        "target_mean": 729.71,
-        "upside": 9.2,
-        "breakdown": {
-         "buy": 38,
-         "hold": 4,
-         "sell": 1
-        }
-       },
-       "ratings_ticker": "MA",
-       "ratings": [
-        {
-         "firm": "Bernstein",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-11",
-         "target": 764.0
+         "target": 400.0
         },
         {
          "firm": "Citigroup",
-         "grade": "Buy",
-         "rating": "buy",
+         "grade": "Neutral",
+         "rating": "hold",
          "action": "main",
-         "date": "2026-11-10",
-         "target": 800.0
+         "date": "2026-10-15",
+         "target": 350.0
         },
         {
-         "firm": "Freedom Broker",
+         "firm": "Truist Securities",
          "grade": "Hold",
          "rating": "hold",
-         "action": "down",
-         "date": "2026-11-06",
-         "target": 725.0
+         "action": "main",
+         "date": "2026-10-14",
+         "target": 361.0
         }
        ]
       }
      },
      {
-      "headline": "Bank of America Investors Raise Questions Regarding CEO Succession",
+      "headline": "NYSE Arca Expands Trading Access by Extending Hours to 23/5",
+      "company": "Intercontinental Exchange, Inc.",
+      "ticker": "ICE",
+      "country": "United States",
+      "profile": "Intercontinental Exchange, Inc. is a leading American financial services company that operates global securities exchanges, clearing houses, and mortgage technology platforms.",
+      "why_it_matters": "Expanding equity trading hours to near round-the-clock availability captures growing global retail and institutional volume, reshaping market liquidity and operational demands across exchange operators and brokerages.",
+      "what_happened": {
+       "strategy": "Expand trading infrastructure and provide continuous global liquidity access across market exchanges.",
+       "event": "NYSE Arca announced the extension of its trading schedule to 23 hours a day, 5 days a week.",
+       "why": "Driven by growing demand from domestic and international market participants for expanded trading hours access."
+      },
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nyse-arca-expands-market-access-135500771.html",
+      "source": "PR Newswire",
+      "image": "https://media.zenfs.com/en/prnewswire.com/0cbbcbec7ec8e0091fa30952eb512605.jpg",
+      "published": "2026-12-07",
+      "related": [
+       "ICE",
+       "NTH",
+       "WFC"
+      ],
+      "link_verified": true,
+      "symbol": "ICE",
+      "growth": {
+       "w1": 0.67,
+       "y1": 13.64,
+       "y5": 33.83,
+       "as_of": "2026-12-07"
+      },
+      "facts": {
+       "name": "Intercontinental Exchange, Inc.",
+       "currency": "USD",
+       "price": 179.41,
+       "market_cap": 100264796160,
+       "country": "United States",
+       "industry": "Financial Data & Stock Exchanges",
+       "website": "https://www.ice.com",
+       "logo": "https://www.google.com/s2/favicons?domain=ice.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 1.88,
+        "analysts": 15,
+        "target_mean": 194.2,
+        "upside": 8.2,
+        "breakdown": {
+         "buy": 12,
+         "hold": 3,
+         "sell": 1
+        }
+       },
+       "ratings_ticker": "ICE",
+       "ratings": [
+        {
+         "firm": "TD Cowen",
+         "grade": "Hold",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-30",
+         "target": 182.0
+        },
+        {
+         "firm": "Wells Fargo",
+         "grade": "Underweight",
+         "rating": "sell",
+         "action": "main",
+         "date": "2026-10-30",
+         "target": 167.0
+        },
+        {
+         "firm": "Barclays",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-30",
+         "target": 194.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Morgan Stanley Downgrades Bank of America and Trims Citi Target in Cautious Large-Cap Bank Outlook",
       "company": "Bank of America Corporation",
       "ticker": "BAC",
       "country": "United States",
-      "profile": "Bank of America is one of the largest multinational banking and financial services holding companies in the United States.",
-      "why_it_matters": "Leadership questions at a global systemically important bank can significantly impact strategic direction and investor sentiment across the broader banking sector.",
+      "profile": "Bank of America Corporation is one of the world's largest financial institutions, headquartered in Charlotte, North Carolina, serving consumer, commercial, and investment banking clients.",
+      "why_it_matters": "Analyst downgrades across major U.S. money-center banks highlight investor concerns over net interest margin compression and persistent macroeconomic uncertainties impacting bank earnings.",
       "what_happened": {
-       "strategy": "CEO Brian Moynihan has maintained a cautious risk and operational profile since taking the helm following the financial crisis.",
-       "event": "Private investor discussions emerged questioning CEO Brian Moynihan's future, as some critics argued his cautious approach is costing the bank.",
-       "why": "Recent stock underperformance relative to August highs and shifting competitive dynamics have sparked shareholder scrutiny over executive leadership."
+       "strategy": "Balance loan growth and fee income while managing interest rate headwinds across large-cap bank portfolios.",
+       "event": "Morgan Stanley downgraded Bank of America to Equal-weight, trimmed Citigroup's target to $154, and raised Wells Fargo's target to $105.",
+       "why": "Morgan Stanley turned more cautious on large-cap banks overall due to anticipated sector-wide valuation and earnings pressures."
       },
-      "url": "https://finance.yahoo.com/m/044c5335-d72f-37e2-8a06-27d25031127f/bank-of-america-investors.html",
-      "source": "The Wall Street Journal",
-      "image": "https://media.zenfs.com/en/wsj.com/7c81ff26a6bdb30415259a1d4e91970a.jpg_up.jpg",
-      "published": "2026-12-05",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-cools-big-banks-155842030.html",
+      "source": "TIKR",
+      "image": "https://media.zenfs.com/en/tikr_258/4902d1ab32a5cc9e970f992c3e7e10ac",
+      "published": "2026-12-06",
       "related": [
-       "BAC"
+       "WFC"
       ],
       "link_verified": true,
       "symbol": "BAC",
       "growth": {
-       "w1": -4.63,
-       "y1": -13.59,
-       "y5": 6.68,
-       "as_of": "2026-12-04"
+       "w1": -4.08,
+       "y1": -13.52,
+       "y5": 4.35,
+       "as_of": "2026-12-07"
       },
       "facts": {
        "name": "Bank of America Corporation",
        "currency": "USD",
-       "price": 46.8,
-       "market_cap": 322929786880,
+       "price": 46.65,
+       "market_cap": 321894776832,
        "country": "United States",
        "industry": "Banks - Diversified",
        "website": "https://www.bankofamerica.com",
@@ -1356,7 +1354,7 @@
         "mean": 1.58,
         "analysts": 23,
         "target_mean": 61.85,
-        "upside": 32.2,
+        "upside": 32.6,
         "breakdown": {
          "buy": 21,
          "hold": 5,
@@ -1393,38 +1391,118 @@
       }
      },
      {
-      "headline": "Third Point Discloses New Stake in Bank of America While Berkshire Trims",
+      "headline": "Citigroup Expands Physical Gold-Backed Lending for Wealthy Clients Amid Cyber Risk Concerns",
+      "company": "Citigroup Inc.",
+      "ticker": "C",
+      "country": "United States",
+      "profile": "Citigroup Inc. is a major American multinational investment bank and financial services corporation headquartered in New York City.",
+      "why_it_matters": "Demonstrates institutional adoption of non-traditional collateralized lending strategies to satisfy high-net-worth client demand for safe-haven liquidity amidst growing cybersecurity anxieties.",
+      "what_happened": {
+       "strategy": "Deliver specialized liquidity and wealth management services to ultra-high-net-worth clients.",
+       "event": "Citigroup is increasing loans backed by physical gold bars for wealthy clients seeking cash.",
+       "why": "Rising cyber concerns and financial market anxieties have prompted wealthy borrowers to leverage physical gold assets for cash liquidity."
+      },
+      "url": "https://finance.yahoo.com/markets/commodities/articles/wealthy-borrow-against-gold-bars-093000939.html",
+      "source": "Bloomberg",
+      "image": "https://media.zenfs.com/en/bloomberg_holding_pen_162/b028b81396a83076894a64a188fd2f44.jpg",
+      "published": "2026-12-07",
+      "related": [
+       "GC=F",
+       "C"
+      ],
+      "link_verified": true,
+      "symbol": "C",
+      "growth": {
+       "w1": -1.24,
+       "y1": 6.24,
+       "y5": 83.9,
+       "as_of": "2026-12-07"
+      },
+      "facts": {
+       "name": "Citigroup Inc.",
+       "currency": "USD",
+       "price": 115.67,
+       "market_cap": 191457492992,
+       "country": "United States",
+       "industry": "Banks - Diversified",
+       "website": "https://www.citigroup.com",
+       "logo": "https://www.google.com/s2/favicons?domain=citigroup.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 1.6,
+        "analysts": 23,
+        "target_mean": 149.2,
+        "upside": 29.0,
+        "breakdown": {
+         "buy": 20,
+         "hold": 5,
+         "sell": 0
+        }
+       },
+       "ratings_ticker": "C",
+       "ratings": [
+        {
+         "firm": "JP Morgan",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-30",
+         "target": 148.5
+        },
+        {
+         "firm": "Evercore ISI Group",
+         "grade": "In-Line",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-14",
+         "target": 135.0
+        },
+        {
+         "firm": "TD Cowen",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-14",
+         "target": 148.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Bank of America Granted U.S. Patent Explicitly Incorporating XRP Ledger Settlement Claims",
       "company": "Bank of America Corporation",
       "ticker": "BAC",
       "country": "United States",
-      "profile": "Bank of America is a leading global financial institution offering a full range of banking, investing, and asset management products, based in the United States.",
-      "why_it_matters": "High-profile stake adjustments by major institutional investors provide critical clues on valuation perceptions for bellwether money-center banks.",
+      "profile": "Bank of America Corporation is a leading American multinational investment bank and financial services company based in Charlotte, North Carolina.",
+      "why_it_matters": "Patenting distributed ledger architectures signals steady institutional preparation by tier-one banks for next-generation blockchain payment networks and digital asset integration.",
       "what_happened": {
-       "strategy": "Prominent institutional investors continually reallocate capital within large-cap U.S. financial equities based on valuation and macroeconomic views.",
-       "event": "Dan Loeb’s Third Point opened a $109 million Bank of America position in the third quarter, while Berkshire Hathaway sold about 6% of its stake.",
-       "why": "Diverging portfolio adjustments reflect differing institutional perspectives on the bank's valuation following recent pullbacks from yearly highs."
+       "strategy": "Secure intellectual property rights for blockchain and distributed ledger technologies to enhance payment settlement infrastructure.",
+       "event": "Bank of America was granted U.S. Patent 12,818,334 B1, referencing the XRP Ledger in three independent claims.",
+       "why": "The bank developed proprietary settlement technology incorporating distributed ledger frameworks to process financial transactions."
       },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dan-loeb-berkshire-hathaway-another-034102241.html",
-      "source": "TIKR",
-      "image": "https://media.zenfs.com/en/tikr_258/946046c6958670fbde9a257e514e6545",
-      "published": "2026-12-06",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/wall-street-giant-just-wrote-050000216.html",
+      "source": "BeInCrypto",
+      "image": "https://media.zenfs.com/en/beincrypto_us_662/5017a51a9d39b91e8f1d4dd48611d587.jpg",
+      "published": "2026-12-07",
       "related": [
-       "BAC",
-       "BRK-B"
+       "XRP-USD",
+       "BAC"
       ],
       "link_verified": true,
       "symbol": "BAC",
       "growth": {
-       "w1": -4.63,
-       "y1": -13.59,
-       "y5": 6.68,
-       "as_of": "2026-12-04"
+       "w1": -4.08,
+       "y1": -13.52,
+       "y5": 4.35,
+       "as_of": "2026-12-07"
       },
       "facts": {
        "name": "Bank of America Corporation",
        "currency": "USD",
-       "price": 46.8,
-       "market_cap": 322929786880,
+       "price": 46.65,
+       "market_cap": 321894776832,
        "country": "United States",
        "industry": "Banks - Diversified",
        "website": "https://www.bankofamerica.com",
@@ -1436,7 +1514,7 @@
         "mean": 1.58,
         "analysts": 23,
         "target_mean": 61.85,
-        "upside": 32.2,
+        "upside": 32.6,
         "breakdown": {
          "buy": 21,
          "hold": 5,
@@ -1472,8 +1550,7 @@
        ]
       }
      }
-    ],
-    "stale": true
+    ]
    },
    "XLV": {
     "name": "Health Care",
@@ -3710,5 +3787,6 @@
    "gemini-3.8-flash-tts",
    "gemini-3.8-flash-lite-tts"
   ]
- }
+ },
+ "catchup_at": "2026-12-07T15:03:35Z"
 }
