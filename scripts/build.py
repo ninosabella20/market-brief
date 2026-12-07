@@ -943,6 +943,35 @@ Return ONLY a JSON array (no prose, no markdown). Each element:
 }}"""
 
 
+# Sectors whose stories get an "In plain English" box explaining jargon (same Gemini call).
+JARGON_SECTORS = {"XLV"}
+JARGON_ADDON = """
+
+ALSO add to each element a field "jargon": a list of up to 5 technical, scientific, medical,
+regulatory or industry terms that ACTUALLY APPEAR in your own headline / profile / what_happened /
+why_it_matters text for that story, each explained for a normal person with no science or
+industry background (max 25 words, no jargon in the explanation):
+ "jargon": [{{"term": "Phase 3 trial", "plain": "The final, largest round of human testing before a drug can ask regulators for approval."}}]
+ALWAYS include every disease or medical condition named in the story, translated to everyday
+words (e.g. "Hepatocellular carcinoma" -> "liver cancer", "Erythema" -> "skin redness",
+"Diffuse large B-cell lymphoma" -> "a fast-growing cancer of the white blood cells"), then
+drug types and industry/regulatory terms (e.g. "PDUFA date", "biosimilar", "GLP-1").
+Pick the terms a layperson would most likely not understand. Use [] if there are none."""
+
+
+def clean_jargon(raw, text: str) -> list[dict]:
+    """Keep only terms that really appear in the story text (no padding)."""
+    out, low = [], text.lower()
+    for j in raw if isinstance(raw, list) else []:
+        if not isinstance(j, dict):
+            continue
+        term, plain = str(j.get("term") or "").strip(), str(j.get("plain") or "").strip()
+        core = re.sub(r"\s*\(.*?\)", "", term).strip().lower()   # "PDUFA (date)" -> "pdufa"
+        if term and plain and core and core in low and term.lower() not in {o["term"].lower() for o in out}:
+            out.append({"term": term[:60], "plain": plain[:220]})
+    return out[:5]
+
+
 def clean_story(raw: dict) -> dict | None:
     if not isinstance(raw, dict):
         return None
@@ -956,6 +985,9 @@ def clean_story(raw: dict) -> dict | None:
         s["what_happened"] = str(wh or "").strip()
     if not s["headline"] or not s["company"]:
         return None
+    if raw.get("jargon"):
+        wh_text = " ".join(s["what_happened"].values()) if isinstance(s["what_happened"], dict) else s["what_happened"]
+        s["jargon"] = clean_jargon(raw.get("jargon"), " ".join([s["headline"], s["profile"], wh_text, s["why_it_matters"]]))
     try:
         s["id"] = int(str(raw.get("id")).strip("[] "))
     except (TypeError, ValueError):
@@ -977,6 +1009,8 @@ def sector_stories(gem: Gemini, etf: str, sector: str, today: str) -> list[dict]
         lines.append(f"[{i}] {d} | {n['publisher']} | {n['title']}{tick}{desc}")
     prompt = STORY_PROMPT.format(today=today, days=NEWS_MAX_AGE_DAYS, n=STORIES_PER_SECTOR,
                                  sector=sector, items="\n".join(lines))
+    if etf in JARGON_SECTORS:
+        prompt += JARGON_ADDON.replace("{{", "{").replace("}}", "}")
     items = None
     for attempt in range(2):
         text, _ = gem.generate(prompt, grounded=False)
@@ -1254,7 +1288,8 @@ def main() -> int:
         notices.append("Explanations skipped because prices failed.")
 
     if gem and not args.skip_stories:
-        only = args.sectors or os.environ.get("STORY_SECTORS", "")
+        tag = re.search(r"\[sectors:([A-Za-z,]+)\]", os.environ.get("COMMIT_MSG", ""))
+        only = args.sectors or (tag.group(1) if tag else "") or os.environ.get("STORY_SECTORS", "")
         want = {x.strip() for x in only.upper().split(",") if x.strip()} or None
         if want:   # a limited (test) run also repairs any sectors that are currently stale
             want |= {e for e, s_ in ((prev.get("stories") or {}).get("sectors") or {}).items() if s_.get("stale")}

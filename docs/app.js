@@ -191,6 +191,9 @@
         metaBits.length ? el("div", { class: "meta", text: metaBits.join(" · ") }) : null,
         whatHappened(s.what_happened),
         el("p", null, el("span", { class: "lbl", text: "Why it matters" }), s.why_it_matters),
+        (s.jargon || []).length ? el("div", { class: "jargon" },
+          el("span", { class: "lbl", text: "In plain English" }),
+          el("dl", null, s.jargon.map(j => [el("dt", { text: j.term }), el("dd", { text: j.plain })]))) : null,
         g.y1 != null || g.w1 != null ? el("div", null, el("span", { class: "lbl", text: "Share price" + (sym ? " · " + sym : "") }),
           el("div", { class: "pills" }, [["1W", g.w1], ["1Y", g.y1], ["5Y", g.y5]].map(([k, v]) =>
             el("span", { class: "pill " + cls(v) }, el("b", { text: k }), pct(v, 1))))) : null,

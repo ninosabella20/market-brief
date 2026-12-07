@@ -11,6 +11,7 @@ on:
   # Code/workflow changes trigger an immediate run (data-only commits don't).
   # Commit-message tags for such pushes:
   #   [full]          refresh stories for all 11 sectors (default: only XLK, to save quota)
+  #   [sectors:XLV]   refresh stories for just these sectors
   #   [geo] / [geo:cn,jp]  force a rebuild of all / some geopolitics profiles
   #   never [skip ci] when changing THIS file (GitHub may not register the schedule)
   push:
@@ -64,6 +65,7 @@ jobs:
           # unless the commit message contains [full].
           STORY_SECTORS: ${{ github.event_name == 'push' && !contains(github.event.head_commit.message, '[full]') && 'XLK' || inputs.sectors || '' }}
           FORCE_RUN: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.force) }}
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
         run: python scripts/build.py
 
       # Runs AFTER the market data is built; can never block or break it.

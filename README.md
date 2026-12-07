@@ -24,7 +24,7 @@ A free, self-updating market dashboard: sector performance for the 11 GICS secto
 | See why a run failed | Actions → click the red run → *Build docs/data.json* step log |
 | Change the schedule (don't use `[skip ci]` in that commit, or GitHub may not pick up the new times; e.g. add 17:00: `SLOTS = (7, 17)` and cron hours `4,5,14,15`) | edit `SLOTS` / `LEAD_MINUTES` in `scripts/build.py` **and** the cron line in the workflow (cron is UTC; cover both UTC+1 and UTC+2) |
 | Run locally | `pip install -r requirements.txt`, `export GEMINI_API_KEY=...`, `python scripts/build.py --force`, then `python -m http.server -d docs 8000` and open http://localhost:8000 |
-| Refresh only some sectors | Actions → Run workflow → fill *sectors* (e.g. `XLK,XLE`). Code pushes automatically test only `XLK`, unless the commit message contains `[full]`. |
+| Refresh only some sectors | Actions → Run workflow → fill *sectors* (e.g. `XLK,XLE`), or put `[sectors:XLV]` in a code commit message. Code pushes otherwise test only `XLK`, unless the commit message contains `[full]`. |
 | Quick local test of 2 sectors | `python scripts/build.py --force --sectors XLK,XLE` |
 
 GitHub disables scheduled workflows after 60 days with **no repository activity**. The daily data commits count as activity, so this shouldn't happen. If it does (for example after a long string of failures), open Actions and click **Enable workflow**.
@@ -61,6 +61,10 @@ builds the day's data; the other sees it's done and skips.
 - **"This week" lines (daily):** 1 Gemini call, written only from real Yahoo headlines of the last 7 days (with links).
 - **News queries** must be short names ("China", "ECB", "OPEC"): Yahoo's news search matches names, not phrases. Avoid leaders' names, which go stale.
 - **Force a rebuild:** put `[geo]` in a code commit message (all profiles) or `[geo:cn,jp]` (only those).
+
+## "In plain English" box (Health Care)
+
+Health Care story cards include up to 5 jargon terms from that story explained for a non-expert. Disease names are always translated to everyday words (e.g. *hepatocellular carcinoma* → liver cancer), then drug types and regulatory terms (Phase 3, PDUFA date, biosimilar...). It is written in the same Gemini call as the story (no extra quota), and only terms that actually appear in the story's text are kept. To add the box to other sectors, add their ETF codes to `JARGON_SECTORS` in `scripts/build.py` (e.g. `{"XLV", "XLE"}`).
 
 ## When Gemini is overloaded
 
