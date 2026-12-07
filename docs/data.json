@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T05:01:16Z",
+ "generated_at": "2026-12-07T19:08:52Z",
  "notices": [],
  "model": "gemini-3.5-flash-lite",
  "market": {
@@ -8,188 +8,188 @@
     "ticker": "SPY",
     "name": "S&P 500",
     "is_index": true,
-    "last": 728.08,
-    "day": -1.5,
-    "week": -0.03,
-    "month": -5.05,
-    "ytd": 6.77,
-    "y1": 6.38,
-    "y5": 60.58,
-    "as_of": "2026-12-04"
+    "last": 720.33,
+    "day": -1.06,
+    "week": -1.72,
+    "month": -2.03,
+    "ytd": 5.63,
+    "y1": 5.05,
+    "y5": 53.82,
+    "as_of": "2026-12-07"
    },
    {
     "ticker": "XLK",
     "name": "Information Technology",
     "is_index": false,
-    "last": 160.81,
-    "day": -3.76,
-    "week": 0.41,
-    "month": -8.89,
-    "ytd": 11.7,
-    "y1": 10.5,
-    "y5": 94.77,
-    "as_of": "2026-12-04"
+    "last": 156.79,
+    "day": -2.5,
+    "week": -3.13,
+    "month": -4.83,
+    "ytd": 8.9,
+    "y1": 6.95,
+    "y5": 81.76,
+    "as_of": "2026-12-07"
    },
    {
     "ticker": "XLC",
     "name": "Communication Services",
     "is_index": false,
-    "last": 108.03,
-    "day": -0.55,
-    "week": 0.51,
-    "month": 2.92,
-    "ytd": -8.23,
-    "y1": -6.7,
-    "y5": 44.62,
-    "as_of": "2026-12-04"
+    "last": 110.15,
+    "day": 1.96,
+    "week": 0.81,
+    "month": 5.11,
+    "ytd": -6.43,
+    "y1": -5.96,
+    "y5": 43.59,
+    "as_of": "2026-12-07"
    },
    {
     "ticker": "XLY",
     "name": "Consumer Discretionary",
     "is_index": false,
-    "last": 119.95,
-    "day": -0.68,
-    "week": -0.02,
-    "month": -1.95,
-    "ytd": 0.45,
-    "y1": 0.74,
-    "y5": 20.16,
-    "as_of": "2026-12-04"
+    "last": 117.39,
+    "day": -2.13,
+    "week": -2.41,
+    "month": -0.16,
+    "ytd": -1.69,
+    "y1": -1.95,
+    "y5": 13.62,
+    "as_of": "2026-12-07"
    },
    {
     "ticker": "XLP",
     "name": "Consumer Staples",
     "is_index": false,
-    "last": 92.62,
-    "day": 1.0,
-    "week": -0.06,
-    "month": 0.74,
-    "ytd": 19.23,
-    "y1": 18.06,
-    "y5": 29.41,
-    "as_of": "2026-12-04"
+    "last": 92.4,
+    "day": -0.24,
+    "week": 1.3,
+    "month": 2.58,
+    "ytd": 18.95,
+    "y1": 17.77,
+    "y5": 26.59,
+    "as_of": "2026-12-07"
    },
    {
     "ticker": "XLF",
     "name": "Financials",
     "is_index": false,
-    "last": 56.45,
-    "day": -0.27,
-    "week": -1.24,
-    "month": -4.65,
-    "ytd": 3.07,
-    "y1": 5.2,
-    "y5": 48.44,
-    "as_of": "2026-12-04"
+    "last": 56.31,
+    "day": -0.24,
+    "week": -0.98,
+    "month": -1.48,
+    "ytd": 2.82,
+    "y1": 4.91,
+    "y5": 43.3,
+    "as_of": "2026-12-07"
    },
    {
     "ticker": "XLV",
     "name": "Health Care",
     "is_index": false,
-    "last": 185.38,
-    "day": 1.57,
-    "week": 0.64,
-    "month": -2.26,
-    "ytd": 19.75,
-    "y1": 20.45,
-    "y5": 42.2,
-    "as_of": "2026-12-04"
+    "last": 184.79,
+    "day": -0.32,
+    "week": 0.82,
+    "month": -0.0,
+    "ytd": 19.38,
+    "y1": 20.58,
+    "y5": 39.15,
+    "as_of": "2026-12-07"
    },
    {
     "ticker": "XLI",
     "name": "Industrials",
     "is_index": false,
-    "last": 170.65,
-    "day": -0.96,
-    "week": 3.07,
-    "month": 0.7,
-    "ytd": 10.01,
-    "y1": 10.09,
-    "y5": 66.98,
-    "as_of": "2026-12-04"
+    "last": 167.03,
+    "day": -2.12,
+    "week": 0.05,
+    "month": 2.68,
+    "ytd": 7.68,
+    "y1": 8.05,
+    "y5": 59.09,
+    "as_of": "2026-12-07"
    },
    {
     "ticker": "XLB",
     "name": "Materials",
     "is_index": false,
-    "last": 52.59,
-    "day": 0.75,
-    "week": 0.84,
-    "month": -2.43,
-    "ytd": 15.96,
-    "y1": 18.89,
-    "y5": 23.29,
-    "as_of": "2026-12-04"
+    "last": 51.85,
+    "day": -1.42,
+    "week": 0.01,
+    "month": -0.2,
+    "ytd": 14.32,
+    "y1": 17.59,
+    "y5": 17.99,
+    "as_of": "2026-12-07"
    },
    {
     "ticker": "XLE",
     "name": "Energy",
     "is_index": false,
-    "last": 62.91,
-    "day": 0.13,
-    "week": 2.01,
-    "month": -0.96,
-    "ytd": 40.71,
-    "y1": 36.43,
-    "y5": 128.18,
-    "as_of": "2026-12-04"
+    "last": 62.97,
+    "day": 0.1,
+    "week": 1.21,
+    "month": 2.19,
+    "ytd": 40.84,
+    "y1": 37.13,
+    "y5": 119.91,
+    "as_of": "2026-12-07"
    },
    {
     "ticker": "XLU",
     "name": "Utilities",
     "is_index": false,
-    "last": 44.41,
-    "day": -0.54,
-    "week": 1.55,
-    "month": 1.83,
-    "ytd": 4.03,
-    "y1": 1.6,
-    "y5": 31.78,
-    "as_of": "2026-12-04"
+    "last": 44.03,
+    "day": -0.87,
+    "week": 1.07,
+    "month": 2.08,
+    "ytd": 3.13,
+    "y1": 1.67,
+    "y5": 27.72,
+    "as_of": "2026-12-07"
    },
    {
     "ticker": "XLRE",
     "name": "Real Estate",
     "is_index": false,
-    "last": 44.36,
-    "day": 1.07,
-    "week": 0.5,
-    "month": -1.68,
-    "ytd": 9.94,
-    "y1": 8.2,
-    "y5": -7.22,
-    "as_of": "2026-12-04"
+    "last": 44.33,
+    "day": -0.07,
+    "week": 1.47,
+    "month": 0.75,
+    "ytd": 9.86,
+    "y1": 8.15,
+    "y5": -10.19,
+    "as_of": "2026-12-07"
    }
   ],
-  "as_of": "2026-12-04",
-  "intraday": false,
-  "as_of_label": "Close Fri 04 Dec 2026",
+  "as_of": "2026-12-07",
+  "intraday": true,
+  "as_of_label": "Intraday, 14:08 ET",
   "missing": [],
-  "updated_at": "2026-12-07T05:01:19Z"
+  "updated_at": "2026-12-07T19:08:56Z"
  },
  "recap": {
-  "text": "U.S. stock index futures and the S&P 500 faced significant downward pressure, dropping -1.50% on Friday/heading into Monday amid a severe AI and semiconductor sell-off sparked by Nvidia's 8% plunge over SEC filing fears and reports of stalled OpenAI revenue near $50 billion. Technology (XLK) suffered the steepest daily losses (-3.76%), while defensive sectors like Health Care (XLV) and Consumer Staples (XLP) outperformed with gains of +1.57% and +1.00% as a risk-off sentiment took hold. Broader macro themes, including upcoming Federal Reserve rate decisions and lingering concerns over oil price volatility, also weighed heavily on investor sentiment heading into the week.",
-  "updated_at": "2026-12-07T05:04:00Z"
+  "text": "U.S. equity markets slid on Monday, led lower by a sharp sell-off in technology and artificial intelligence stocks like Nvidia, alongside a steep 10% plunge in Tesla following reports that Tesla and SpaceX called off merger talks. Information Technology bore the brunt of the pressure, dragging the S&P 500 down by 1.06% for the day and extending weekly losses to -1.72%. In contrast, safe havens and select defensive or commodity-linked areas like Energy outperformed, supported by rising oil prices amid Middle East supply concerns and tanker attacks.",
+  "updated_at": "2026-12-07T19:11:42Z"
  },
  "reasons": {
-  "updated_at": "2026-12-07T05:04:00Z",
+  "updated_at": "2026-12-07T19:11:42Z",
   "items": {
-   "SPY": "The S&P 500 fell -1.50% (-0.03% for the week) as a sharp AI and tech sell-off, led by Nvidia and concerns over OpenAI's revenue, broke key technical levels and triggered broader risk-off sentiment.",
-   "XLK": "Information Technology plunged -3.76% on Friday, pressured by an 8% drop in Nvidia due to SEC filing fears, a semiconductor sell-off, and reports of stalled OpenAI revenue impacting the broader tech sector.",
-   "XLC": "Communication Services dipped -0.55% (though up +0.51% for the week), resilient compared to broader tech, as media and telecom components absorbed some of the AI-driven shock.",
-   "XLY": "Consumer Discretionary edged down -0.68%, pressured by general risk-off sentiment and specific stock weakness like Stellantis following a downgrade on cash flow doubts.",
-   "XLP": "Consumer Staples outperformed with a +1.00% daily gain as investors rotated away from riskier growth assets into defensive, dividend-paying safe havens.",
-   "XLF": "Financials slipped -0.27% (-1.24% for the week) as markets weighed impending Federal Reserve rate decision risks and broader equity market pullbacks.",
-   "XLV": "Health Care led sector gains with a +1.57% jump (+0.64% for the week), acting as a defensive shelter amid the broader tech rout and supported by strong biotech momentum.",
-   "XLI": "Industrials fell -0.96% alongside broader equity index declines, despite holding a strong +3.07% gain for the week.",
-   "XLB": "Materials rose +0.75% on the day, displaying resilience despite mixed global commodity and base metal trends.",
-   "XLE": "Energy edged up +0.13% (+2.01% for the week) as crude oil prices steadied following a two-day decline, supported by persistent Gulf tensions and supply risks offsetting global demand fears.",
-   "XLU": "Utilities dropped -0.54% on the day, though it retained a solid +1.55% weekly gain as defensive rotation helped cushion the sector against broader equity weakness.",
-   "XLRE": "Real Estate gained +1.07% (+0.50% for the week), benefiting from a Treasuries rally as falling equity and oil prices drove investors toward fixed-income proxies."
+   "SPY": "The S&P 500 fell 1.06% on Monday and is down 1.72% for the week as heavy selling in tech giants like Nvidia and Tesla weighed heavily on the broader market.",
+   "XLK": "Information Technology plunged 2.50% on the day (and -4.83% for the month) amid an AI rout, a severe sell-off in semiconductor stocks, and deepening troubles for Nvidia.",
+   "XLC": "Communication Services bucked the broader tech trend, gaining 1.96% on the day and leading monthly returns up 5.11% despite broader market turmoil.",
+   "XLY": "Consumer Discretionary dropped 2.13% today, heavily pressured by Tesla plunging 10% following the fallout from cancelled merger talks with SpaceX and sliding EV stocks.",
+   "XLP": "Consumer Staples outperformed with a mild 0.24% daily dip, supported by investors seeking defensive, stable returns amid ongoing stock market volatility.",
+   "XLF": "Financials edged down 0.24% on the day, tracking the broader market's risk-off sentiment and down 0.98% for the week.",
+   "XLV": "Health Care fell a modest 0.32% intraday, maintaining robust year-to-date gains of +19.38% as investors rotated toward defensive sectors.",
+   "XLI": "Industrials declined 2.12% on Monday, caught up in the broad equity market sell-off despite holding onto a flat-to-positive weekly performance.",
+   "XLB": "Materials dropped 1.42% intraday, pressured by risk-off sentiment in equity markets even as commodity-related sectors like energy saw supply-driven tailwinds.",
+   "XLE": "Energy was the top-performing sector, edging up 0.10% on the day and extending strong yearly gains to +40.84% as oil prices rose due to Middle East supply concerns and tanker attacks.",
+   "XLU": "Utilities fell 0.87% on Monday, though it continues to show relative resilience and positive momentum over the past week (+1.07%) and month (+2.08%).",
+   "XLRE": "Real Estate held relatively steady with a minimal 0.07% drop on Monday, maintaining a positive monthly gain of +0.75% and year-to-date return of +9.86%."
   }
  },
  "stories": {
-  "updated_at": "2026-12-07T15:07:40Z",
+  "updated_at": "2026-12-07T19:12:04Z",
   "sectors": {
    "XLK": {
     "name": "Information Technology",
@@ -1554,41 +1554,319 @@
    },
    "XLV": {
     "name": "Health Care",
-    "updated_at": "2026-12-07T05:04:37Z",
+    "updated_at": "2026-12-07T19:11:57Z",
     "items": [
      {
-      "headline": "AbbVie and Genmab Delay US Epcoritamab Lymphoma Submission",
+      "headline": "Eli Lilly Launches $30 Billion Buyback and Raises Dividend by 15%",
+      "company": "Eli Lilly and Company",
+      "ticker": "LLY",
+      "country": "United States",
+      "profile": "Eli Lilly and Company is a major American multinational pharmaceutical manufacturer headquartered in Indianapolis, Indiana, specializing in diabetes, oncology, and immunology medications.",
+      "why_it_matters": "This massive capital return underscores the extraordinary cash-flow generation of the current obesity drug boom, setting a high bar for pharma capital allocation.",
+      "what_happened": {
+       "strategy": "Returning cash to shareholders following strong sales of diabetes and obesity drugs.",
+       "event": "Announced a $30 billion share buyback program and raised its quarterly dividend by 15% to $1.99 per share.",
+       "why": "Robust financial performance driven by high market demand for its flagship metabolic and diabetes therapies."
+      },
+      "jargon": [
+       {
+        "term": "share buyback",
+        "plain": "A company purchasing its own shares on the open market to reduce the count and boost the value of remaining stock."
+       },
+       {
+        "term": "dividend",
+        "plain": "A regular payment of cash made by a company to its shareholders out of its profits."
+       }
+      ],
+      "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-launches-30b-buyback-185352733.html",
+      "source": "Investing.com",
+      "image": null,
+      "published": "2026-12-07",
+      "related": [
+       "LLY"
+      ],
+      "link_verified": true,
+      "symbol": "LLY",
+      "growth": {
+       "w1": 1.94,
+       "y1": 40.69,
+       "y5": 479.89,
+       "as_of": "2026-12-07"
+      },
+      "facts": {
+       "name": "Eli Lilly and Company",
+       "currency": "USD",
+       "price": 1421.38,
+       "market_cap": 1266082643968,
+       "country": "United States",
+       "industry": "Drug Manufacturers - General",
+       "website": "https://www.lilly.com",
+       "logo": "https://www.google.com/s2/favicons?domain=lilly.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 1.65,
+        "analysts": 29,
+        "target_mean": 1491.92,
+        "upside": 5.0,
+        "breakdown": {
+         "buy": 25,
+         "hold": 4,
+         "sell": 2
+        }
+       },
+       "ratings_ticker": "LLY",
+       "ratings": [
+        {
+         "firm": "Jefferies",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-09",
+         "target": 1700.0
+        },
+        {
+         "firm": "Cantor Fitzgerald",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-02",
+         "target": 1600.0
+        },
+        {
+         "firm": "UBS",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-31",
+         "target": 1625.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Eli Lilly's Retatrutide Beats Zepbound in Head-to-Head Trial",
+      "company": "Eli Lilly and Company",
+      "ticker": "LLY",
+      "country": "United States",
+      "profile": "Eli Lilly and Company is a major American multinational pharmaceutical manufacturer headquartered in Indianapolis, Indiana, specializing in diabetes, oncology, and immunology medications.",
+      "why_it_matters": "Proving superior efficacy against its own market-leading Zepbound reinforces Lilly's dominant pipeline advantage in the multi-billion-dollar obesity market.",
+      "what_happened": {
+       "strategy": "Developing next-generation multi-receptor agonists to outpace existing blockbuster obesity treatments.",
+       "event": "Retatrutide beat Zepbound in a Phase III trial, helping study enrollees lose over a quarter of their body weight.",
+       "why": "The experimental triple-G mechanism activates three different gut hormone receptors simultaneously, driving superior weight loss efficacy."
+      },
+      "jargon": [
+       {
+        "term": "Phase III trial",
+        "plain": "The final, largest round of human testing before a drug can ask regulators for approval."
+       },
+       {
+        "term": "triple-G mechanism",
+        "plain": "A drug design that stimulates three distinct metabolic receptors at the same time to control blood sugar and appetite."
+       }
+      ],
+      "url": "https://finance.yahoo.com/news/lilly-retatrutide-beats-zepbound-head-172738428.html",
+      "source": "Clinical Trials Arena",
+      "image": "https://media.zenfs.com/en/clinical_trials_arena_396/ae856d340abb731011931560b0e5ef77.jpg_up.jpg",
+      "published": "2026-12-07",
+      "related": [
+       "LLY"
+      ],
+      "link_verified": true,
+      "symbol": "LLY",
+      "growth": {
+       "w1": 1.94,
+       "y1": 40.69,
+       "y5": 479.89,
+       "as_of": "2026-12-07"
+      },
+      "facts": {
+       "name": "Eli Lilly and Company",
+       "currency": "USD",
+       "price": 1421.38,
+       "market_cap": 1266082643968,
+       "country": "United States",
+       "industry": "Drug Manufacturers - General",
+       "website": "https://www.lilly.com",
+       "logo": "https://www.google.com/s2/favicons?domain=lilly.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 1.65,
+        "analysts": 29,
+        "target_mean": 1491.92,
+        "upside": 5.0,
+        "breakdown": {
+         "buy": 25,
+         "hold": 4,
+         "sell": 2
+        }
+       },
+       "ratings_ticker": "LLY",
+       "ratings": [
+        {
+         "firm": "Jefferies",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-09",
+         "target": 1700.0
+        },
+        {
+         "firm": "Cantor Fitzgerald",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-02",
+         "target": 1600.0
+        },
+        {
+         "firm": "UBS",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-31",
+         "target": 1625.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Novo Nordisk Wins FDA Approval for 25 Mg Oral Ozempic Pill",
+      "company": "Novo Nordisk A/S",
+      "ticker": "NVO",
+      "country": "Denmark",
+      "profile": "Novo Nordisk A/S is a Danish multinational pharmaceutical company headquartered in Bagsværd, Denmark, globally renowned for its diabetes care products and obesity treatments.",
+      "why_it_matters": "Introducing an oral high-dose pill provides a crucial competitive alternative for patients averse to weekly injections, defending market share against rivals.",
+      "what_happened": {
+       "strategy": "Expanding the delivery formats and dosing flexibility of its flagship metabolic portfolio.",
+       "event": "Received FDA approval for a 25 mg oral Ozempic pill for type 2 diabetes and cardiovascular risk reduction.",
+       "why": "Clinical trial data demonstrated strong efficacy in glycemic control and cardiovascular risk reduction using the higher oral dose."
+      },
+      "jargon": [
+       {
+        "term": "type 2 diabetes",
+        "plain": "A chronic condition where the body resists insulin or doesn't make enough, leading to high blood sugar levels."
+       },
+       {
+        "term": "cardiovascular risk reduction",
+        "plain": "Lowering the likelihood of experiencing dangerous heart attacks, strokes, or related heart issues."
+       }
+      ],
+      "url": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-cpse-novo-b-120838888.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/727bb87a0fc6bc29552922380ee3e9f5.jpg",
+      "published": "2026-12-07",
+      "related": [
+       "NVO",
+       "NVO"
+      ],
+      "link_verified": true,
+      "symbol": "NOVO-B.CO",
+      "growth": {
+       "w1": 0.89,
+       "y1": -8.67,
+       "y5": -22.15,
+       "as_of": "2026-12-07"
+      },
+      "facts": {
+       "name": "Novo Nordisk A/S",
+       "currency": "DKK",
+       "price": 282.75,
+       "market_cap": 1245555195904,
+       "country": "Denmark",
+       "industry": "Drug Manufacturers - General",
+       "website": "https://www.novonordisk.com",
+       "logo": "https://www.google.com/s2/favicons?domain=novonordisk.com&sz=128",
+       "exchange": "Copenhagen",
+       "partial": false,
+       "consensus": {
+        "rating": "Hold",
+        "mean": 3.08,
+        "analysts": 24,
+        "target_mean": 296.37,
+        "upside": 4.8,
+        "breakdown": {
+         "buy": 5,
+         "hold": 14,
+         "sell": 7
+        }
+       },
+       "ratings_ticker": "NVO",
+       "ratings": [
+        {
+         "firm": "BMO Capital",
+         "grade": "Market Perform",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-12",
+         "target": 40.0
+        },
+        {
+         "firm": "Morgan Stanley",
+         "grade": "Underweight",
+         "rating": "sell",
+         "action": "down",
+         "date": "2026-09-11",
+         "target": 40.0
+        },
+        {
+         "firm": "Goldman Sachs",
+         "grade": "Neutral",
+         "rating": "hold",
+         "action": "down",
+         "date": "2026-03-02",
+         "target": 41.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "FDA Feedback Delays AbbVie and Genmab Lymphoma Filing",
       "company": "AbbVie Inc.",
       "ticker": "ABBV",
       "country": "United States",
-      "profile": "AbbVie is a major US-based global biopharmaceutical company specializing in immunology, oncology, and neuroscience.",
-      "why_it_matters": "Regulatory delays on key oncology filings create near-term pipeline uncertainty and can negatively impact investor sentiment for major drug developers.",
+      "profile": "AbbVie Inc. is a major American biopharmaceutical company headquartered in North Chicago, Illinois, focused on developing advanced therapies for immunology, oncology, and neuroscience.",
+      "why_it_matters": "Regulatory speedbumps in key oncology assets introduce short-term uncertainty for investors banking on label expansions to sustain long-term growth.",
       "what_happened": {
-       "strategy": "AbbVie and partner Genmab planned to submit epcoritamab plus R-CHOP for US regulatory approval in newly diagnosed diffuse large B-cell lymphoma.",
-       "event": "AbbVie and Genmab delayed their US filing for epcoritamab while an independent review re-checks previously released topline data following FDA feedback.",
-       "why": "Regulatory scrutiny and guidance from past FDA feedback on the Phase 3 trial prompted an independent data re-check."
+       "strategy": "Advancing frontline combination regimens to expand its footprint in hematology and blood cancer treatments.",
+       "event": "Commissioned an independent review of Phase 3 lymphoma data due to a data discrepancy, delaying the U.S. filing with no new date set.",
+       "why": "The U.S. Food and Drug Administration called for an independent assessment of recent findings before submission."
       },
-      "url": "https://finance.yahoo.com/healthcare/articles/investors-reacting-abbvie-abbv-u-180832932.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/8bb05c0ff7538d04db7665c8b8ba3b25.jpg",
-      "published": "2026-12-05",
+      "jargon": [
+       {
+        "term": "Phase 3 lymphoma data",
+        "plain": "Large-scale patient test results for a fast-growing cancer of the white blood cells."
+       },
+       {
+        "term": "independent assessment",
+        "plain": "A review conducted by outside experts to double-check trial results for accuracy and reliability."
+       }
+      ],
+      "url": "https://finance.yahoo.com/healthcare/articles/abbvie-genmab-plan-upend-frontline-132300333.html",
+      "source": "BioPharma Dive",
+      "image": "https://media.zenfs.com/en/biopharma_dive_768/08f241e17df74fd0de27656ec2b65aac",
+      "published": "2026-12-07",
       "related": [
-       "ABBV",
-       "GMAB"
+       "GMAB",
+       "ABBV"
       ],
       "link_verified": true,
       "symbol": "ABBV",
       "growth": {
-       "w1": -0.8,
-       "y1": 26.6,
-       "y5": 143.63,
-       "as_of": "2026-12-04"
+       "w1": -0.63,
+       "y1": 27.95,
+       "y5": 138.07,
+       "as_of": "2026-12-07"
       },
       "facts": {
        "name": "AbbVie Inc.",
        "currency": "USD",
-       "price": 289.55,
-       "market_cap": 511813255168,
+       "price": 289.31,
+       "market_cap": 511389040640,
        "country": "United States",
        "industry": "Drug Manufacturers - General",
        "website": "https://www.abbvie.com",
@@ -1600,7 +1878,7 @@
         "mean": 1.7,
         "analysts": 27,
         "target_mean": 317.15,
-        "upside": 9.5,
+        "upside": 9.6,
         "breakdown": {
          "buy": 24,
          "hold": 5,
@@ -1637,290 +1915,90 @@
       }
      },
      {
-      "headline": "FDA Launches mRNA Standards Review Ahead of Moderna's Melanoma Filing",
-      "company": "Moderna, Inc.",
-      "ticker": "MRNA",
+      "headline": "J&J Launches Monarch Robotic Surgery Platform for Urology in US",
+      "company": "Johnson & Johnson",
+      "ticker": "JNJ",
       "country": "United States",
-      "profile": "Moderna is a leading US-based biotechnology company pioneering messenger RNA therapeutics and vaccines.",
-      "why_it_matters": "A regulatory review of core mRNA standards introduces potential approval risks and valuation pressure for biotechnology firms reliant on this delivery platform.",
+      "profile": "Johnson & Johnson is an American multinational healthcare giant headquartered in New Brunswick, New Jersey, operating across innovative pharmaceuticals and medical technology devices.",
+      "why_it_matters": "Successful commercial rollouts of advanced robotic platforms are vital for medtech giants seeking to drive recurring revenue through hospital procedural equipment and disposables.",
       "what_happened": {
-       "strategy": "Moderna and Merck prepared to file their individualized melanoma vaccine, intismeran, with regulatory authorities.",
-       "event": "The FDA launched a review of mRNA safety and quality standards, starting with COVID-19 vaccines, just weeks before the planned melanoma vaccine filing.",
-       "why": "Increased regulatory scrutiny on novel mRNA platform technologies ahead of major new product submissions."
+       "strategy": "Expanding its surgical robotics footprint into specialized urological procedures to capture hospital market share.",
+       "event": "Selected Memorial Hermann Texas Medical Center as the first U.S. site for its OTTAVA robotic system and launched the Monarch platform for urology.",
+       "why": "Physicians performed the first commercial cases using the platform designed to improve kidney stone and urological interventions."
       },
-      "url": "https://finance.yahoo.com/healthcare/articles/warning-moderna-trump-fda-launches-133530836.html",
-      "source": "TIKR",
-      "image": "https://media.zenfs.com/en/tikr_258/42bdacc6887f7c96c0ffb77ae7bace19",
-      "published": "2026-12-06",
-      "related": [
-       "MRNA",
-       "MRK",
-       "PFE"
-      ],
-      "link_verified": true,
-      "symbol": "MRNA",
-      "growth": {
-       "w1": 10.8,
-       "y1": 893.88,
-       "y5": -17.4,
-       "as_of": "2026-12-04"
-      },
-      "facts": {
-       "name": "Moderna, Inc.",
-       "currency": "USD",
-       "price": 253.34,
-       "market_cap": 102506676224,
-       "country": "United States",
-       "industry": "Biotechnology",
-       "website": "https://www.modernatx.com",
-       "logo": "https://www.google.com/s2/favicons?domain=modernatx.com&sz=128",
-       "exchange": "NasdaqGS",
-       "partial": false,
-       "consensus": {
-        "rating": "Hold",
-        "mean": 3.0,
-        "analysts": 19,
-        "target_mean": 166.37,
-        "upside": -34.3,
-        "breakdown": {
-         "buy": 4,
-         "hold": 15,
-         "sell": 4
-        }
+      "jargon": [
+       {
+        "term": "robotic surgery platform",
+        "plain": "An advanced computer-assisted machine operated by surgeons to perform operations with extreme precision through tiny cuts."
        },
-       "ratings_ticker": "MRNA",
-       "ratings": [
-        {
-         "firm": "Goldman Sachs",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-11-09",
-         "target": 195.0
-        },
-        {
-         "firm": "Piper Sandler",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "reit",
-         "date": "2026-11-09",
-         "target": 305.0
-        },
-        {
-         "firm": "William Blair",
-         "grade": "Market Perform",
-         "rating": "hold",
-         "action": "down",
-         "date": "2026-10-27",
-         "target": null
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Roche Wins FDA Approval for Gazyva in Systemic Lupus Erythematosus",
-      "company": "Roche Holding AG",
-      "ticker": "ROG.SW",
-      "country": "Switzerland",
-      "profile": "Roche is a large Swiss multinational healthcare company operating globally in pharmaceuticals and diagnostics.",
-      "why_it_matters": "Label expansions for established therapies into major autoimmune diseases like lupus drive significant revenue growth and reinforce franchises.",
-      "what_happened": {
-       "strategy": "Roche sought to expand the label for its B cell-targeting therapy Gazyva into immunological indications based on Phase III clinical data.",
-       "event": "The U.S. FDA approved Gazyva for moderate-to-severe systemic lupus erythematosus in adults, offering a twice-yearly treatment regimen.",
-       "why": "Positive Phase III clinical data demonstrated superior disease control and steroid reduction compared to standard therapy."
-      },
-      "url": "https://finance.yahoo.com/healthcare/articles/roche-holding-swx-rop-wins-131702791.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/4c09a0b7a306ce9ede97cc2061506a7b.jpg",
-      "published": "2026-12-05",
+       {
+        "term": "urology",
+        "plain": "The medical specialty focused on the urinary tract and male reproductive organs."
+       }
+      ],
+      "url": "https://finance.yahoo.com/healthcare/articles/j-j-launches-monarch-robotic-101934438.html",
+      "source": "MedTech Dive",
+      "image": "https://media.zenfs.com/en/medtech_dive_335/f3568300921310bcfd0ce37a6bc8d3d6",
+      "published": "2026-12-07",
       "related": [
-       "ROP.SW",
-       "ROP"
+       "JNJ"
       ],
       "link_verified": true,
-      "symbol": "ROP.SW",
+      "symbol": "JNJ",
       "growth": {
-       "w1": 1.34,
-       "y1": 32.05,
-       "y5": 13.04,
-       "as_of": "2026-12-04"
+       "w1": -1.3,
+       "y1": 32.44,
+       "y5": 63.71,
+       "as_of": "2026-12-07"
       },
       "facts": {
-       "name": "Roche Holding AG",
-       "currency": "CHF",
-       "price": 409.5,
-       "market_cap": 326275629056,
-       "country": "Switzerland",
-       "industry": "Drug Manufacturers - General",
-       "website": "https://www.roche.com",
-       "logo": "https://www.google.com/s2/favicons?domain=roche.com&sz=128",
-       "exchange": "Swiss",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 2.32,
-        "analysts": 21,
-        "target_mean": 402.32,
-        "upside": -1.8,
-        "breakdown": {
-         "buy": 10,
-         "hold": 11,
-         "sell": 1
-        }
-       },
-       "ratings_ticker": "ROP.SW",
-       "ratings": []
-      }
-     },
-     {
-      "headline": "Dr. Reddy’s Receives FDA Approval for Denosumab Biosimilars",
-      "company": "Dr. Reddy's Laboratories Ltd.",
-      "ticker": "RDY",
-      "country": "India",
-      "profile": "Dr. Reddy's Laboratories is a prominent Indian multinational pharmaceutical company specializing in generic and biosimilar medicines.",
-      "why_it_matters": "Biosimilar approvals increase competitive pressure on legacy biologic drugs and provide lower-cost alternatives that impact pricing dynamics in healthcare.",
-      "what_happened": {
-       "strategy": "Dr. Reddy's pursued regulatory clearance for its denosumab biosimilar candidates to capture market share from originator bone health biologics.",
-       "event": "The U.S. FDA approved SYBDENSI (denosumab-bcfi) and FIDONCY (denosumab-bcfi) as biosimilars.",
-       "why": "Successful completion of regulatory submissions to commercialize lower-cost biosimilar alternatives for patients."
-      },
-      "url": "https://finance.yahoo.com/healthcare/articles/dr-reddy-receives-u-fda-071700248.html",
-      "source": "Business Wire",
-      "image": "https://media.zenfs.com/en/business-wire.com/99e06f2c11c6542a36574052682359a4.jpg_up.jpg",
-      "published": "2026-12-05",
-      "related": [
-       "RDY",
-       "ALVO",
-       "RDY",
-       "500124"
-      ],
-      "link_verified": true,
-      "symbol": "RDY",
-      "growth": {
-       "w1": 0.93,
-       "y1": 7.92,
-       "y5": 26.07,
-       "as_of": "2026-12-04"
-      },
-      "facts": {
-       "name": "Dr. Reddy's Laboratories Limited",
+       "name": "Johnson & Johnson",
        "currency": "USD",
-       "price": 15.26,
-       "market_cap": 12721822720,
-       "country": "India",
-       "industry": "Drug Manufacturers - Specialty & Generic",
-       "website": "https://www.drreddys.com",
-       "logo": "https://www.google.com/s2/favicons?domain=drreddys.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": null,
-        "mean": null,
-        "analysts": 5,
-        "target_mean": 14.9,
-        "upside": -2.4,
-        "breakdown": {
-         "buy": 3,
-         "hold": 1,
-         "sell": 1
-        }
-       },
-       "ratings_ticker": "RDY",
-       "ratings": [
-        {
-         "firm": "Citigroup",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "up",
-         "date": "2026-09-29",
-         "target": 1450.0
-        },
-        {
-         "firm": "HSBC",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "up",
-         "date": "2025-06-05",
-         "target": 16.9
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Pfizer Wins FDA Acceptance for LITFULO Vitiligo Supplemental Filing",
-      "company": "Pfizer Inc.",
-      "ticker": "PFE",
-      "country": "United States",
-      "profile": "Pfizer is a leading US-based global biopharmaceutical enterprise engaged in the discovery and delivery of innovative medicines and vaccines.",
-      "why_it_matters": "Supplemental regulatory acceptances pave the way for label extensions that can revitalize sales growth for specialty pharmaceutical products.",
-      "what_happened": {
-       "strategy": "Pfizer aimed to broaden the commercial indications for its approved dermatology treatment LITFULO into new patient populations.",
-       "event": "The FDA accepted Pfizer's supplemental LITFULO filing for nonsegmental vitiligo in the United States.",
-       "why": "Submission of clinical data packages supporting the expansion of LITFULO's approved indications."
-      },
-      "url": "https://finance.yahoo.com/healthcare/articles/pfizer-pfe-wins-fda-acceptance-111702796.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/a865c39793ea528c9880a9220e62ff90.jpg",
-      "published": "2026-12-05",
-      "related": [
-       "PFE"
-      ],
-      "link_verified": true,
-      "symbol": "PFE",
-      "growth": {
-       "w1": 1.19,
-       "y1": 12.3,
-       "y5": -46.82,
-       "as_of": "2026-12-04"
-      },
-      "facts": {
-       "name": "Pfizer Inc.",
-       "currency": "USD",
-       "price": 28.86,
-       "market_cap": 164497784832,
+       "price": 267.44,
+       "market_cap": 643811049472,
        "country": "United States",
        "industry": "Drug Manufacturers - General",
-       "website": "https://www.pfizer.com",
-       "logo": "https://www.google.com/s2/favicons?domain=pfizer.com&sz=128",
+       "website": "https://www.jnj.com",
+       "logo": "https://www.google.com/s2/favicons?domain=jnj.com&sz=128",
        "exchange": "NYSE",
        "partial": false,
        "consensus": {
         "rating": "Buy",
-        "mean": 2.46,
-        "analysts": 26,
-        "target_mean": 30.26,
-        "upside": 4.8,
+        "mean": 2.0,
+        "analysts": 22,
+        "target_mean": 279.94,
+        "upside": 4.7,
         "breakdown": {
-         "buy": 10,
-         "hold": 16,
+         "buy": 16,
+         "hold": 5,
          "sell": 2
         }
        },
-       "ratings_ticker": "PFE",
+       "ratings_ticker": "JNJ",
        "ratings": [
         {
-         "firm": "Freedom Broker",
-         "grade": "Buy",
+         "firm": "Wells Fargo",
+         "grade": "Overweight",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-07",
-         "target": 34.0
+         "date": "2026-10-16",
+         "target": 287.0
         },
         {
-         "firm": "Guggenheim",
-         "grade": "Buy",
+         "firm": "Morgan Stanley",
+         "grade": "Overweight",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-05",
-         "target": 33.0
+         "date": "2026-10-15",
+         "target": 292.0
         },
         {
-         "firm": "UBS",
-         "grade": "Neutral",
-         "rating": "hold",
+         "firm": "Leerink Partners",
+         "grade": "Outperform",
+         "rating": "buy",
          "action": "main",
-         "date": "2026-11-04",
-         "target": 30.0
+         "date": "2026-10-14",
+         "target": 272.0
         }
        ]
       }
@@ -3758,7 +3836,7 @@
    "gemini-3.8-flash": "no answer within 150s"
   },
   "ok_calls": {
-   "gemini-3.5-flash-lite": 12
+   "gemini-3.5-flash-lite": 2
   },
   "last_429": {},
   "probe": null,
@@ -3787,6 +3865,5 @@
    "gemini-3.8-flash-tts",
    "gemini-3.8-flash-lite-tts"
   ]
- },
- "catchup_at": "2026-12-07T15:03:35Z"
+ }
 }

@@ -97,8 +97,14 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Shopify soared as Meta expanded its AI agent to Europe.",
+    "links": [
+     {
+      "title": "Shopify Soars 9% as Meta Takes Muse AI Agent to Europe in Push for “Personal Superintelligence”",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-soars-9-meta-takes-154801267.html",
+      "publisher": "TIKR"
+     }
+    ]
    }
   },
   {
@@ -163,17 +169,12 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "US and Taiwan investigations into illegal AI server shipments to China are worsening Nvidia's regulatory challenges and impacting tech markets.",
+    "line": "Nvidia shares plunged following reports of a secret China deal and board scrutiny.",
     "links": [
      {
-      "title": "Taiwan Works With the US to Probe AI Servers Bound for China. Who’s Exposed",
-      "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-works-us-probe-ai-124858038.html",
-      "publisher": "24/7 Wall St."
-     },
-     {
-      "title": "The Morning Risk Report: China Hawks Leverage Nvidia Crisis to Test Trump’s Truce",
-      "url": "https://finance.yahoo.com/m/4a276b25-9d0a-3f81-823d-d9ebbe2c9ebb/the-morning-risk-report%3A.html",
-      "publisher": "The Wall Street Journal"
+      "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-plunge-secret-china-190209269.html",
+      "publisher": "decrypt"
      }
     ]
    }
@@ -240,12 +241,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Mexico was temporarily spared from new US Section 301 tariffs, potentially giving its export market a competitive boost.",
+    "line": "Walmart expanded its Mexico AI store rollout by adding four Texas clubs, while Mexico was spared from new Section 301 tariffs.",
     "links": [
      {
       "title": "Mexico Was Spared From New Section 301 Tariffs—For Now. Does That Give it a Leg Up on the Competition?",
       "url": "https://finance.yahoo.com/economy/policy/articles/mexico-spared-section-301-tariffs-130000906.html",
       "publisher": "Sourcing Journal"
+     },
+     {
+      "title": "Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands",
+      "url": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html",
+      "publisher": "Simply Wall St."
      }
     ]
    }
@@ -378,8 +384,19 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Kioxia stocks rose on a buyback and U.S. listing plan, and CORE Biomedicine announced FDA clearance for its IND application.",
+    "links": [
+     {
+      "title": "Kioxia Stocks Rise 4.07% on 2.2 Trillion Yen Buyback and U.S. Listing Plan",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/kioxia-stocks-rise-4-07-190009271.html",
+      "publisher": "GuruFocus.com"
+     },
+     {
+      "title": "CORE Biomedicine Japan Announces FDA Clearance of Investigational New Drug Application for CORE-1201, a Novel PPARγ Inverse Agonist for Urothelial Carcinoma",
+      "url": "https://finance.yahoo.com/healthcare/articles/core-biomedicine-japan-announces-fda-140500560.html",
+      "publisher": "PR Newswire"
+     }
+    ]
    }
   },
   {
@@ -445,17 +462,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Taiwan stocks slid as Taiwan and the US probe suspected illegal AI server shipments to China, deepening Nvidia's market troubles.",
+    "line": "TSMC stocks fell sharply following a review of Nvidia's Taiwan shipments, dragging down broader semiconductor markets.",
     "links": [
      {
-      "title": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-slide-nvidia-reviews-062338674.html",
-      "publisher": "Investing.com"
+      "title": "TSMC Stocks Fall 5.22% as Nvidia's Taiwan Shipment Review Hits Taipei",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-5-22-174809760.html",
+      "publisher": "GuruFocus.com"
      },
      {
-      "title": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-troubles-deepen-055505851.html",
-      "publisher": "Benzinga"
+      "title": "TSMC Falls 4% on Nvidia’s Taiwan Shipment Review: Strategist Says Taiwan Is “In the Firing Line”",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-falls-4-nvidia-taiwan-151949339.html",
+      "publisher": "TIKR"
      }
     ]
    }
@@ -588,14 +605,8 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Walmart stock continues to gain as the US retail giant reshapes its India business ahead of PhonePe’s planned $15 billion IPO.",
-    "links": [
-     {
-      "title": "Walmart Is Up 12% in 2026 and Reshaping India Ahead of PhonePe’s $15 Billion IPO",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-12-2026-reshaping-india-172026947.html",
-      "publisher": "TIKR"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -661,19 +672,8 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Saudi Arabia reduced January crude prices for Asia amid recovering supply, while regional tanker attacks caused global oil prices to edge up.",
-    "links": [
-     {
-      "title": "Canada Commodities: Oil Prices Edge up as Several Tankers Attacked, Saudi Skyscraper, Power Plant Hit",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/canada-commodities-oil-prices-edge-145403060.html",
-      "publisher": "MT Newswires"
-     },
-     {
-      "title": "Saudi Arabia cuts January oil prices for Asia as supply recovery weighs",
-      "url": "https://finance.yahoo.com/energy/articles/saudi-arabia-cuts-january-oil-095431480.html",
-      "publisher": "Investing.com"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -763,7 +763,7 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "Wall Street futures fell sharply and Treasury yields slipped as investors prepared for the upcoming Federal Reserve interest rate decision.",
+   "line": "Wall Street futures fell sharply as Tesla and Nvidia declined ahead of the Federal Reserve rate decision and treasury yields slipped.",
    "links": [
     {
      "title": "Wall Street Futures Fall Sharply as Tesla and Nvidia Decline Ahead of Federal Reserve Rate Decision: Dow Jones, S&P, Nasdaq",
@@ -790,15 +790,15 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-06T05:18:17Z",
- "week_updated_at": "2026-12-07T15:10:25Z",
- "generated_at": "2026-12-07T15:10:25Z",
+ "week_updated_at": "2026-12-07T19:19:39Z",
+ "generated_at": "2026-12-07T19:19:39Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.6-flash": 1
+   "gemini-3.5-flash-lite": 1
   },
   "errors": {
    "gemini-3.8-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-   "gemini-3.7-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   "gemini-3.7-flash": "no answer within 150s"
   }
  },
  "raw": {
