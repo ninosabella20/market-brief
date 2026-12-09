@@ -4,8 +4,7 @@
   "census": {
    "key": "set",
    "2026-11": "exports 204 '' | imports 204 ''",
-   "2026-10": "exports 204 '' | imports 204 ''",
-   "2026-09": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"1847530728674\",\"2026-09\"], [\"0003\",\"EUROPEAN UNION\",\"344184157103\",\"2026-09\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"41980632'",
+   "2026-10": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"2074689660709\",\"2026-10\"], [\"0003\",\"EUROPEAN UNION\",\"387961066801\",\"2026-10\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"47482156'",
    "rows": "249 export rows / 249 names"
   },
   "tic": {
@@ -39,12 +38,12 @@
   {
    "code": "eu",
    "name": "European Union",
-   "score": 88.7,
+   "score": 88.6,
    "numbers": {
-    "us_exports_b": 344.2,
-    "us_imports_b": 419.8,
-    "trade_b": 764.0,
-    "balance_b": -75.6,
+    "us_exports_b": 388.0,
+    "us_imports_b": 474.8,
+    "trade_b": 862.8,
+    "balance_b": -86.9,
     "treasuries_b": 1629.7,
     "gdp_b": 21243.0
    },
@@ -97,12 +96,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Shopify shares jumped 9% as Meta expanded its Muse AI agent into Europe, driving commercial AI adoption.",
+    "line": "Europe pulls the kill switch on Chinese imports as investments in AI and nuclear reactor construction grow.",
     "links": [
      {
-      "title": "Shopify Soars 9% as Meta Takes Muse AI Agent to Europe in Push for “Personal Superintelligence”",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-soars-9-meta-takes-154801267.html",
-      "publisher": "TIKR"
+      "title": "Europe Nuclear Reactor Construction Market Forecast to Grow from $22.0 Billion (2025) to $41.0 Billion by 2035, Profiling EDF, Framatome, Rolls-Royce SMR, Westinghouse & 5 Other Key Players",
+      "url": "https://finance.yahoo.com/energy/articles/europe-nuclear-reactor-construction-market-182000206.html",
+      "publisher": "GlobeNewswire"
+     },
+     {
+      "title": "Europe Is Pulling the Kill Switch on Chinese Imports",
+      "url": "https://finance.yahoo.com/economy/policy/articles/europe-pulling-kill-switch-chinese-162312332.html",
+      "publisher": "Moby"
      }
     ]
    }
@@ -110,12 +114,12 @@
   {
    "code": "cn",
    "name": "China",
-   "score": 59.8,
+   "score": 60.0,
    "numbers": {
-    "us_exports_b": 83.5,
-    "us_imports_b": 215.0,
-    "trade_b": 298.5,
-    "balance_b": -131.5,
+    "us_exports_b": 95.7,
+    "us_imports_b": 247.8,
+    "trade_b": 343.5,
+    "balance_b": -152.1,
     "treasuries_b": 563.9,
     "gdp_b": 19498.0
    },
@@ -169,16 +173,11 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "China reported a record $1.16 trillion trade surplus driven by strong exports, increasing trade tensions with global partners.",
+    "line": "US House considers a defense bill featuring new chip restrictions targeting China.",
     "links": [
      {
-      "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners",
-      "url": "https://finance.yahoo.com/economy/policy/articles/china-set-notch-record-trade-025238447.html",
-      "publisher": "CNN Business"
-     },
-     {
-      "title": "China's trade surplus hits record $1.16 trillion as exports stay strong",
-      "url": "https://finance.yahoo.com/economy/articles/chinas-november-exports-grow-30-024420691.html",
+      "title": "US House set to consider defense bill with new China chip restrictions",
+      "url": "https://finance.yahoo.com/news/us-house-set-consider-defense-032538327.html",
       "publisher": "Reuters"
      }
     ]
@@ -189,10 +188,10 @@
    "name": "Mexico",
    "score": 53.9,
    "numbers": {
-    "us_exports_b": 297.6,
-    "us_imports_b": 481.6,
-    "trade_b": 779.2,
-    "balance_b": -184.0,
+    "us_exports_b": 334.2,
+    "us_imports_b": 548.6,
+    "trade_b": 882.9,
+    "balance_b": -214.4,
     "treasuries_b": null,
     "gdp_b": 1833.0
    },
@@ -246,12 +245,12 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Mexico was temporarily spared from new Section 301 tariffs, maintaining its competitive trade position for regional manufacturing.",
+    "line": "Volvo Group opened a $700 million plant in Monterrey, Mexico.",
     "links": [
      {
-      "title": "Mexico Was Spared From New Section 301 Tariffs—For Now. Does That Give it a Leg Up on the Competition?",
-      "url": "https://finance.yahoo.com/economy/policy/articles/mexico-spared-section-301-tariffs-130000906.html",
-      "publisher": "Sourcing Journal"
+      "title": "Volvo Group opens $700m plant in Monterrey, Mexico",
+      "url": "https://finance.yahoo.com/news/volvo-group-opens-700m-plant-182739942.html",
+      "publisher": "Just Auto"
      }
     ]
    }
@@ -259,12 +258,12 @@
   {
    "code": "ca",
    "name": "Canada",
-   "score": 50.4,
+   "score": 50.0,
    "numbers": {
-    "us_exports_b": 264.0,
-    "us_imports_b": 304.6,
-    "trade_b": 568.6,
-    "balance_b": -40.5,
+    "us_exports_b": 294.2,
+    "us_imports_b": 339.6,
+    "trade_b": 633.8,
+    "balance_b": -45.4,
     "treasuries_b": 467.7,
     "gdp_b": 2320.0
    },
@@ -317,12 +316,12 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "The U.S. Lumber Coalition urged the federal government not to concede to Canadian demands regarding softwood lumber trade.",
+    "line": "The US dollar edged down against the Canadian loonie as Treasury yields fell.",
     "links": [
      {
-      "title": "U.S. Lumber Coalition: The United States Must Not Concede to Canada's Undue Demands on Softwood Lumber",
-      "url": "https://finance.yahoo.com/economy/policy/articles/u-lumber-coalition-united-states-202300320.html",
-      "publisher": "PR Newswire"
+      "title": "US Dollar Edges Down Against Canada's Loonie as Treasury Yields Fall",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-edges-down-against-182024571.html",
+      "publisher": "MT Newswires"
      }
     ]
    }
@@ -330,12 +329,12 @@
   {
    "code": "jp",
    "name": "Japan",
-   "score": 44.5,
+   "score": 44.4,
    "numbers": {
-    "us_exports_b": 74.9,
-    "us_imports_b": 108.7,
-    "trade_b": 183.6,
-    "balance_b": -33.8,
+    "us_exports_b": 84.9,
+    "us_imports_b": 122.0,
+    "trade_b": 206.9,
+    "balance_b": -37.0,
     "treasuries_b": 1063.1,
     "gdp_b": 4435.0
    },
@@ -390,17 +389,12 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Japan's third-quarter GDP contraction widened upon revision, driven by weak consumer spending and sluggish export performance.",
+    "line": "Korean AX companies secured business talks and MoUs across Vietnam, Thailand, and Japan.",
     "links": [
      {
-      "title": "Japan's Q3 GDP contraction widens on weak exports, inventories",
-      "url": "https://finance.yahoo.com/economy/articles/japan-revises-q3-gdp-down-000007190.html",
-      "publisher": "Reuters"
-     },
-     {
-      "title": "Japan Q3 GDP revised lower as weak spending, exports weigh",
-      "url": "https://finance.yahoo.com/economy/articles/japan-q3-gdp-revised-lower-003709050.html",
-      "publisher": "Investing.com"
+      "title": "Korean AX Companies Secure US$40.55 Million in Business Talks and 59 MoUs Across Vietnam, Thailand and Japan",
+      "url": "https://finance.yahoo.com/technology/ai/articles/korean-ax-companies-secure-us-065000339.html",
+      "publisher": "Business Wire"
      }
     ]
    }
@@ -408,12 +402,12 @@
   {
    "code": "tw",
    "name": "Taiwan",
-   "score": 42.6,
+   "score": 42.8,
    "numbers": {
-    "us_exports_b": 44.2,
-    "us_imports_b": 215.3,
-    "trade_b": 259.5,
-    "balance_b": -171.1,
+    "us_exports_b": 50.4,
+    "us_imports_b": 248.4,
+    "trade_b": 298.9,
+    "balance_b": -198.0,
     "treasuries_b": 290.9,
     "gdp_b": 860.0
    },
@@ -468,12 +462,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "TSMC announced a massive $265 billion investment plan and broke ground on its fifth semiconductor fab in Arizona.",
+    "line": "Citi sees 77% upside in TSMC after its Arizona milestone, despite broader market drops following Nvidia's shipment review.",
     "links": [
      {
-      "title": "TSMC announces $265B investment plan, breaks ground on fifth Arizona fab",
-      "url": "https://finance.yahoo.com/technology/articles/tsmc-announces-265b-investment-plan-210847799.html",
-      "publisher": "Construction Dive"
+      "title": "Citi sees 77% upside in TSMC after Arizona milestone",
+      "url": "https://finance.yahoo.com/technology/articles/citi-sees-77-upside-tsmc-190503644.html",
+      "publisher": "TheStreet"
+     },
+     {
+      "title": "TSMC Stocks Fall 4.91% as Nvidia's Taiwan Shipment Review Sinks the Taiex 5.07%",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-4-91-184553424.html",
+      "publisher": "GuruFocus.com"
      }
     ]
    }
@@ -481,12 +480,12 @@
   {
    "code": "gb",
    "name": "United Kingdom",
-   "score": 35.1,
+   "score": 35.0,
    "numbers": {
-    "us_exports_b": 84.4,
-    "us_imports_b": 49.8,
-    "trade_b": 134.1,
-    "balance_b": 34.6,
+    "us_exports_b": 94.4,
+    "us_imports_b": 55.9,
+    "trade_b": 150.3,
+    "balance_b": 38.5,
     "treasuries_b": 985.8,
     "gdp_b": 4003.0
    },
@@ -539,17 +538,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "The Bank of England is considering a December rate hike amid building market pressures.",
+    "line": "The Bank of England let the US dollar stablecoin USDC settle UK securities tests as part of a market tokenisation roadmap.",
     "links": [
      {
-      "title": "UBS sees Bank of England raising rates in December as market pressure builds",
-      "url": "https://finance.yahoo.com/economy/policy/articles/ubs-sees-bank-england-raising-113314988.html",
-      "publisher": "Reuters"
+      "title": "Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/why-bank-england-let-us-201505261.html",
+      "publisher": "BeInCrypto"
      },
      {
-      "title": "Bank of England's Breeden says a December rate hike is 'in play' but not assured",
-      "url": "https://finance.yahoo.com/economy/policy/articles/bank-englands-breeden-says-december-132712663.html",
-      "publisher": "Reuters"
+      "title": "Bank of England and FCA set out 18-initiative roadmap to tokenise UK markets",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bank-england-fca-set-18-081514755.html",
+      "publisher": "Cryptonews"
      }
     ]
    }
@@ -559,10 +558,10 @@
    "name": "India",
    "score": 24.9,
    "numbers": {
-    "us_exports_b": 39.3,
-    "us_imports_b": 76.9,
-    "trade_b": 116.1,
-    "balance_b": -37.6,
+    "us_exports_b": 44.2,
+    "us_imports_b": 86.8,
+    "trade_b": 131.0,
+    "balance_b": -42.6,
     "treasuries_b": 228.2,
     "gdp_b": 3956.0
    },
@@ -617,12 +616,12 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "U.S.-based IonQ partnered with India's C-DAC to expand quantum computing deployment in the country.",
+    "line": "Liberty Fusion and Pranos Fusion signed an MoU to advance U.S.-India fusion energy cooperation.",
     "links": [
      {
-      "title": "IonQ's C-DAC Deal Opens Quantum Computing Opportunities in India",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ionqs-c-dac-deal-opens-123100522.html",
-      "publisher": "Zacks"
+      "title": "Liberty Fusion and Pranos Fusion Sign MoU to Advance U.S.-India Fusion Energy Cooperation",
+      "url": "https://finance.yahoo.com/energy/articles/liberty-fusion-pranos-fusion-sign-150000658.html",
+      "publisher": "PR Newswire"
      }
     ]
    }
@@ -632,10 +631,10 @@
    "name": "Saudi Arabia",
    "score": 24.2,
    "numbers": {
-    "us_exports_b": 12.5,
-    "us_imports_b": 7.2,
-    "trade_b": 19.7,
-    "balance_b": 5.2,
+    "us_exports_b": 14.0,
+    "us_imports_b": 8.1,
+    "trade_b": 22.1,
+    "balance_b": 5.9,
     "treasuries_b": 135.9,
     "gdp_b": 1277.0
    },
@@ -690,12 +689,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Saudi Arabia reduced January crude oil official selling prices for Asia as supply recovery weighs on global markets.",
+    "line": "Westinghouse's board approved an AP1000 indicative offer for Saudi Arabia, while Manchester United stock surged on takeover reports.",
     "links": [
      {
-      "title": "Saudi Arabia cuts January oil prices for Asia as supply recovery weighs",
-      "url": "https://finance.yahoo.com/energy/articles/saudi-arabia-cuts-january-oil-095431480.html",
-      "publisher": "Investing.com"
+      "title": "Manchester United Stock Surges as Saudi Takeover Interest Puts $10 Billion Valuation in Play",
+      "url": "https://finance.yahoo.com/m/0869a2cd-8bb2-3a42-89f9-e477583c02e7/manchester-united-stock.html",
+      "publisher": "Barrons.com"
+     },
+     {
+      "title": "Westinghouse Board of Directors Approves AP1000® Indicative Offer for Saudi Arabia",
+      "url": "https://finance.yahoo.com/energy/articles/westinghouse-board-directors-approves-ap1000-153200115.html",
+      "publisher": "Business Wire"
      }
     ]
    }
@@ -706,9 +710,9 @@
    "score": 19.4,
    "numbers": {
     "us_exports_b": 0.5,
-    "us_imports_b": 2.4,
-    "trade_b": 2.9,
-    "balance_b": -2.0,
+    "us_imports_b": 2.8,
+    "trade_b": 3.3,
+    "balance_b": -2.3,
     "treasuries_b": null,
     "gdp_b": 2561.0
    },
@@ -762,12 +766,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "The CIA Director stated Vladimir Putin currently resists Ukraine peace efforts, contrasting with hopes expressed by the incoming administration.",
+    "line": "Russia readies a law change to keep Nabiullina at the central bank, while Russia-China trade hits a record $272bn.",
     "links": [
      {
-      "title": "CIA Director Says Putin Doesn’t Want Peace in Ukraine for Now, Despite Trump Hopes",
-      "url": "https://finance.yahoo.com/m/6cee24eb-2aee-33b6-860e-16b863fe9703/cia-director-says-putin.html",
-      "publisher": "The Wall Street Journal"
+      "title": "Russia readies law change to keep Nabiullina at central bank beyond 2027",
+      "url": "https://finance.yahoo.com/economy/policy/articles/russia-readies-law-change-keep-190617335.html",
+      "publisher": "IntelliNews"
+     },
+     {
+      "title": "Russia-China trade hits record $272bn in January-November, beating 2024 full-year high",
+      "url": "https://finance.yahoo.com/economy/policy/articles/russia-china-trade-hits-record-132120329.html",
+      "publisher": "IntelliNews"
      }
     ]
    }
@@ -793,18 +802,23 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "The NCUA submitted its final GENIUS Act stablecoin regulation to the White House for review.",
+   "line": "The Federal Reserve meets for its final interest rate decision of 2026 amid political pressure and market focus on the upcoming dot plot.",
    "links": [
     {
-     "title": "NCUA sends final GENIUS Act stablecoin rule to White House for review",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/ncua-sends-final-genius-act-221922132.html",
-     "publisher": "Cryptonews"
+     "title": "Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot plot in focus",
+     "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html",
+     "publisher": "Yahoo Finance"
+    },
+    {
+     "title": "Trump Scolds US Federal Reserve on Eve of Expected Rate Hike",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-scolds-us-federal-eve-010950979.html",
+     "publisher": "Bloomberg"
     }
    ]
   }
  },
  "data_as_of": {
-  "trade": "Jan-Sep 2026",
+  "trade": "Jan-Oct 2026",
   "treasuries": "2026-09",
   "gdp": "World Bank 2025 (Taiwan approx.)"
  },
@@ -815,60 +829,59 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-06T05:18:17Z",
- "week_updated_at": "2026-12-08T05:13:03Z",
- "generated_at": "2026-12-08T05:13:03Z",
+ "week_updated_at": "2026-12-09T05:11:03Z",
+ "generated_at": "2026-12-09T05:11:03Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.6-flash": 1
+   "gemini-3.5-flash-lite": 1
   },
   "errors": {
-   "gemini-3.8-flash": "429 quota=GenerateRequestsPerDayPerProjectPerModel-FreeTier limit=20 retry=10128s msg=You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https:",
-   "gemini-3.7-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   "gemini-3.8-flash": "no answer within 150s"
   }
  },
  "raw": {
   "trade": {
-   "as_of": "Jan-Sep 2026",
+   "as_of": "Jan-Oct 2026",
    "values": {
     "cn": {
-     "exports": 83516774979.0,
-     "imports": 215008592978.0
+     "exports": 95729866699.0,
+     "imports": 247790812322.0
     },
     "ca": {
-     "exports": 264039032991.0,
-     "imports": 304564918147.0
+     "exports": 294188674108.0,
+     "imports": 339610650410.0
     },
     "mx": {
-     "exports": 297567268136.0,
-     "imports": 481586248393.0
+     "exports": 334222964305.0,
+     "imports": 548630223619.0
     },
     "eu": {
-     "exports": 344184157103.0,
-     "imports": 419806320158.0
+     "exports": 387961066801.0,
+     "imports": 474821562677.0
     },
     "jp": {
-     "exports": 74902499049.0,
-     "imports": 108702924816.0
+     "exports": 84931918557.0,
+     "imports": 121967587214.0
     },
     "tw": {
-     "exports": 44211452672.0,
-     "imports": 215331976377.0
+     "exports": 50420298990.0,
+     "imports": 248435881429.0
     },
     "gb": {
-     "exports": 84375394244.0,
-     "imports": 49769823240.0
+     "exports": 94430538341.0,
+     "imports": 55908678672.0
     },
     "in": {
-     "exports": 39259323232.0,
-     "imports": 76883878625.0
+     "exports": 44242405754.0,
+     "imports": 86798689403.0
     },
     "sa": {
-     "exports": 12458670594.0,
-     "imports": 7234437118.0
+     "exports": 13969675390.0,
+     "imports": 8106513159.0
     },
     "ru": {
-     "exports": 450734237.0,
-     "imports": 2411693555.0
+     "exports": 504620026.0,
+     "imports": 2771590197.0
     }
    }
   },
