@@ -96,17 +96,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Europe pulls the kill switch on Chinese imports as investments in AI and nuclear reactor construction grow.",
+    "line": "The European Central Bank is expected to hike rates, while the EU readies a counter to Chinese imports and remote-hiring platforms bridge U.S.-European skills gaps.",
     "links": [
      {
-      "title": "Europe Nuclear Reactor Construction Market Forecast to Grow from $22.0 Billion (2025) to $41.0 Billion by 2035, Profiling EDF, Framatome, Rolls-Royce SMR, Westinghouse & 5 Other Key Players",
-      "url": "https://finance.yahoo.com/energy/articles/europe-nuclear-reactor-construction-market-182000206.html",
-      "publisher": "GlobeNewswire"
+      "title": "Europe Readies ‘Kill Switch’ to Counter Chinese Imports",
+      "url": "https://finance.yahoo.com/m/6cd77a36-e1f8-3895-808a-4966e612fc47/europe-readies-%E2%80%98kill-switch%E2%80%99.html",
+      "publisher": "The Wall Street Journal"
      },
      {
-      "title": "Europe Is Pulling the Kill Switch on Chinese Imports",
-      "url": "https://finance.yahoo.com/economy/policy/articles/europe-pulling-kill-switch-chinese-162312332.html",
-      "publisher": "Moby"
+      "title": "ECB to hike rates on December 17 and again next quarter, economists say",
+      "url": "https://finance.yahoo.com/economy/policy/articles/ecb-hike-rates-december-17-144653662.html",
+      "publisher": "Reuters"
      }
     ]
    }
@@ -173,12 +173,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "US House considers a defense bill featuring new chip restrictions targeting China.",
+    "line": "Nvidia faced export review scrutiny and potential fines related to Taiwan chip deliveries, while managing ongoing China-related market allegations and trade compliance.",
     "links": [
      {
-      "title": "US House set to consider defense bill with new China chip restrictions",
-      "url": "https://finance.yahoo.com/news/us-house-set-consider-defense-032538327.html",
-      "publisher": "Reuters"
+      "title": "Nvidia Stock Rises. Megaspeed Distances Itself From China Chip Allegations",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rises-megaspeed-distances-180445510.html",
+      "publisher": "GuruFocus.com"
+     },
+     {
+      "title": "Nvidia's Secret China Deal Promised to Keep Key Technology Out of America: CBS",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-secret-china-deal-promised-173007577.html",
+      "publisher": "Benzinga"
      }
     ]
    }
@@ -245,12 +250,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Volvo Group opened a $700 million plant in Monterrey, Mexico.",
+    "line": "Mexico's central bank warned of rising financial-market stress and trade uncertainty as headline inflation accelerated further in November.",
     "links": [
      {
-      "title": "Volvo Group opens $700m plant in Monterrey, Mexico",
-      "url": "https://finance.yahoo.com/news/volvo-group-opens-700m-plant-182739942.html",
-      "publisher": "Just Auto"
+      "title": "Mexico central bank warns of trade uncertainty, rising financial-market stress",
+      "url": "https://finance.yahoo.com/economy/policy/articles/mexico-central-bank-warns-trade-193943284.html",
+      "publisher": "Reuters"
+     },
+     {
+      "title": "Mexico's headline inflation accelerates again in November, risks persist",
+      "url": "https://finance.yahoo.com/economy/policy/articles/mexicos-headline-inflation-accelerates-again-144616757.html",
+      "publisher": "Reuters"
      }
     ]
    }
@@ -316,12 +326,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "The US dollar edged down against the Canadian loonie as Treasury yields fell.",
+    "line": "Canadian major banks increased their prime rates following the Bank of Canada's rate hike pause, while the government invested in critical minerals.",
     "links": [
      {
-      "title": "US Dollar Edges Down Against Canada's Loonie as Treasury Yields Fall",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-edges-down-against-182024571.html",
-      "publisher": "MT Newswires"
+      "title": "Laurentian Bank of Canada increases its prime rate",
+      "url": "https://finance.yahoo.com/news/laurentian-bank-canada-increases-prime-203200124.html",
+      "publisher": "CNW Group"
+     },
+     {
+      "title": "Bank of Canada rate hike seen as start of pause as economists expect no further in",
+      "url": "https://finance.yahoo.com/economy/policy/articles/bank-canada-rate-hike-seen-195410151.html",
+      "publisher": "Investing.com"
      }
     ]
    }
@@ -389,12 +404,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Korean AX companies secured business talks and MoUs across Vietnam, Thailand, and Japan.",
+    "line": "The US dollar firmed and jumped against the yen after the Federal Reserve's hawkish rate hike, while Japan's wholesale inflation accelerated.",
     "links": [
      {
-      "title": "Korean AX Companies Secure US$40.55 Million in Business Talks and 59 MoUs Across Vietnam, Thailand and Japan",
-      "url": "https://finance.yahoo.com/technology/ai/articles/korean-ax-companies-secure-us-065000339.html",
-      "publisher": "Business Wire"
+      "title": "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-firms-feds-hawkish-hike-030124354.html",
+      "publisher": "Reuters"
+     },
+     {
+      "title": "US dollar jumps against yen after Fed delivers hawkish rate hike",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-21-month-peak-fed-052642363.html",
+      "publisher": "Reuters"
      }
     ]
    }
@@ -462,17 +482,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Citi sees 77% upside in TSMC after its Arizona milestone, despite broader market drops following Nvidia's shipment review.",
+    "line": "Nvidia filed a delayed 10-Q warning of potential material fines over Taiwan export compliance, while TSMC achieved Arizona milestones.",
     "links": [
+     {
+      "title": "Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-000157919.html",
+      "publisher": "Stocktwits"
+     },
      {
       "title": "Citi sees 77% upside in TSMC after Arizona milestone",
       "url": "https://finance.yahoo.com/technology/articles/citi-sees-77-upside-tsmc-190503644.html",
       "publisher": "TheStreet"
-     },
-     {
-      "title": "TSMC Stocks Fall 4.91% as Nvidia's Taiwan Shipment Review Sinks the Taiex 5.07%",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-4-91-184553424.html",
-      "publisher": "GuruFocus.com"
      }
     ]
    }
@@ -538,7 +558,7 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "The Bank of England let the US dollar stablecoin USDC settle UK securities tests as part of a market tokenisation roadmap.",
+    "line": "The Bank of England let US dollar stablecoin USDC settle UK securities tests as part of a broader roadmap to tokenize markets.",
     "links": [
      {
       "title": "Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests",
@@ -616,14 +636,8 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Liberty Fusion and Pranos Fusion signed an MoU to advance U.S.-India fusion energy cooperation.",
-    "links": [
-     {
-      "title": "Liberty Fusion and Pranos Fusion Sign MoU to Advance U.S.-India Fusion Energy Cooperation",
-      "url": "https://finance.yahoo.com/energy/articles/liberty-fusion-pranos-fusion-sign-150000658.html",
-      "publisher": "PR Newswire"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -689,17 +703,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Westinghouse's board approved an AP1000 indicative offer for Saudi Arabia, while Manchester United stock surged on takeover reports.",
+    "line": "Manchester United shares surged following takeover interest and reports of Saudi money valuing the club at $10 billion.",
     "links": [
+     {
+      "title": "Manchester United stock jumps on report of Saudi takeover interest",
+      "url": "https://finance.yahoo.com/markets/stocks/article/manchester-united-stock-jumps-on-report-of-saudi-takeover-interest-200531151.html",
+      "publisher": "Yahoo Finance"
+     },
      {
       "title": "Manchester United Stock Surges as Saudi Takeover Interest Puts $10 Billion Valuation in Play",
       "url": "https://finance.yahoo.com/m/0869a2cd-8bb2-3a42-89f9-e477583c02e7/manchester-united-stock.html",
       "publisher": "Barrons.com"
-     },
-     {
-      "title": "Westinghouse Board of Directors Approves AP1000® Indicative Offer for Saudi Arabia",
-      "url": "https://finance.yahoo.com/energy/articles/westinghouse-board-directors-approves-ap1000-153200115.html",
-      "publisher": "Business Wire"
      }
     ]
    }
@@ -766,19 +780,8 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Russia readies a law change to keep Nabiullina at the central bank, while Russia-China trade hits a record $272bn.",
-    "links": [
-     {
-      "title": "Russia readies law change to keep Nabiullina at central bank beyond 2027",
-      "url": "https://finance.yahoo.com/economy/policy/articles/russia-readies-law-change-keep-190617335.html",
-      "publisher": "IntelliNews"
-     },
-     {
-      "title": "Russia-China trade hits record $272bn in January-November, beating 2024 full-year high",
-      "url": "https://finance.yahoo.com/economy/policy/articles/russia-china-trade-hits-record-132120329.html",
-      "publisher": "IntelliNews"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   }
  ],
@@ -802,17 +805,17 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "The Federal Reserve meets for its final interest rate decision of 2026 amid political pressure and market focus on the upcoming dot plot.",
+   "line": "The Federal Reserve raised interest rates by 25 basis points with more hikes expected in 2027, while Treasury yields fell and flashed recession warnings amid tariff impacts.",
    "links": [
     {
-     "title": "Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot plot in focus",
-     "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html",
+     "title": "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email",
+     "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html",
      "publisher": "Yahoo Finance"
     },
     {
-     "title": "Trump Scolds US Federal Reserve on Eve of Expected Rate Hike",
-     "url": "https://finance.yahoo.com/economy/policy/articles/trump-scolds-us-federal-eve-010950979.html",
-     "publisher": "Bloomberg"
+     "title": "Treasury Yield Curve Flashes Recession Warning",
+     "url": "https://finance.yahoo.com/m/4ec55b78-e342-3e0e-82e7-dcd225a0cc8d/treasury-yield-curve-flashes.html",
+     "publisher": "The Wall Street Journal"
     }
    ]
   }
@@ -829,8 +832,8 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-06T05:18:17Z",
- "week_updated_at": "2026-12-09T05:11:03Z",
- "generated_at": "2026-12-09T05:11:03Z",
+ "week_updated_at": "2026-12-10T05:28:46Z",
+ "generated_at": "2026-12-10T05:28:46Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.5-flash-lite": 1
