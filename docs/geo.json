@@ -96,19 +96,8 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "The European Central Bank is expected to hike rates, while the EU readies a counter to Chinese imports and remote-hiring platforms bridge U.S.-European skills gaps.",
-    "links": [
-     {
-      "title": "Europe Readies ‘Kill Switch’ to Counter Chinese Imports",
-      "url": "https://finance.yahoo.com/m/6cd77a36-e1f8-3895-808a-4966e612fc47/europe-readies-%E2%80%98kill-switch%E2%80%99.html",
-      "publisher": "The Wall Street Journal"
-     },
-     {
-      "title": "ECB to hike rates on December 17 and again next quarter, economists say",
-      "url": "https://finance.yahoo.com/economy/policy/articles/ecb-hike-rates-december-17-144653662.html",
-      "publisher": "Reuters"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -173,17 +162,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Nvidia faced export review scrutiny and potential fines related to Taiwan chip deliveries, while managing ongoing China-related market allegations and trade compliance.",
+    "line": "Nvidia shares dropped under fresh scrutiny over AI chip smuggling to China, prompting plans to rent rather than sell its systems.",
     "links": [
      {
-      "title": "Nvidia Stock Rises. Megaspeed Distances Itself From China Chip Allegations",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rises-megaspeed-distances-180445510.html",
-      "publisher": "GuruFocus.com"
+      "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-fall-jensen-huang-210722958.html",
+      "publisher": "decrypt"
      },
      {
-      "title": "Nvidia's Secret China Deal Promised to Keep Key Technology Out of America: CBS",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-secret-china-deal-promised-173007577.html",
-      "publisher": "Benzinga"
+      "title": "Jensen Huang Says Nvidia Plans to Rent Rather Than Sell AI Systems to Combat China Smuggling",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-nvidia-plans-203435228.html",
+      "publisher": "Benzinga Prediction Markets"
      }
     ]
    }
@@ -250,19 +239,8 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Mexico's central bank warned of rising financial-market stress and trade uncertainty as headline inflation accelerated further in November.",
-    "links": [
-     {
-      "title": "Mexico central bank warns of trade uncertainty, rising financial-market stress",
-      "url": "https://finance.yahoo.com/economy/policy/articles/mexico-central-bank-warns-trade-193943284.html",
-      "publisher": "Reuters"
-     },
-     {
-      "title": "Mexico's headline inflation accelerates again in November, risks persist",
-      "url": "https://finance.yahoo.com/economy/policy/articles/mexicos-headline-inflation-accelerates-again-144616757.html",
-      "publisher": "Reuters"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -326,16 +304,11 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Canadian major banks increased their prime rates following the Bank of Canada's rate hike pause, while the government invested in critical minerals.",
+    "line": "Costco surpassed earnings expectations as robust U.S. sales strength offset slowing growth in Canada.",
     "links": [
      {
-      "title": "Laurentian Bank of Canada increases its prime rate",
-      "url": "https://finance.yahoo.com/news/laurentian-bank-canada-increases-prime-203200124.html",
-      "publisher": "CNW Group"
-     },
-     {
-      "title": "Bank of Canada rate hike seen as start of pause as economists expect no further in",
-      "url": "https://finance.yahoo.com/economy/policy/articles/bank-canada-rate-hike-seen-195410151.html",
+      "title": "Costco earnings top estimates as U.S. sales strength offsets slower Canada growth",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/costco-earnings-top-estimates-u-215632089.html",
       "publisher": "Investing.com"
      }
     ]
@@ -404,17 +377,12 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "The US dollar firmed and jumped against the yen after the Federal Reserve's hawkish rate hike, while Japan's wholesale inflation accelerated.",
+    "line": "The U.S. dollar eyed its seventh straight weekly gain as Asian currencies weakened, pushing the Japanese yen near a four-month low.",
     "links": [
      {
-      "title": "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-firms-feds-hawkish-hike-030124354.html",
-      "publisher": "Reuters"
-     },
-     {
-      "title": "US dollar jumps against yen after Fed delivers hawkish rate hike",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-21-month-peak-fed-052642363.html",
-      "publisher": "Reuters"
+      "title": "Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/asian-currencies-slide-dollar-eyes-042125371.html",
+      "publisher": "Investing.com"
      }
     ]
    }
@@ -482,17 +450,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Nvidia filed a delayed 10-Q warning of potential material fines over Taiwan export compliance, while TSMC achieved Arizona milestones.",
+    "line": "Nvidia spearheaded a massive Wall Street sell-off that erased $1.9 trillion amid mounting fears surrounding AI chip funding.",
     "links": [
      {
-      "title": "Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-000157919.html",
-      "publisher": "Stocktwits"
+      "title": "Asia stocks tumble as AI funding fears hammer chipmakers",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html",
+      "publisher": "Investing.com"
      },
      {
-      "title": "Citi sees 77% upside in TSMC after Arizona milestone",
-      "url": "https://finance.yahoo.com/technology/articles/citi-sees-77-upside-tsmc-190503644.html",
-      "publisher": "TheStreet"
+      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+      "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+      "publisher": "Yahoo Finance"
      }
     ]
    }
@@ -558,19 +526,8 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "The Bank of England let US dollar stablecoin USDC settle UK securities tests as part of a broader roadmap to tokenize markets.",
-    "links": [
-     {
-      "title": "Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/why-bank-england-let-us-201505261.html",
-      "publisher": "BeInCrypto"
-     },
-     {
-      "title": "Bank of England and FCA set out 18-initiative roadmap to tokenise UK markets",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bank-england-fca-set-18-081514755.html",
-      "publisher": "Cryptonews"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -703,19 +660,8 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Manchester United shares surged following takeover interest and reports of Saudi money valuing the club at $10 billion.",
-    "links": [
-     {
-      "title": "Manchester United stock jumps on report of Saudi takeover interest",
-      "url": "https://finance.yahoo.com/markets/stocks/article/manchester-united-stock-jumps-on-report-of-saudi-takeover-interest-200531151.html",
-      "publisher": "Yahoo Finance"
-     },
-     {
-      "title": "Manchester United Stock Surges as Saudi Takeover Interest Puts $10 Billion Valuation in Play",
-      "url": "https://finance.yahoo.com/m/0869a2cd-8bb2-3a42-89f9-e477583c02e7/manchester-united-stock.html",
-      "publisher": "Barrons.com"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -805,16 +751,16 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "The Federal Reserve raised interest rates by 25 basis points with more hikes expected in 2027, while Treasury yields fell and flashed recession warnings amid tariff impacts.",
+   "line": "The Federal Reserve raised interest rates again and projected further rate hikes, flattening the Treasury yield curve.",
    "links": [
     {
-     "title": "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email",
-     "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html",
-     "publisher": "Yahoo Finance"
+     "title": "The Fed Raised Rates Again. Here’s How JEPI, SCHD and Treasury Bills Stack Up for Income Now",
+     "url": "https://finance.yahoo.com/markets/options/articles/fed-raised-rates-again-jepi-213340954.html",
+     "publisher": "24/7 Wall St."
     },
     {
-     "title": "Treasury Yield Curve Flashes Recession Warning",
-     "url": "https://finance.yahoo.com/m/4ec55b78-e342-3e0e-82e7-dcd225a0cc8d/treasury-yield-curve-flashes.html",
+     "title": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike",
+     "url": "https://finance.yahoo.com/economy/policy/articles/treasury-eurozone-bond-yields-move-091800790.html",
      "publisher": "The Wall Street Journal"
     }
    ]
@@ -832,15 +778,13 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-06T05:18:17Z",
- "week_updated_at": "2026-12-10T05:28:46Z",
- "generated_at": "2026-12-10T05:28:46Z",
+ "week_updated_at": "2026-12-11T05:25:06Z",
+ "generated_at": "2026-12-11T05:25:06Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.5-flash-lite": 1
+   "gemini-3.8-flash": 1
   },
-  "errors": {
-   "gemini-3.8-flash": "no answer within 150s"
-  }
+  "errors": {}
  },
  "raw": {
   "trade": {
