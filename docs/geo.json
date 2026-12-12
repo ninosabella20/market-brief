@@ -96,8 +96,14 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Three U.S.-listed drug developers secured positive regulatory opinions in Europe.",
+    "links": [
+     {
+      "title": "Three U.S.-Listed Drug Developers Win Positive Opinions in Europe on the Same Friday",
+      "url": "https://finance.yahoo.com/healthcare/articles/three-u-listed-drug-developers-181300414.html",
+      "publisher": "CNW Group"
+     }
+    ]
    }
   },
   {
@@ -162,17 +168,12 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Nvidia shares dropped under fresh scrutiny over AI chip smuggling to China, prompting plans to rent rather than sell its systems.",
+    "line": "Trump announced the U.S. and China will extend their trade truce, though Beijing has not committed to the agreement ahead of Xi's Florida visit.",
     "links": [
      {
-      "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-fall-jensen-huang-210722958.html",
-      "publisher": "decrypt"
-     },
-     {
-      "title": "Jensen Huang Says Nvidia Plans to Rent Rather Than Sell AI Systems to Combat China Smuggling",
-      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-nvidia-plans-203435228.html",
-      "publisher": "Benzinga Prediction Markets"
+      "title": "Trump Says America And China Will Extend Their Trade Truce. Xi Is Heading To Florida, But Beijing Isn't Making The Same Promise.",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-america-china-extend-210434708.html",
+      "publisher": "International Business Times"
      }
     ]
    }
@@ -239,8 +240,14 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "U.S.-Mexico bilateral trade surged 33% to reach a record $103.7 billion in October.",
+    "links": [
+     {
+      "title": "US-Mexico trade surges 33% to record $103.7B in October",
+      "url": "https://finance.yahoo.com/economy/policy/articles/us-mexico-trade-surges-33-154519456.html",
+      "publisher": "FreightWaves"
+     }
+    ]
    }
   },
   {
@@ -304,14 +311,8 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Costco surpassed earnings expectations as robust U.S. sales strength offset slowing growth in Canada.",
-    "links": [
-     {
-      "title": "Costco earnings top estimates as U.S. sales strength offsets slower Canada growth",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/costco-earnings-top-estimates-u-215632089.html",
-      "publisher": "Investing.com"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -377,12 +378,12 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "The U.S. dollar eyed its seventh straight weekly gain as Asian currencies weakened, pushing the Japanese yen near a four-month low.",
+    "line": "Altria and Japan Tobacco are reportedly planning a joint takeover bid for Imperial Brands.",
     "links": [
      {
-      "title": "Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/asian-currencies-slide-dollar-eyes-042125371.html",
-      "publisher": "Investing.com"
+      "title": "Market Chatter: Altria, Japan Tobacco Said to Plan Joint Takeover Bid for Imperial Brands",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-altria-japan-tobacco-111316394.html",
+      "publisher": "MT Newswires"
      }
     ]
    }
@@ -450,17 +451,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Nvidia spearheaded a massive Wall Street sell-off that erased $1.9 trillion amid mounting fears surrounding AI chip funding.",
+    "line": "Nvidia stock plunged 5%, shedding $175 billion in market value, while TSMC fell despite a 63.5% jump in November revenue.",
     "links": [
      {
-      "title": "Asia stocks tumble as AI funding fears hammer chipmakers",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html",
-      "publisher": "Investing.com"
+      "title": "TSMC Stocks Fall 5.03% Even as November Revenue Jumps 63.5% From Last Year",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-5-03-173223926.html",
+      "publisher": "GuruFocus.com"
      },
      {
-      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-      "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
-      "publisher": "Yahoo Finance"
+      "title": "Nvidia Stock Plunges 5% as $175 Billion in Market Value Vanishes",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-plunges-5-175-164057460.html",
+      "publisher": "GuruFocus.com"
      }
     ]
    }
@@ -751,17 +752,17 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "The Federal Reserve raised interest rates again and projected further rate hikes, flattening the Treasury yield curve.",
+   "line": "Stocks slumped following Federal Reserve actions that drew blame from Trump, while Treasury yields bounced back during an attempted market recovery.",
    "links": [
     {
-     "title": "The Fed Raised Rates Again. Here’s How JEPI, SCHD and Treasury Bills Stack Up for Income Now",
-     "url": "https://finance.yahoo.com/markets/options/articles/fed-raised-rates-again-jepi-213340954.html",
-     "publisher": "24/7 Wall St."
+     "title": "Treasury Yields Bounce Back Up as Stocks Recover",
+     "url": "https://finance.yahoo.com/m/6bed68f8-eae3-314c-bd86-b143fd0493f4/treasury-yields-bounce-back.html",
+     "publisher": "The Wall Street Journal"
     },
     {
-     "title": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike",
-     "url": "https://finance.yahoo.com/economy/policy/articles/treasury-eurozone-bond-yields-move-091800790.html",
-     "publisher": "The Wall Street Journal"
+     "title": "Trump blames the Federal Reserve for stocks slumping. Is he right?",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-blames-federal-stocks-slumping-181728474.html",
+     "publisher": "CBS News"
     }
    ]
   }
@@ -778,8 +779,8 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-06T05:18:17Z",
- "week_updated_at": "2026-12-11T05:25:06Z",
- "generated_at": "2026-12-11T05:25:06Z",
+ "week_updated_at": "2026-12-12T05:20:25Z",
+ "generated_at": "2026-12-12T05:20:25Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.8-flash": 1
