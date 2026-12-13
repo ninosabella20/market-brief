@@ -96,12 +96,12 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Three U.S.-listed drug developers secured positive regulatory opinions in Europe.",
+    "line": "Tesla neared a significant European breakthrough as the EU prepared for a crucial vote on its Full Self-Driving technology.",
     "links": [
      {
-      "title": "Three U.S.-Listed Drug Developers Win Positive Opinions in Europe on the Same Friday",
-      "url": "https://finance.yahoo.com/healthcare/articles/three-u-listed-drug-developers-181300414.html",
-      "publisher": "CNW Group"
+      "title": "Elon Musk’s Tesla Nears Major Europe Breakthrough as EU Prepares Crucial FSD Vote Next Week: German Transport Minister Reportedly Expects Decision in Coming Days",
+      "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-tesla-nears-major-033004600.html",
+      "publisher": "Benzinga"
      }
     ]
    }
@@ -168,8 +168,13 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Trump announced the U.S. and China will extend their trade truce, though Beijing has not committed to the agreement ahead of Xi's Florida visit.",
+    "line": "Trump announced an extension of the US-China trade truce, while Nvidia implemented changes to restrict China's access to its AI chips.",
     "links": [
+     {
+      "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips",
+      "url": "https://finance.yahoo.com/m/f06a4ddf-2c7a-3ad3-89b8-ab424fe29aa0/nvidia-makes-changes-to-block.html",
+      "publisher": "Investor's Business Daily"
+     },
      {
       "title": "Trump Says America And China Will Extend Their Trade Truce. Xi Is Heading To Florida, But Beijing Isn't Making The Same Promise.",
       "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-america-china-extend-210434708.html",
@@ -240,8 +245,13 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "U.S.-Mexico bilateral trade surged 33% to reach a record $103.7 billion in October.",
+    "line": "The US labeled Mexico's manufacturing practices actionable under trade law, even as bilateral trade surged 33% to a record $103.7 billion.",
     "links": [
+     {
+      "title": "US calls Mexico's manufacturing practices unreasonable and actionable under trade practices act",
+      "url": "https://finance.yahoo.com/economy/policy/articles/us-calls-mexicos-manufacturing-practices-053321408.html",
+      "publisher": "Reuters"
+     },
      {
       "title": "US-Mexico trade surges 33% to record $103.7B in October",
       "url": "https://finance.yahoo.com/economy/policy/articles/us-mexico-trade-surges-33-154519456.html",
@@ -311,8 +321,19 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "US energy technology firm Baker Hughes secured a major contract to supply four compression trains for LNG Canada's Phase 2 project.",
+    "links": [
+     {
+      "title": "Is LNG Canada Phase 2 Order Altering The Investment Case For Baker Hughes (BKR)?",
+      "url": "https://finance.yahoo.com/energy/articles/lng-canada-phase-2-order-130754258.html",
+      "publisher": "Simply Wall St."
+     },
+     {
+      "title": "Baker Hughes (BKR) Secures LNG Canada Phase 2 Order With Four Compression Trains",
+      "url": "https://finance.yahoo.com/energy/articles/baker-hughes-bkr-secures-lng-110940575.html",
+      "publisher": "Simply Wall St."
+     }
+    ]
    }
   },
   {
@@ -378,7 +399,7 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Altria and Japan Tobacco are reportedly planning a joint takeover bid for Imperial Brands.",
+    "line": "US tobacco giant Altria and Japan Tobacco are reportedly planning a joint takeover bid for Imperial Brands.",
     "links": [
      {
       "title": "Market Chatter: Altria, Japan Tobacco Said to Plan Joint Takeover Bid for Imperial Brands",
@@ -451,17 +472,17 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Nvidia stock plunged 5%, shedding $175 billion in market value, while TSMC fell despite a 63.5% jump in November revenue.",
+    "line": "Turmoil surrounding Nvidia's missed quarterly filing deadline dragged down US AI chip stocks, contributing to a 19% monthly drop for AMD.",
     "links": [
      {
-      "title": "TSMC Stocks Fall 5.03% Even as November Revenue Jumps 63.5% From Last Year",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-5-03-173223926.html",
-      "publisher": "GuruFocus.com"
+      "title": "AMD Is Down 19% in a Month as NVIDIA’s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/amd-down-19-month-nvidia-200904667.html",
+      "publisher": "24/7 Wall St."
      },
      {
-      "title": "Nvidia Stock Plunges 5% as $175 Billion in Market Value Vanishes",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-plunges-5-175-164057460.html",
-      "publisher": "GuruFocus.com"
+      "title": "Nvidia Missed Its Quarterly Report Deadline. Prof G Markets Calls Its Late Filing a Red Flag",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-missed-quarterly-report-deadline-182117880.html",
+      "publisher": "TIKR"
      }
     ]
    }
@@ -527,8 +548,14 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "The Bank of England allowed US dollar-backed stablecoin USDC to settle UK securities transactions in market sandbox tests.",
+    "links": [
+     {
+      "title": "Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/why-bank-england-let-us-201505261.html",
+      "publisher": "BeInCrypto"
+     }
+    ]
    }
   },
   {
@@ -594,8 +621,14 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "US quantum export restrictions jeopardized an $8.4 million order from India for American computing firm Rigetti.",
+    "links": [
+     {
+      "title": "US Quantum Export Curbs. Rigetti Has a Big Problem: Its $8.4 Million Order From India",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-quantum-export-curbs-rigetti-152703714.html",
+      "publisher": "TIKR"
+     }
+    ]
    }
   },
   {
@@ -661,8 +694,14 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Donald Trump moved to delay a proposed nuclear deal with Saudi Arabia until the kingdom normalizes relations with Israel.",
+    "links": [
+     {
+      "title": "Trump to Hold Up Saudi Nuclear Deal Over Israel Normalization",
+      "url": "https://finance.yahoo.com/m/1d403742-daca-3f44-9ded-78bea0f50bff/trump-to-hold-up-saudi.html",
+      "publisher": "The Wall Street Journal"
+     }
+    ]
    }
   },
   {
@@ -727,8 +766,14 @@
    },
    "profile_as_of": "2026-12-06T05:18:17Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Donald Trump announced a Russian Christmas ceasefire in Ukraine following a phone call with Russian President Vladimir Putin.",
+    "links": [
+     {
+      "title": "Trump Announces Ukraine Ceasefire Over Russia’s Christmas After Putin Call",
+      "url": "https://finance.yahoo.com/m/58785c94-8f27-3243-83e5-6d0bdae532ed/trump-announces-ukraine.html",
+      "publisher": "The Wall Street Journal"
+     }
+    ]
    }
   }
  ],
@@ -752,17 +797,17 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "Stocks slumped following Federal Reserve actions that drew blame from Trump, while Treasury yields bounced back during an attempted market recovery.",
+   "line": "Fed rate hike signals crushed the stock market and pushed Treasury yields higher, prompting criticism from Donald Trump over equities slumping.",
    "links": [
     {
-     "title": "Treasury Yields Bounce Back Up as Stocks Recover",
-     "url": "https://finance.yahoo.com/m/6bed68f8-eae3-314c-bd86-b143fd0493f4/treasury-yields-bounce-back.html",
-     "publisher": "The Wall Street Journal"
+     "title": "“We Haven’t Done Enough”: Fed’s Lisa Cook Wants More Rate Hikes",
+     "url": "https://finance.yahoo.com/economy/policy/articles/haven-t-done-enough-fed-131830621.html",
+     "publisher": "24/7 Wall St."
     },
     {
-     "title": "Trump blames the Federal Reserve for stocks slumping. Is he right?",
-     "url": "https://finance.yahoo.com/economy/policy/articles/trump-blames-federal-stocks-slumping-181728474.html",
-     "publisher": "CBS News"
+     "title": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/federal-just-crushed-stock-market-182001424.html",
+     "publisher": "Motley Fool"
     }
    ]
   }
@@ -779,8 +824,8 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-06T05:18:17Z",
- "week_updated_at": "2026-12-12T05:20:25Z",
- "generated_at": "2026-12-12T05:20:25Z",
+ "week_updated_at": "2026-12-13T05:17:18Z",
+ "generated_at": "2026-12-13T05:17:18Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.8-flash": 1
