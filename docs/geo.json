@@ -97,14 +97,8 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Tesla neared a major European breakthrough as the EU prepared for a crucial vote on approving its Full Self-Driving technology.",
-    "links": [
-     {
-      "title": "Elon Musk’s Tesla Nears Major Europe Breakthrough as EU Prepares Crucial FSD Vote Next Week: German Transport Minister Reportedly Expects Decision in Coming Days",
-      "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-tesla-nears-major-033004600.html",
-      "publisher": "Benzinga"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -170,19 +164,8 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "China pressured General Motors and other US automakers amid trade tensions, while new tests aimed to keep Nvidia AI chips out of China.",
-    "links": [
-     {
-      "title": "China presses GM, other US carmakers over trade tensions",
-      "url": "https://finance.yahoo.com/economy/policy/articles/china-presses-gm-other-us-043615765.html",
-      "publisher": "IntelliNews"
-     },
-     {
-      "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
-      "url": "https://finance.yahoo.com/m/83cf675d-2950-3c5a-ba38-04c9658349d8/the-one-millisecond-test.html",
-      "publisher": "The Wall Street Journal"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -247,7 +230,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "The US trade office deemed Mexico's manufacturing practices actionable over structural excess capacity, creating significant risks for automakers GM and Ford.",
+    "line": "The US trade office warned that Mexico built structural excess capacity, presenting risks for automakers, as bilateral trade talks continued.",
     "links": [
      {
       "title": "Trump’s Trade Office Finds Mexico Built “Structural Excess Capacity.” That’s a Big Risk for GM and Ford",
@@ -458,14 +441,8 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "US semiconductor stocks including Nvidia, AMD, and Broadcom faced key risks as the US moved to close three China AI chip export loopholes.",
-    "links": [
-     {
-      "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvda-amd-avgo-stocks-focus-083050434.html",
-      "publisher": "Stocktwits"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -597,8 +574,19 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "The US and India signed an interim trade deal targeting $500 billion in trade by 2030 and opening access for key sectors.",
+    "links": [
+     {
+      "title": "Trump signs trade deal with India, targets $500 billion trade by 2030",
+      "url": "https://finance.yahoo.com/news/india-us-likely-sign-trade-160610772.html",
+      "publisher": "Reuters"
+     },
+     {
+      "title": "India and US Sign Interim Trade Deal That Could Open Up Access for Apparel, Textiles and Footwear",
+      "url": "https://finance.yahoo.com/economy/policy/articles/india-us-sign-interim-trade-000628873.html",
+      "publisher": "Sourcing Journal"
+     }
+    ]
    }
   },
   {
@@ -664,14 +652,8 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "President Trump announced plans to hold up a Saudi nuclear agreement over the issue of normalizing relations with Israel.",
-    "links": [
-     {
-      "title": "Trump to Hold Up Saudi Nuclear Deal Over Israel Normalization",
-      "url": "https://finance.yahoo.com/m/1d403742-daca-3f44-9ded-78bea0f50bff/trump-to-hold-up-saudi.html",
-      "publisher": "The Wall Street Journal"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -737,19 +719,8 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Trump announced a Christmas ceasefire in Ukraine after speaking with Putin, as the IEA reduced its 2027 global oil surplus forecast.",
-    "links": [
-     {
-      "title": "Trump Announces Ukraine Ceasefire Over Russia’s Christmas After Putin Call",
-      "url": "https://finance.yahoo.com/m/58785c94-8f27-3243-83e5-6d0bdae532ed/trump-announces-ukraine.html",
-      "publisher": "The Wall Street Journal"
-     },
-     {
-      "title": "IEA cuts forecast for world oil surplus in 2027 amid Ukraine, Iran conflicts",
-      "url": "https://finance.yahoo.com/energy/articles/iea-cuts-forecast-world-oil-143006742.html",
-      "publisher": "Investing.com"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   }
  ],
@@ -773,17 +744,17 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "Treasury yields bounced back up as US stocks recovered following pressure from the Federal Reserve.",
+   "line": "The U.S. and Vietnam signed a major trade deal including Boeing planes and tariff removals, while the Treasury yield spread narrowed.",
    "links": [
     {
-     "title": "Treasury Yields Bounce Back Up as Stocks Recover",
-     "url": "https://finance.yahoo.com/m/6bed68f8-eae3-314c-bd86-b143fd0493f4/treasury-yields-bounce-back.html",
+     "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
+     "url": "https://finance.yahoo.com/economy/policy/articles/u-two-10-yield-spread-095000016.html",
      "publisher": "The Wall Street Journal"
     },
     {
-     "title": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/federal-just-crushed-stock-market-182001424.html",
-     "publisher": "Motley Fool"
+     "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-us-vietnam-sign-204526018.html",
+     "publisher": "Associated Press"
     }
    ]
   }
@@ -800,13 +771,15 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-14T05:25:03Z",
- "week_updated_at": "2026-12-14T05:25:03Z",
- "generated_at": "2026-12-14T05:25:03Z",
+ "week_updated_at": "2026-12-15T05:12:52Z",
+ "generated_at": "2026-12-15T05:12:52Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.8-flash": 4
+   "gemini-3.5-flash-lite": 1
   },
-  "errors": {}
+  "errors": {
+   "gemini-3.8-flash": "no answer within 150s"
+  }
  },
  "raw": {
   "trade": {
