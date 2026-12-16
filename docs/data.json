@@ -1,8 +1,6 @@
 {
  "generated_at": "2026-12-16T05:01:18Z",
- "notices": [
-  "Stories not refreshed for: Information Technology (showing previous stories where available)."
- ],
+ "notices": [],
  "model": "gemini-3.5-flash-lite",
  "market": {
   "rows": [
@@ -191,440 +189,382 @@
   }
  },
  "stories": {
-  "updated_at": "2026-12-16T05:16:15Z",
+  "updated_at": "2026-12-16T15:20:14Z",
   "sectors": {
    "XLK": {
     "name": "Information Technology",
-    "updated_at": "2026-12-15T05:06:21Z",
+    "updated_at": "2026-12-16T15:20:10Z",
     "items": [
      {
-      "headline": "Apple Indefinitely Delays AI Smartwatch Listening Features",
-      "company": "Apple Inc.",
-      "ticker": "AAPL",
+      "headline": "Micron Secures $8.5 Billion Deal to Supply Apple with Modem Memory",
+      "company": "Micron Technology, Inc.",
+      "ticker": "MU",
       "country": "United States",
-      "profile": "Apple is a massive multinational technology company known for designing and manufacturing consumer electronics, software, and services, headquartered in the United States.",
-      "why_it_matters": "This delay highlights the growing regulatory and consumer pushback against intrusive consumer-facing artificial intelligence applications, forcing hardware giants to balance feature expansion with strict privacy safeguards.",
+      "profile": "Micron Technology is a leading American semiconductor company specializing in memory and data storage products.",
+      "why_it_matters": "The deal provides Micron with long-term, high-margin revenue beyond volatile commodity memory cycles and validates Apple's shift toward proprietary modem hardware.",
       "what_happened": {
-       "strategy": "Apple sought to integrate advanced generative artificial intelligence and continuous audio analysis into its wearable smartwatches to enhance user utility.",
-       "event": "Apple indefinitely delayed the release of artificial intelligence-based listening and conversation analysis features for its smartwatches.",
-       "why": "The planned features sparked heavy controversy regarding user privacy implications and data surveillance concerns."
+       "strategy": "Micron has aimed to expand domestic manufacturing and diversify revenue by securing high-volume, customized memory supply agreements with leading consumer electronics OEMs.",
+       "event": "Micron signed an $8.5 billion agreement to supply Apple with U.S.-made specialty memory for in-house cellular modems, with production targeted for 2028.",
+       "why": "Apple is expanding its internal modem development while both companies leverage Micron's Virginia facility to meet domestic manufacturing and supply chain localization goals."
       },
       "jargon": [
        {
-        "term": "artificial intelligence",
-        "plain": "Computer systems designed to perform complex tasks that typically require human intellect, such as reasoning and learning."
+        "term": "OEMs",
+        "plain": "Companies that manufacture products or components that are purchased and rebranded or integrated by another company."
+       },
+       {
+        "term": "modem",
+        "plain": "A microchip that translates digital data into wireless radio signals to connect devices to mobile networks."
        }
       ],
-      "url": "https://finance.yahoo.com/technology/ai/articles/apple-delays-controversial-watch-ai-185609251.html",
-      "source": "Bloomberg",
-      "image": "https://media.zenfs.com/en/bloomberg_holding_pen_162/2a9b1acf09ea46b7ff7633364247b7fc.jpg",
-      "published": "2026-12-14",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-apple-strike-8-5b-145544768.html",
+      "source": "Stocktwits",
+      "image": "https://media.zenfs.com/en/stocktwits_383/1fb77d419540c99bbe2e42e9c0a8a7cf",
+      "published": "2026-12-16",
       "related": [
+       "MU",
        "AAPL"
       ],
       "link_verified": true,
-      "symbol": "AAPL",
+      "symbol": "MU",
       "growth": {
-       "w1": -4.8,
-       "y1": 19.55,
-       "y5": 90.83,
-       "as_of": "2026-12-14"
+       "w1": 7.01,
+       "y1": 240.15,
+       "y5": 856.44,
+       "as_of": "2026-12-16"
       },
       "facts": {
-       "name": "Apple Inc.",
+       "name": "Micron Technology, Inc.",
        "currency": "USD",
-       "price": 332.67,
-       "market_cap": 4834421374976,
+       "price": 790.93,
+       "market_cap": 897653669888,
        "country": "United States",
-       "industry": "Consumer Electronics",
-       "website": "https://www.apple.com",
-       "logo": "https://www.google.com/s2/favicons?domain=apple.com&sz=128",
+       "industry": "Semiconductors",
+       "website": "https://www.micron.com",
+       "logo": "https://www.google.com/s2/favicons?domain=micron.com&sz=128",
        "exchange": "NasdaqGS",
        "partial": false,
        "consensus": {
-        "rating": "Buy",
-        "mean": 2.16,
-        "analysts": 38,
-        "target_mean": 350.33,
-        "upside": 5.3,
+        "rating": "Strong Buy",
+        "mean": 1.38,
+        "analysts": 45,
+        "target_mean": 1394.58,
+        "upside": 76.3,
         "breakdown": {
-         "buy": 26,
-         "hold": 12,
-         "sell": 6
+         "buy": 43,
+         "hold": 5,
+         "sell": 0
         }
        },
-       "ratings_ticker": "AAPL",
+       "ratings_ticker": "MU",
        "ratings": [
         {
-         "firm": "China Renaissance",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "up",
-         "date": "2026-11-11",
-         "target": 425.0
-        },
-        {
-         "firm": "Bernstein",
+         "firm": "Rosenblatt",
          "grade": "Buy",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-04",
-         "target": 380.0
+         "date": "2026-10-22",
+         "target": 1900.0
         },
         {
-         "firm": "JP Morgan",
-         "grade": "Overweight",
+         "firm": "Needham",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "reit",
+         "date": "2026-10-22",
+         "target": 1650.0
+        },
+        {
+         "firm": "DA Davidson",
+         "grade": "Buy",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-03",
-         "target": 355.0
+         "date": "2026-10-07",
+         "target": 3000.0
         }
        ]
       }
      },
      {
-      "headline": "Palantir Wins Pentagon Drone Fleet AI Prize Challenge",
-      "company": "Palantir Technologies Inc.",
-      "ticker": "PLTR",
-      "country": "United States",
-      "profile": "Palantir Technologies is a major American software company that specializes in big data analytics for defense, intelligence, and commercial enterprises.",
-      "why_it_matters": "Winning this defense contract validates Palantir's position as a leading provider of mission-critical military software, securing steady, high-margin government revenue streams.",
+      "headline": "TSMC Selects Texas for New $22.6 Billion Semiconductor Manufacturing Campus",
+      "company": "Taiwan Semiconductor Manufacturing Company Limited",
+      "ticker": "TSM",
+      "country": "Taiwan",
+      "profile": "TSMC is the world's largest dedicated contract semiconductor foundry, manufacturing cutting-edge logic chips for global technology companies.",
+      "why_it_matters": "This massive capital commitment accelerates U.S. domestic semiconductor manufacturing capacity and secures long-term foundry volume for advanced computing and artificial intelligence chips.",
       "what_happened": {
-       "strategy": "Palantir aimed to expand its footprint in military technology by developing advanced autonomous orchestration software for unmanned systems.",
-       "event": "The U.S. Department of Defense selected Palantir as a winner in the Autonomous Vehicle Orchestrator prize challenge for drone fleet software.",
-       "why": "Palantir's specialized artificial intelligence orchestration capabilities matched the Pentagon's requirements for advanced unmanned vehicle coordination."
+       "strategy": "TSMC has been expanding its geographical footprint outside Taiwan to satisfy customer demand for geographically diversified advanced semiconductor fabrication.",
+       "event": "Texas Governor Greg Abbott announced TSMC selected Brazos County, Texas, to build a new semiconductor manufacturing campus valued at $22.6 billion.",
+       "why": "TSMC CEO C.C. Wei cited immense market demand for advanced silicon as tech companies seek resilient, domestic supply chains for cutting-edge chips."
       },
       "jargon": [
        {
-        "term": "autonomous vehicle",
-        "plain": "A vehicle or drone that operates independently using computers and sensors without direct human control."
+        "term": "foundry",
+        "plain": "A specialized factory that manufactures microchips designed by other companies rather than creating its own branded products."
+       },
+       {
+        "term": "silicon",
+        "plain": "The foundational chemical element and physical material used to fabricate semiconductor microchips and computer circuits."
+       },
+       {
+        "term": "advanced silicon",
+        "plain": "Microchips produced with the newest, smallest manufacturing processes to maximize computational speed and power efficiency."
        }
       ],
-      "url": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-wins-pentagon-031258815.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/43e1667cb7476cb45f84db58a8de8d48.jpg",
-      "published": "2026-12-15",
+      "url": "https://finance.yahoo.com/technology/articles/immense-market-demand-advanced-silicon-145747793.html",
+      "source": "24/7 Wall St.",
+      "image": "https://media.zenfs.com/en/24_7_wall_st__718/170d46c3c1ad7c0db7180ed25e6733ce.jpg",
+      "published": "2026-12-16",
       "related": [
-       "PLTR"
+       "TSM",
+       "INTC",
+       "NVDA",
+       "AVGO",
+       "TSM"
       ],
       "link_verified": true,
-      "symbol": "PLTR",
+      "symbol": "2330.TW",
       "growth": {
-       "w1": -0.94,
-       "y1": -4.18,
-       "y5": 843.62,
-       "as_of": "2026-12-14"
+       "w1": -4.72,
+       "y1": 40.77,
+       "y5": 233.88,
+       "as_of": "2026-12-16"
       },
       "facts": {
-       "name": "Palantir Technologies Inc.",
-       "currency": "USD",
-       "price": 175.89,
-       "market_cap": 423806533632,
-       "country": "United States",
-       "industry": "Software - Infrastructure",
-       "website": "https://www.palantir.com",
-       "logo": "https://www.google.com/s2/favicons?domain=palantir.com&sz=128",
-       "exchange": "NasdaqGS",
+       "name": "Taiwan Semiconductor Manufacturing Company Limited",
+       "currency": "TWD",
+       "price": 2020.0,
+       "market_cap": 52383379881984,
+       "country": "Taiwan",
+       "industry": "Semiconductors",
+       "website": "https://www.tsmc.com",
+       "logo": "https://www.google.com/s2/favicons?domain=tsmc.com&sz=128",
+       "exchange": "Taiwan",
        "partial": false,
        "consensus": {
-        "rating": "Buy",
-        "mean": 1.72,
-        "analysts": 31,
-        "target_mean": 223.06,
-        "upside": 26.8,
+        "rating": "Strong Buy",
+        "mean": 1.31,
+        "analysts": 35,
+        "target_mean": 3422.71,
+        "upside": 69.4,
         "breakdown": {
-         "buy": 26,
-         "hold": 8,
-         "sell": 2
+         "buy": 35,
+         "hold": 1,
+         "sell": 0
         }
        },
-       "ratings_ticker": "PLTR",
+       "ratings_ticker": "TSM",
        "ratings": [
+        {
+         "firm": "Bernstein",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-04",
+         "target": 600.0
+        },
         {
          "firm": "Barclays",
          "grade": "Overweight",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-04",
-         "target": 273.0
+         "date": "2026-10-16",
+         "target": 670.0
         },
         {
-         "firm": "Citigroup",
+         "firm": "DA Davidson",
          "grade": "Buy",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-03",
-         "target": 265.0
-        },
-        {
-         "firm": "Truist Securities",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "reit",
-         "date": "2026-11-03",
-         "target": 250.0
+         "date": "2026-10-16",
+         "target": 500.0
         }
        ]
       }
      },
      {
-      "headline": "Apple Delays AI Listening Features on Apple Watch",
-      "company": "Apple Inc.",
-      "ticker": "AAPL",
+      "headline": "Intel Selects Bechtel to Complete Fab 62 Advanced Chip Facility in Arizona",
+      "company": "Intel Corporation",
+      "ticker": "INTC",
       "country": "United States",
-      "profile": "Apple is a massive multinational technology company known for designing and manufacturing consumer electronics, software, and services, headquartered in the United States.",
-      "why_it_matters": "Hardware manufacturers face mounting obstacles in deploying ambient computing features due to consumer privacy backlash, which could slow the integration of personal AI assistants.",
+      "profile": "Intel is a major American technology firm that designs microprocessors and provides commercial contract chip manufacturing services.",
+      "why_it_matters": "Securing Bechtel helps de-risk execution timelines and construction delivery for Intel's multi-billion-dollar domestic fab expansion, which is critical for its operational turnaround.",
       "what_happened": {
-       "strategy": "Apple planned to roll out proactive audio monitoring tools to expand the health and conversational utility of its wearable ecosystem.",
-       "event": "Apple delayed the release of artificial intelligence-powered listening and conversation features specifically designed for the Apple Watch.",
-       "why": "Intense public and regulatory scrutiny over continuous audio tracking forced the company to reconsider the feature's privacy risks."
+       "strategy": "Intel has committed heavy capital investment to build out domestic fabrication capacity to regain manufacturing leadership and expand its foundry operations.",
+       "event": "Intel selected Bechtel as its engineering, procurement, and construction partner to complete Fab 62, an advanced semiconductor manufacturing facility in Arizona.",
+       "why": "Intel is pushing to finalize facility construction to bring advanced fabrication online and fulfill rising server and client chip manufacturing needs."
       },
       "jargon": [
        {
-        "term": "artificial intelligence",
-        "plain": "Computer systems built to mimic human thought processes to solve complex problems automatically."
+        "term": "Fab",
+        "plain": "A semiconductor fabrication plant, which is an ultra-clean factory where silicon wafers are turned into microchips."
+       },
+       {
+        "term": "foundry",
+        "plain": "A business that manufactures chips for external customers that design their own hardware."
        }
       ],
-      "url": "https://finance.yahoo.com/technology/ai/articles/apple-reportedly-delays-release-ai-195359986.html",
-      "source": "MT Newswires",
-      "image": null,
-      "published": "2026-12-14",
+      "url": "https://finance.yahoo.com/technology/articles/bechtel-complete-intels-arizona-chipmaking-150000491.html",
+      "source": "PR Newswire",
+      "image": "https://media.zenfs.com/en/prnewswire.com/f8f1cbe555b8609a086afc73ef9ea973.jpg",
+      "published": "2026-12-16",
       "related": [
-       "AAPL"
+       "INTC"
       ],
       "link_verified": true,
-      "symbol": "AAPL",
+      "symbol": "INTC",
       "growth": {
-       "w1": -4.8,
-       "y1": 19.55,
-       "y5": 90.83,
-       "as_of": "2026-12-14"
+       "w1": -7.53,
+       "y1": 42.64,
+       "y5": 4.7,
+       "as_of": "2026-12-16"
       },
       "facts": {
-       "name": "Apple Inc.",
+       "name": "Intel Corporation",
        "currency": "USD",
-       "price": 332.67,
-       "market_cap": 4834421374976,
+       "price": 53.21,
+       "market_cap": 282811138048,
        "country": "United States",
-       "industry": "Consumer Electronics",
-       "website": "https://www.apple.com",
-       "logo": "https://www.google.com/s2/favicons?domain=apple.com&sz=128",
+       "industry": "Semiconductors",
+       "website": "https://www.intel.com",
+       "logo": "https://www.google.com/s2/favicons?domain=intel.com&sz=128",
        "exchange": "NasdaqGS",
        "partial": false,
        "consensus": {
         "rating": "Buy",
-        "mean": 2.16,
-        "analysts": 38,
-        "target_mean": 350.33,
-        "upside": 5.3,
+        "mean": 2.5,
+        "analysts": 42,
+        "target_mean": 88.24,
+        "upside": 65.8,
         "breakdown": {
-         "buy": 26,
-         "hold": 12,
-         "sell": 6
+         "buy": 14,
+         "hold": 33,
+         "sell": 1
         }
        },
-       "ratings_ticker": "AAPL",
+       "ratings_ticker": "INTC",
        "ratings": [
         {
-         "firm": "China Renaissance",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "up",
-         "date": "2026-11-11",
-         "target": 425.0
+         "firm": "B of A Securities",
+         "grade": "Neutral",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-11-12",
+         "target": 80.0
         },
         {
-         "firm": "Bernstein",
-         "grade": "Buy",
-         "rating": "buy",
+         "firm": "UBS",
+         "grade": "Neutral",
+         "rating": "hold",
          "action": "main",
-         "date": "2026-11-04",
-         "target": 380.0
+         "date": "2026-10-31",
+         "target": 80.0
         },
         {
-         "firm": "JP Morgan",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-03",
-         "target": 355.0
+         "firm": "Freedom Broker",
+         "grade": "Hold",
+         "rating": "hold",
+         "action": "down",
+         "date": "2026-10-31",
+         "target": 90.0
         }
        ]
       }
      },
      {
-      "headline": "Microsoft Traces Azure Storage Outage to Internal Glitch",
-      "company": "Microsoft Corporation",
-      "ticker": "MSFT",
+      "headline": "Broadcom Launches TrueSource Data Services for Enterprise Open-Source Security",
+      "company": "Broadcom Inc.",
+      "ticker": "AVGO",
       "country": "United States",
-      "profile": "Microsoft is a leading global software, cloud computing, and hardware giant headquartered in the United States.",
-      "why_it_matters": "Cloud service reliability remains critical for enterprise customers; internal software bugs causing multi-region outages expose vulnerabilities in hyperscale infrastructure management.",
+      "profile": "Broadcom is a global technology leader designing semiconductors and enterprise infrastructure software solutions.",
+      "why_it_matters": "The release broadens Broadcom's infrastructure software recurring revenue stream and strengthens enterprise customer retention within critical cloud and data center workloads.",
       "what_happened": {
-       "strategy": "Microsoft aimed to maintain high-availability cloud storage infrastructure across multiple global regions to support enterprise software workloads.",
-       "event": "Microsoft experienced a multi-region Azure Storage outage that disrupted customers before services were restored.",
-       "why": "Engineers traced the disruption to an internal agent glitch rather than a malicious cyberattack."
+       "strategy": "Broadcom has focused on expanding its enterprise software ecosystem to provide high-margin, mission-critical infrastructure management and security tools.",
+       "event": "Broadcom introduced new TrueSource Data Services capabilities to help enterprise teams discover, prioritize, and patch vulnerabilities in production open-source data engines.",
+       "why": "Enterprise IT operators face heightened software supply chain risks and compliance requirements when running open-source database technologies in live production environments."
       },
       "jargon": [
        {
-        "term": "cloud storage",
-        "plain": "A service that saves digital data on remote servers accessed via the internet rather than a local hard drive."
+        "term": "open-source",
+        "plain": "Software whose original code is made freely available to the public for use, inspection, and modification."
+       },
+       {
+        "term": "vulnerabilities",
+        "plain": "Weaknesses or coding errors in computer systems that malicious actors can exploit to compromise security."
+       },
+       {
+        "term": "recurring revenue",
+        "plain": "Predictable, ongoing income that a company expects to receive regularly from ongoing subscriptions or long-term contracts."
        }
       ],
-      "url": "https://finance.yahoo.com/technology/articles/microsoft-msft-said-internal-glitch-001306188.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/2fb89ed01f3911d46e18d848163ce4ef.jpg",
-      "published": "2026-12-15",
+      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-truesource-brings-continuous-security-140000885.html",
+      "source": "GlobeNewswire",
+      "image": "https://media.zenfs.com/en/globenewswire.com/972ef24c81b12f7da02834efbea1c748.jpg",
+      "published": "2026-12-16",
       "related": [
-       "MSFT"
+       "AVGO"
       ],
       "link_verified": true,
-      "symbol": "MSFT",
+      "symbol": "AVGO",
       "growth": {
-       "w1": -6.62,
-       "y1": -10.52,
-       "y5": 30.41,
-       "as_of": "2026-12-14"
+       "w1": 14.04,
+       "y1": 5.71,
+       "y5": 481.27,
+       "as_of": "2026-12-16"
       },
       "facts": {
-       "name": "Microsoft Corporation",
+       "name": "Broadcom Inc.",
        "currency": "USD",
-       "price": 428.19,
-       "market_cap": 3179822186496,
+       "price": 360.66,
+       "market_cap": 1721657458688,
        "country": "United States",
-       "industry": "Software - Infrastructure",
-       "website": "https://www.microsoft.com",
-       "logo": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=128",
+       "industry": "Semiconductors",
+       "website": "https://www.broadcom.com",
+       "logo": "https://www.google.com/s2/favicons?domain=broadcom.com&sz=128",
        "exchange": "NasdaqGS",
        "partial": false,
        "consensus": {
         "rating": "Strong Buy",
-        "mean": 1.34,
-        "analysts": 54,
-        "target_mean": 636.55,
-        "upside": 48.7,
+        "mean": 1.28,
+        "analysts": 47,
+        "target_mean": 502.07,
+        "upside": 39.2,
         "breakdown": {
-         "buy": 55,
+         "buy": 47,
          "hold": 3,
          "sell": 0
         }
        },
-       "ratings_ticker": "MSFT",
+       "ratings_ticker": "AVGO",
        "ratings": [
         {
-         "firm": "Bernstein",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-29",
-         "target": 722.0
-        },
-        {
-         "firm": "RBC Capital",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "reit",
-         "date": "2026-10-29",
-         "target": 640.0
-        },
-        {
-         "firm": "Citigroup",
+         "firm": "Rosenblatt",
          "grade": "Buy",
          "rating": "buy",
          "action": "main",
-         "date": "2026-10-29",
-         "target": 680.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Oracle Confirms Immediate Resale of Abandoned Microsoft GPUs",
-      "company": "Oracle Corporation",
-      "ticker": "ORCL",
-      "country": "United States",
-      "profile": "Oracle is a major American multinational computer technology corporation specializing in database software, cloud engineered systems, and enterprise software products.",
-      "why_it_matters": "This swift reallocation demonstrates the immense, ongoing demand for artificial intelligence hardware, proving that canceled capacity from one hyperscaler can be instantly monetized.",
-      "what_happened": {
-       "strategy": "Oracle built out massive cloud capacity to accommodate high-demand artificial intelligence computing contracts with major enterprise partners.",
-       "event": "Oracle confirmed that Microsoft wound down a large contract to use Oracle's infrastructure, and Oracle immediately sold the abandoned graphics processing units.",
-       "why": "Shifts in Microsoft's internal infrastructure strategy created excess capacity that Oracle quickly redirected to other waiting clients."
-      },
-      "jargon": [
-       {
-        "term": "graphics processing unit",
-        "plain": "A specialized computer chip originally designed for video games that is now heavily used to train and run artificial intelligence."
-       }
-      ],
-      "url": "https://finance.yahoo.com/technology/articles/oracle-said-immediately-sold-microsoft-010642371.html",
-      "source": "TechCrunch",
-      "image": "https://media.zenfs.com/en/techcrunch_finance_785/b5d1d312af1463c7f2512bc66f88f009_up.jpg",
-      "published": "2026-12-15",
-      "related": [
-       "ORCL",
-       "MSFT"
-      ],
-      "link_verified": true,
-      "symbol": "ORCL",
-      "growth": {
-       "w1": 4.01,
-       "y1": -48.1,
-       "y5": -1.29,
-       "as_of": "2026-12-14"
-      },
-      "facts": {
-       "name": "Oracle Corporation",
-       "currency": "USD",
-       "price": 98.6,
-       "market_cap": 307406012416,
-       "country": "United States",
-       "industry": "Software - Infrastructure",
-       "website": "https://www.oracle.com",
-       "logo": "https://www.google.com/s2/favicons?domain=oracle.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Strong Buy",
-        "mean": 1.49,
-        "analysts": 41,
-        "target_mean": 222.45,
-        "upside": 125.6,
-        "breakdown": {
-         "buy": 37,
-         "hold": 5,
-         "sell": 1
-        }
-       },
-       "ratings_ticker": "ORCL",
-       "ratings": [
+         "date": "2026-10-27",
+         "target": 600.0
+        },
         {
-         "firm": "Stephens & Co.",
-         "grade": "Overweight",
+         "firm": "DA Davidson",
+         "grade": "Buy",
          "rating": "buy",
          "action": "up",
-         "date": "2026-11-02",
-         "target": 213.0
+         "date": "2026-10-27",
+         "target": 400.0
         },
         {
-         "firm": "TD Cowen",
+         "firm": "Tigress Financial",
          "grade": "Buy",
          "rating": "buy",
-         "action": "reit",
-         "date": "2026-10-29",
-         "target": 240.0
-        },
-        {
-         "firm": "Oppenheimer",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "reit",
-         "date": "2026-10-29",
-         "target": 275.0
+         "action": "init",
+         "date": "2026-10-22",
+         "target": 600.0
         }
        ]
       }
      }
-    ],
-    "stale": true
+    ]
    },
    "XLC": {
     "name": "Communication Services",
@@ -4391,5 +4331,6 @@
    "gemini-3.8-flash-tts",
    "gemini-3.8-flash-lite-tts"
   ]
- }
+ },
+ "catchup_at": "2026-12-16T15:18:09Z"
 }
