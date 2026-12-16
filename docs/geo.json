@@ -13,19 +13,19 @@
    "sample": [
     [
      "Japan",
-     1063.1
+     1094.0
     ],
     [
      "United Kingdom",
-     985.8
+     944.9
     ],
     [
      "China, Mainland",
-     563.9
+     558.7
     ],
     [
      "Belgium",
-     507.9
+     503.4
     ]
    ]
   },
@@ -44,7 +44,7 @@
     "us_imports_b": 474.8,
     "trade_b": 862.8,
     "balance_b": -86.9,
-    "treasuries_b": 1629.7,
+    "treasuries_b": 1694.9,
     "gdp_b": 21243.0
    },
    "rank": 1,
@@ -97,20 +97,31 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Tesla secured EU approval for hands-free driving and FSD, providing a major win for the company's European sales and stock.",
+    "links": [
+     {
+      "title": "Tesla gets approval for cars to go hands-free in Europe, a big win as it tries to revive sales there",
+      "url": "https://finance.yahoo.com/technology/articles/tesla-gets-approval-cars-hands-193913227.html",
+      "publisher": "Associated Press"
+     },
+     {
+      "title": "Tesla’s Self-Driving Win in Europe Is a Big Win for the Stock",
+      "url": "https://finance.yahoo.com/m/62d54d88-d520-38c5-8bcf-21bbdb2bebbe/tesla%E2%80%99s-self-driving-win-in.html",
+      "publisher": "Barrons.com"
+     }
+    ]
    }
   },
   {
    "code": "cn",
    "name": "China",
-   "score": 60.0,
+   "score": 59.7,
    "numbers": {
     "us_exports_b": 95.7,
     "us_imports_b": 247.8,
     "trade_b": 343.5,
     "balance_b": -152.1,
-    "treasuries_b": 563.9,
+    "treasuries_b": 558.7,
     "gdp_b": 19498.0
    },
    "rank": 2,
@@ -164,8 +175,19 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Nvidia suspends and halts chip shipments to China, handing market share to Huawei and impacting Taiwan chip shares.",
+    "links": [
+     {
+      "title": "Nvidia Suspends China Shipments of Four Chips Still Cleared for Export",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-four-224600706.html",
+      "publisher": "CryptoProwl"
+     },
+     {
+      "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-halts-shipments-china-ai-202628616.html",
+      "publisher": "decrypt"
+     }
+    ]
    }
   },
   {
@@ -230,17 +252,17 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "The US trade office warned that Mexico built structural excess capacity, presenting risks for automakers, as bilateral trade talks continued.",
+    "line": "Mexico, Canada, and Brazil formed a new trade group following G20 talks to counter U.S. tariff pressures and influence.",
     "links": [
      {
-      "title": "Trump’s Trade Office Finds Mexico Built “Structural Excess Capacity.” That’s a Big Risk for GM and Ford",
-      "url": "https://finance.yahoo.com/economy/policy/articles/trump-trade-office-finds-mexico-120257497.html",
-      "publisher": "TIKR"
+      "title": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
+      "url": "https://finance.yahoo.com/news/brazil-canada-mexico-agree-deepen-151504104.html",
+      "publisher": "Reuters"
      },
      {
-      "title": "US calls Mexico's manufacturing practices unreasonable and actionable under trade practices act",
-      "url": "https://finance.yahoo.com/economy/policy/articles/us-calls-mexicos-manufacturing-practices-053321408.html",
-      "publisher": "Reuters"
+      "title": "Brazil, Canada, Mexico to Form Group to Counter Trump Influence",
+      "url": "https://finance.yahoo.com/economy/policy/articles/brazil-canada-mexico-form-group-131427959.html",
+      "publisher": "Bloomberg"
      }
     ]
    }
@@ -248,13 +270,13 @@
   {
    "code": "ca",
    "name": "Canada",
-   "score": 50.0,
+   "score": 49.3,
    "numbers": {
     "us_exports_b": 294.2,
     "us_imports_b": 339.6,
     "trade_b": 633.8,
     "balance_b": -45.4,
-    "treasuries_b": 467.7,
+    "treasuries_b": 429.9,
     "gdp_b": 2320.0
    },
    "rank": 4,
@@ -309,20 +331,31 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Canada, Mexico, and Brazil formed a new trade pact to deepen trade ties and reduce their reliance on the United States.",
+    "links": [
+     {
+      "title": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
+      "url": "https://finance.yahoo.com/news/brazil-canada-mexico-agree-deepen-151504104.html",
+      "publisher": "Reuters"
+     },
+     {
+      "title": "On Trump’s Own Turf, Canada, Mexico and Brazil Seek to Reduce Reliance on U.S.",
+      "url": "https://finance.yahoo.com/m/b66aea42-4eb0-3f0c-bd11-a06a8aaba9d9/on-trump%E2%80%99s-own-turf%2C-canada%2C.html",
+      "publisher": "The Wall Street Journal"
+     }
+    ]
    }
   },
   {
    "code": "jp",
    "name": "Japan",
-   "score": 44.4,
+   "score": 44.3,
    "numbers": {
     "us_exports_b": 84.9,
     "us_imports_b": 122.0,
     "trade_b": 206.9,
     "balance_b": -37.0,
-    "treasuries_b": 1063.1,
+    "treasuries_b": 1094.0,
     "gdp_b": 4435.0
    },
    "rank": 5,
@@ -374,20 +407,31 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Japan's export growth slowed and import costs rose due to energy, widening its trade deficit despite ongoing AI export boosts.",
+    "links": [
+     {
+      "title": "Japan Export Growth Slows But Rises for 15th Straight Month on AI Boost",
+      "url": "https://finance.yahoo.com/m/d7c994b7-5cda-3794-80a2-fc954777e504/japan-export-growth-slows-but.html",
+      "publisher": "The Wall Street Journal"
+     },
+     {
+      "title": "Japan's November export growth misses forecasts, energy costs widen trade deficit",
+      "url": "https://finance.yahoo.com/economy/policy/articles/japans-exports-rise-november-surging-001810965.html",
+      "publisher": "Reuters"
+     }
+    ]
    }
   },
   {
    "code": "tw",
    "name": "Taiwan",
-   "score": 42.8,
+   "score": 42.7,
    "numbers": {
     "us_exports_b": 50.4,
     "us_imports_b": 248.4,
     "trade_b": 298.9,
     "balance_b": -198.0,
-    "treasuries_b": 290.9,
+    "treasuries_b": 293.4,
     "gdp_b": 860.0
    },
    "rank": 6,
@@ -441,20 +485,31 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "TSMC picked Texas for a new $22.6 billion chip campus and hit a record foundry share driven by AI demand.",
+    "links": [
+     {
+      "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
+      "url": "https://finance.yahoo.com/technology/articles/tsmc-picks-texas-22-6-032253288.html",
+      "publisher": "Reuters"
+     },
+     {
+      "title": "Taiwan Semiconductor Manufacturing (TSM) Hits Record 74% Foundry Share On AI Demand",
+      "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-hits-200945147.html",
+      "publisher": "Simply Wall St."
+     }
+    ]
    }
   },
   {
    "code": "gb",
    "name": "United Kingdom",
-   "score": 35.0,
+   "score": 34.1,
    "numbers": {
     "us_exports_b": 94.4,
     "us_imports_b": 55.9,
     "trade_b": 150.3,
     "balance_b": 38.5,
-    "treasuries_b": 985.8,
+    "treasuries_b": 944.9,
     "gdp_b": 4003.0
    },
    "rank": 7,
@@ -507,20 +562,31 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "The Bank of England is expected to raise interest rates again to tackle inflation risks while the UK economy stagnates.",
+    "links": [
+     {
+      "title": "Bank of England set to raise rates again to tackle Iran war inflation risks",
+      "url": "https://finance.yahoo.com/economy/policy/articles/bank-england-set-raise-rates-063422445.html",
+      "publisher": "Reuters"
+     },
+     {
+      "title": "UK economy fails to grow as car sales fall back and Bank of England weighs another rate hike",
+      "url": "https://finance.yahoo.com/economy/articles/uk-economy-fails-grow-car-113250556.html",
+      "publisher": "Euronews"
+     }
+    ]
    }
   },
   {
    "code": "in",
    "name": "India",
-   "score": 24.9,
+   "score": 24.8,
    "numbers": {
     "us_exports_b": 44.2,
     "us_imports_b": 86.8,
     "trade_b": 131.0,
     "balance_b": -42.6,
-    "treasuries_b": 228.2,
+    "treasuries_b": 222.6,
     "gdp_b": 3956.0
    },
    "rank": 8,
@@ -574,17 +640,12 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "The US and India signed an interim trade deal targeting $500 billion in trade by 2030 and opening access for key sectors.",
+    "line": "India locked in a 17% U.S. tariff as an interim trade deal concluded a two-year wait.",
     "links": [
      {
-      "title": "Trump signs trade deal with India, targets $500 billion trade by 2030",
-      "url": "https://finance.yahoo.com/news/india-us-likely-sign-trade-160610772.html",
-      "publisher": "Reuters"
-     },
-     {
-      "title": "India and US Sign Interim Trade Deal That Could Open Up Access for Apparel, Textiles and Footwear",
-      "url": "https://finance.yahoo.com/economy/policy/articles/india-us-sign-interim-trade-000628873.html",
-      "publisher": "Sourcing Journal"
+      "title": "India locks in 17% US tariff as interim trade deal ends two-year wait",
+      "url": "https://finance.yahoo.com/economy/policy/articles/india-locks-17-us-tariff-035218533.html",
+      "publisher": "IntelliNews"
      }
     ]
    }
@@ -592,13 +653,13 @@
   {
    "code": "sa",
    "name": "Saudi Arabia",
-   "score": 24.2,
+   "score": 23.9,
    "numbers": {
     "us_exports_b": 14.0,
     "us_imports_b": 8.1,
     "trade_b": 22.1,
     "balance_b": 5.9,
-    "treasuries_b": 135.9,
+    "treasuries_b": 122.0,
     "gdp_b": 1277.0
    },
    "rank": 9,
@@ -652,8 +713,14 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Saudi Arabia took final steps toward a $24.3 billion Lockheed Martin F-35 fighter jet deal.",
+    "links": [
+     {
+      "title": "Saudi Arabia takes final step toward $24.3 billion Lockheed F-35 deal - Bloomberg",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/saudi-arabia-takes-final-step-172543959.html",
+      "publisher": "Investing.com"
+     }
+    ]
    }
   },
   {
@@ -744,24 +811,24 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "The U.S. and Vietnam signed a major trade deal including Boeing planes and tariff removals, while the Treasury yield spread narrowed.",
+   "line": "The Federal Reserve continues hiking interest rates as core producer prices rise 4.9% due to tariffs and AI supply shocks, dragging down stocks.",
    "links": [
     {
-     "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
-     "url": "https://finance.yahoo.com/economy/policy/articles/u-two-10-yield-spread-095000016.html",
-     "publisher": "The Wall Street Journal"
+     "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market?",
+     "url": "https://finance.yahoo.com/economy/policy/articles/federal-keeps-hiking-interest-rates-012002709.html",
+     "publisher": "Motley Fool"
     },
     {
-     "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
-     "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-us-vietnam-sign-204526018.html",
-     "publisher": "Associated Press"
+     "title": "Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks",
+     "url": "https://finance.yahoo.com/economy/policy/articles/core-producer-prices-rise-4-204817822.html",
+     "publisher": "CFO Dive"
     }
    ]
   }
  },
  "data_as_of": {
   "trade": "Jan-Oct 2026",
-  "treasuries": "2026-09",
+  "treasuries": "2026-10",
   "gdp": "World Bank 2025 (Taiwan approx.)"
  },
  "weights": {
@@ -771,14 +838,15 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-14T05:25:03Z",
- "week_updated_at": "2026-12-15T05:12:52Z",
- "generated_at": "2026-12-15T05:12:52Z",
+ "week_updated_at": "2026-12-16T05:20:58Z",
+ "generated_at": "2026-12-16T05:20:58Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.5-flash-lite": 1
   },
   "errors": {
-   "gemini-3.8-flash": "no answer within 150s"
+   "gemini-3.8-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+   "gemini-3.7-flash": "no answer within 150s"
   }
  },
  "raw": {
@@ -828,17 +896,17 @@
    }
   },
   "tic": {
-   "as_of": "2026-09",
+   "as_of": "2026-10",
    "values": {
-    "cn": 563.9,
-    "ca": 467.7,
+    "cn": 558.7,
+    "ca": 429.9,
     "mx": null,
-    "eu": 1629.7,
-    "jp": 1063.1,
-    "tw": 290.9,
-    "gb": 985.8,
-    "in": 228.2,
-    "sa": 135.9,
+    "eu": 1694.9,
+    "jp": 1094.0,
+    "tw": 293.4,
+    "gb": 944.9,
+    "in": 222.6,
+    "sa": 122.0,
     "ru": null
    }
   },
