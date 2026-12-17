@@ -1,8 +1,6 @@
 {
  "generated_at": "2026-12-17T05:01:20Z",
- "notices": [
-  "Stories not refreshed for: Financials (showing previous stories where available)."
- ],
+ "notices": [],
  "model": "gemini-3.5-flash-lite",
  "market": {
   "rows": [
@@ -191,7 +189,7 @@
   }
  },
  "stories": {
-  "updated_at": "2026-12-17T05:07:57Z",
+  "updated_at": "2026-12-17T10:55:49Z",
   "sectors": {
    "XLK": {
     "name": "Information Technology",
@@ -1670,54 +1668,150 @@
    },
    "XLF": {
     "name": "Financials",
-    "updated_at": "2026-12-16T05:12:53Z",
+    "updated_at": "2026-12-17T10:55:42Z",
     "items": [
      {
-      "headline": "Labor Department rule expands private-market investments to 401(k) plans",
-      "company": "The Goldman Sachs Group, Inc.",
-      "ticker": "GS",
+      "headline": "Antitrust Regulator Approves Bank of America's $1.9 Billion Stake in Jio Credit",
+      "company": "Bank of America Corporation",
+      "ticker": "BAC",
       "country": "United States",
-      "profile": "The Goldman Sachs Group is a leading global investment banking, securities, and investment management firm headquartered in the United States.",
-      "why_it_matters": "Opening 401(k) plans to private markets unlocks a massive new pool of retail capital for alternative asset managers and major investment banks like Goldman Sachs, driving long-term fee-earning asset growth.",
+      "profile": "Bank of America Corporation is the second-largest bank in the United States, providing retail, commercial, and investment banking services worldwide.",
+      "why_it_matters": "The $1.9 billion investment grants Bank of America direct access to India's burgeoning consumer finance market through a massive domestic digital ecosystem.",
       "what_happened": {
-       "strategy": "Goldman Sachs sought to capture growing demand for private-market assets by expanding retail and retirement product distribution channels.",
-       "event": "A December 8 Labor Department rule provided a legal safe harbor for employers to add private-market investments to 401(k) plans.",
-       "why": "Regulatory changes aimed at broadening retirement plan access to alternative asset classes created a significant growth opportunity for asset managers."
+       "strategy": "Bank of America has sought international growth by expanding consumer credit exposure and digital lending capabilities in high-growth emerging markets.",
+       "event": "India's antitrust regulator approved Bank of America subsidiary NB Holdings Corporation to acquire up to a 49.9% stake in Jio Credit for $1.9 billion.",
+       "why": "The partnership combines Bank of America's lending expertise with Jio's domestic digital reach to enter India's fast-growing consumer credit market."
       },
       "jargon": [
        {
-        "term": "private-market investments",
-        "plain": "Investments in privately held companies or assets that do not trade on public stock exchanges."
+        "term": "antitrust regulator",
+        "plain": "A government agency that reviews mergers and business deals to protect market competition and prevent monopolies."
        },
        {
-        "term": "legal safe harbor",
-        "plain": "A legal provision that protects employers from liability when offering certain investment options."
+        "term": "subsidiary",
+        "plain": "A company that is completely or partly owned and controlled by another parent company."
        },
        {
-        "term": "alternative asset managers",
-        "plain": "Investment firms that handle non-traditional assets like private equity, real estate, and private debt."
+        "term": "consumer credit",
+        "plain": "Loans, credit lines, and financing extended to everyday consumers rather than businesses."
        }
       ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-labor-department-opens-401-192351634.html",
-      "source": "TIKR",
-      "image": "https://media.zenfs.com/en/tikr_258/041df4ffad6ebb3559aaf7f7f6d2fd76",
-      "published": "2026-12-15",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/does-india-stake-approval-change-032213820.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/882df200769b06f8fe237127585c9919.jpg",
+      "published": "2026-12-17",
       "related": [
+       "BAC"
+      ],
+      "link_verified": true,
+      "symbol": "BAC",
+      "growth": {
+       "w1": -3.57,
+       "y1": -18.3,
+       "y5": -0.49,
+       "as_of": "2026-12-16"
+      },
+      "facts": {
+       "name": "Bank of America Corporation",
+       "currency": "USD",
+       "price": 44.78,
+       "market_cap": 308991361024,
+       "country": "United States",
+       "industry": "Banks - Diversified",
+       "website": "https://www.bankofamerica.com",
+       "logo": "https://www.google.com/s2/favicons?domain=bankofamerica.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 1.58,
+        "analysts": 23,
+        "target_mean": 61.54,
+        "upside": 37.4,
+        "breakdown": {
+         "buy": 21,
+         "hold": 5,
+         "sell": 0
+        }
+       },
+       "ratings_ticker": "BAC",
+       "ratings": [
+        {
+         "firm": "UBS",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-02",
+         "target": 62.0
+        },
+        {
+         "firm": "JP Morgan",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-30",
+         "target": 59.5
+        },
+        {
+         "firm": "Citigroup",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-15",
+         "target": 60.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Goldman Sachs, Apollo, and Blackstone Structure $17 Billion AI Debt Facility",
+      "company": "The Goldman Sachs Group, Inc.",
+      "ticker": "GS",
+      "country": "United States",
+      "profile": "The Goldman Sachs Group, Inc. is a leading global investment banking, securities, and investment management firm headquartered in New York.",
+      "why_it_matters": "The massive $17 billion arrangement showcases how top investment banks and private lenders are engineering novel debt structures to underwrite global artificial intelligence buildouts.",
+      "what_happened": {
+       "strategy": "Goldman Sachs has targeted multi-billion-dollar technology debt financings and private credit syndications to support surging infrastructure spending for artificial intelligence.",
+       "event": "Goldman Sachs, Apollo, and Blackstone entered talks to arrange approximately $17 billion in debt for Anthropic to purchase Nvidia chips.",
+       "why": "Outside lenders will shoulder order risk to finance massive processor purchases, preserving cash flow for chip suppliers like Nvidia."
+      },
+      "jargon": [
+       {
+        "term": "debt facility",
+        "plain": "A formal loan agreement allowing a borrower to obtain substantial capital over time under set repayment terms."
+       },
+       {
+        "term": "private credit",
+        "plain": "Loans provided directly by private investment firms rather than commercial banks or public bond markets."
+       },
+       {
+        "term": "cash flow",
+        "plain": "The net amount of actual cash moving into and out of a business over a period."
+       }
+      ],
+      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-talks-borrow-17-billion-204530743.html",
+      "source": "TIKR",
+      "image": "https://media.zenfs.com/en/tikr_258/6f94ac4785a664afff5969cc47da6938",
+      "published": "2026-12-16",
+      "related": [
+       "NVDA",
+       "ANT",
+       "APO",
        "GS"
       ],
       "link_verified": true,
       "symbol": "GS",
       "growth": {
-       "w1": -2.89,
-       "y1": -12.35,
-       "y5": 100.17,
-       "as_of": "2026-12-14"
+       "w1": -2.85,
+       "y1": -9.81,
+       "y5": 99.55,
+       "as_of": "2026-12-16"
       },
       "facts": {
        "name": "The Goldman Sachs Group, Inc.",
        "currency": "USD",
-       "price": 773.76,
-       "market_cap": 223179145216,
+       "price": 792.94,
+       "market_cap": 228711333888,
        "country": "United States",
        "industry": "Capital Markets",
        "website": "https://www.goldmansachs.com",
@@ -1729,7 +1823,7 @@
         "mean": 2.35,
         "analysts": 21,
         "target_mean": 1013.86,
-        "upside": 31.0,
+        "upside": 27.9,
         "breakdown": {
          "buy": 10,
          "hold": 15,
@@ -1766,145 +1860,47 @@
       }
      },
      {
-      "headline": "BlackRock MuniAssets Fund issues $65 million in preferred shares",
-      "company": "BlackRock, Inc.",
-      "ticker": "BLK",
-      "country": "United States",
-      "profile": "BlackRock is the world's largest asset management corporation, providing investment, risk management, and advisory services globally from the United States.",
-      "why_it_matters": "Closed-end fund capital raises via preferred shares impact the fund's leverage and distribution yields, offering insights into institutional debt demand and municipal market liquidity.",
-      "what_happened": {
-       "strategy": "The fund aimed to optimize its capital structure and secure financing through exempt preferred share offerings.",
-       "event": "BlackRock successfully placed $65 million of Series W-7 Variable Rate Demand Preferred Shares for the BlackRock MuniAssets Fund.",
-       "why": "The fund utilized an offering exempt from registration under the Securities Act of 1933 to raise capital."
-      },
-      "jargon": [
-       {
-        "term": "preferred shares",
-        "plain": "A class of ownership in a corporation that has a higher claim on assets and earnings than common stock."
-       },
-       {
-        "term": "Variable Rate Demand Preferred Shares",
-        "plain": "Specialized shares issued by funds that pay dividends which reset periodically based on short-term interest rates."
-       },
-       {
-        "term": "closed-end fund",
-        "plain": "An investment fund that raises a fixed amount of capital through an initial public offering and trades on an exchange."
-       }
-      ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/blackrock-muniassets-fund-inc-mua-231500153.html",
-      "source": "Business Wire",
-      "image": "https://media.zenfs.com/en/business-wire.com/de1c7e5c5511d49327e87ea6b4772a4b.jpg_up.jpg",
-      "published": "2026-12-15",
-      "related": [
-       "MUA",
-       "BLK"
-      ],
-      "link_verified": true,
-      "symbol": "BLK",
-      "growth": {
-       "w1": -5.45,
-       "y1": -1.55,
-       "y5": 18.83,
-       "as_of": "2026-12-14"
-      },
-      "facts": {
-       "name": "BlackRock, Inc.",
-       "currency": "USD",
-       "price": 1061.13,
-       "market_cap": 163863330816,
-       "country": "United States",
-       "industry": "Asset Management",
-       "website": "https://www.blackrock.com",
-       "logo": "https://www.google.com/s2/favicons?domain=blackrock.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Strong Buy",
-        "mean": 1.37,
-        "analysts": 18,
-        "target_mean": 1380.33,
-        "upside": 30.1,
-        "breakdown": {
-         "buy": 18,
-         "hold": 1,
-         "sell": 0
-        }
-       },
-       "ratings_ticker": "BLK",
-       "ratings": [
-        {
-         "firm": "Evercore ISI Group",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-06",
-         "target": 1315.0
-        },
-        {
-         "firm": "TD Cowen",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "up",
-         "date": "2026-10-20",
-         "target": 1405.0
-        },
-        {
-         "firm": "BMO Capital",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-19",
-         "target": 1350.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Trump's lawsuit against JPMorgan drops Jamie Dimon as defendant",
+      "headline": "JPMorgan Chase President and COO Daniel Pinto to Step Down",
       "company": "JPMorgan Chase & Co.",
       "ticker": "JPM",
       "country": "United States",
-      "profile": "JPMorgan Chase is a premier global financial services firm and the largest bank in the United States by assets.",
-      "why_it_matters": "High-profile litigation involving major financial institutions and regulatory scrutiny over account closures carry reputational risks and potential compliance implications for the banking sector.",
+      "profile": "JPMorgan Chase & Co. is the largest bank in the United States, offering global corporate and investment banking, asset management, and retail banking.",
+      "why_it_matters": "Pinto's departure reopens high-stakes succession questions at the largest U.S. bank during a complex period of technology spending and softer artificial intelligence lending demand.",
       "what_happened": {
-       "strategy": "JPMorgan Chase defended its banking practices against allegations of politically motivated account closures, known as debanking.",
-       "event": "An amended complaint filed in a lawsuit by Trump dropped CEO Jamie Dimon as a named defendant while keeping the bank.",
-       "why": "The revised legal action cited a recent Office of the Comptroller of the Currency report as corroborating evidence of debanking."
+       "strategy": "JPMorgan Chase has maintained executive stability while investing heavily in digital defense and scaling its artificial intelligence lending and deposit operations.",
+       "event": "President and COO Daniel Pinto announced his departure amid elevated cybersecurity spending and a softer outlook for AI-driven lending and deposits.",
+       "why": "Pinto's planned exit introduces leadership succession uncertainty as the bank faces mounting cybersecurity threats and shifting client appetite for AI investments."
       },
       "jargon": [
        {
-        "term": "debanking",
-        "plain": "The practice of financial institutions closing customer accounts due to political, reputational, or ideological reasons."
+        "term": "COO",
+        "plain": "Chief operating officer, the senior executive responsible for managing everyday business operations and procedures."
        },
        {
-        "term": "Office of the Comptroller of the Currency",
-        "plain": "A federal government agency that charters, regulates, and supervises all national banks in the United States."
-       },
-       {
-        "term": "amended complaint",
-        "plain": "A revised legal document filed by a plaintiff to update claims or change defendants in an ongoing lawsuit."
+        "term": "succession",
+        "plain": "The prearranged process or plan for replacing top senior corporate leaders when they step down."
        }
       ],
-      "url": "https://finance.yahoo.com/economy/policy/articles/trump-jpmorgan-suit-drops-jamie-172236302.html",
-      "source": "Banking Dive",
-      "image": "https://media.zenfs.com/en/banking_dive_717/ce59ce124a95227fd3502791854cb3cb",
-      "published": "2026-12-15",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-risks-jpmorgan-chase-jpm-231808631.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/b3837a3b339cce5d74a481397e92bfa6.jpg",
+      "published": "2026-12-16",
       "related": [
        "JPM"
       ],
       "link_verified": true,
       "symbol": "JPM",
       "growth": {
-       "w1": -6.57,
-       "y1": -7.67,
-       "y5": 84.81,
-       "as_of": "2026-12-14"
+       "w1": -6.61,
+       "y1": -7.46,
+       "y5": 82.04,
+       "as_of": "2026-12-16"
       },
       "facts": {
        "name": "JPMorgan Chase & Co.",
        "currency": "USD",
-       "price": 290.41,
-       "market_cap": 771215589376,
+       "price": 292.01,
+       "market_cap": 775464615936,
        "country": "United States",
        "industry": "Banks - Diversified",
        "website": "https://www.jpmorganchase.com",
@@ -1915,8 +1911,8 @@
         "rating": "Buy",
         "mean": 2.0,
         "analysts": 24,
-        "target_mean": 372.92,
-        "upside": 28.4,
+        "target_mean": 371.83,
+        "upside": 27.3,
         "breakdown": {
          "buy": 16,
          "hold": 11,
@@ -1953,194 +1949,199 @@
       }
      },
      {
-      "headline": "BlackRock markets swaps-based trader fund to reduce investor taxes",
-      "company": "BlackRock, Inc.",
-      "ticker": "BLK",
+      "headline": "Visa Tap to Phone Surpasses 1 Billion Transactions Globally",
+      "company": "Visa Inc.",
+      "ticker": "V",
       "country": "United States",
-      "profile": "BlackRock is the world's largest asset management corporation, providing investment, risk management, and advisory services globally from the United States.",
-      "why_it_matters": "Innovative tax-loss generation products highlight how asset managers use complex derivatives to compete for high-net-worth capital in a tax-sensitive wealth management market.",
+      "profile": "Visa Inc. is the world's largest payment card network processor, operating digital payment infrastructure across more than 200 countries and territories.",
+      "why_it_matters": "Crossing one billion transactions validates software-based mobile point-of-sale adoption, broadening Visa's payment terminal base into smaller merchants and driving incremental transaction fee volume.",
       "what_happened": {
-       "strategy": "BlackRock sought to innovate product offerings by designing tax-efficient investment vehicles for high-net-worth clients.",
-       "event": "BlackRock began marketing a hedge fund utilizing swaps to generate ordinary losses that investors can use to cut income taxes.",
-       "why": "Asset managers continually develop specialized tax-reduction strategies to attract taxable wealth and retain clients seeking after-tax returns."
+       "strategy": "Visa has aggressively expanded contactless digital acceptance by turning everyday merchant smartphones into payment terminals without requiring specialized point-of-sale hardware.",
+       "event": "Visa's Tap to Phone technology surpassed one billion transactions globally in 2026, supported across 25 million active mobile devices in over 100 market segments.",
+       "why": "Businesses increasingly adopt compatible mobile devices as an accessible, cost-effective way to accept contactless payments from consumers worldwide."
       },
       "jargon": [
        {
-        "term": "swaps",
-        "plain": "Financial contracts where two parties exchange cash flows or financial instruments based on specific conditions."
+        "term": "point-of-sale",
+        "plain": "The physical place or electronic machine where a customer pays a merchant for goods or services."
        },
        {
-        "term": "ordinary losses",
-        "plain": "Losses that can be used to offset regular income to reduce overall tax liability."
-       },
-       {
-        "term": "derivatives",
-        "plain": "Financial contracts whose value depends on the performance of an underlying asset, index, or rate."
+        "term": "contactless payments",
+        "plain": "A payment method using short-range wireless communication where a card or phone is tapped rather than swiped."
        }
       ],
-      "url": "https://finance.yahoo.com/markets/options/articles/market-chatter-blackrock-pitches-swaps-202902293.html",
-      "source": "MT Newswires",
+      "url": "https://finance.yahoo.com/small-business/articles/billion-reasons-tap-visa-tap-130000319.html",
+      "source": "Business Wire",
       "image": null,
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "related": [
-       "BLK"
+       "V"
       ],
       "link_verified": true,
-      "symbol": "BLK",
+      "symbol": "V",
       "growth": {
-       "w1": -5.45,
-       "y1": -1.55,
-       "y5": 18.83,
-       "as_of": "2026-12-14"
+       "w1": -4.72,
+       "y1": 21.4,
+       "y5": 95.44,
+       "as_of": "2026-12-16"
       },
       "facts": {
-       "name": "BlackRock, Inc.",
+       "name": "Visa Inc.",
        "currency": "USD",
-       "price": 1061.13,
-       "market_cap": 163863330816,
+       "price": 418.96,
+       "market_cap": 781066764288,
        "country": "United States",
-       "industry": "Asset Management",
-       "website": "https://www.blackrock.com",
-       "logo": "https://www.google.com/s2/favicons?domain=blackrock.com&sz=128",
+       "industry": "Credit Services",
+       "website": "https://corporate.visa.com",
+       "logo": "https://www.google.com/s2/favicons?domain=corporate.visa.com&sz=128",
        "exchange": "NYSE",
        "partial": false,
        "consensus": {
         "rating": "Strong Buy",
-        "mean": 1.37,
-        "analysts": 18,
-        "target_mean": 1380.33,
-        "upside": 30.1,
+        "mean": 1.48,
+        "analysts": 38,
+        "target_mean": 458.29,
+        "upside": 9.4,
         "breakdown": {
-         "buy": 18,
-         "hold": 1,
-         "sell": 0
+         "buy": 37,
+         "hold": 4,
+         "sell": 1
         }
        },
-       "ratings_ticker": "BLK",
+       "ratings_ticker": "V",
        "ratings": [
         {
-         "firm": "Evercore ISI Group",
+         "firm": "Bernstein",
          "grade": "Outperform",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-06",
-         "target": 1315.0
+         "date": "2026-11-11",
+         "target": 486.0
         },
         {
-         "firm": "TD Cowen",
+         "firm": "Citigroup",
          "grade": "Buy",
          "rating": "buy",
-         "action": "up",
-         "date": "2026-10-20",
-         "target": 1405.0
+         "action": "main",
+         "date": "2026-11-10",
+         "target": 490.0
         },
         {
-         "firm": "BMO Capital",
-         "grade": "Outperform",
+         "firm": "Truist Securities",
+         "grade": "Buy",
          "rating": "buy",
          "action": "main",
-         "date": "2026-10-19",
-         "target": 1350.0
+         "date": "2026-11-05",
+         "target": 470.0
         }
        ]
       }
      },
      {
-      "headline": "BlackRock's ETIF addresses redemption pressures in private credit",
-      "company": "BlackRock, Inc.",
-      "ticker": "BLK",
+      "headline": "Coinbase Tokenizes 11 BlackRock iShares ETFs on Base Network",
+      "company": "Coinbase Global, Inc.",
+      "ticker": "COIN",
       "country": "United States",
-      "profile": "BlackRock is the world's largest asset management corporation, providing investment, risk management, and advisory services globally from the United States.",
-      "why_it_matters": "Liquidity management challenges in private credit funds are critical for asset managers, as redemption squeezes test alternative fund structures and investor confidence in private markets.",
+      "profile": "Coinbase Global, Inc. operates a leading digital asset exchange and developer platform for decentralized blockchain applications in the United States.",
+      "why_it_matters": "Tokenizing major exchange-traded funds onto public blockchains bridges traditional asset management with decentralized finance, potentially unlocking round-the-clock trading and new asset flows for Coinbase.",
       "what_happened": {
-       "strategy": "Fund managers sought solutions to liquidity imbalances as investor withdrawal requests surged in semi-liquid private credit vehicles.",
-       "event": "BlackRock's Exchange-Traded Interval Fund structure was highlighted as an effective solution to alleviate private credit redemption squeezes.",
-       "why": "Heavy redemption requests swamped semi-liquid private credit funds, leaving managers with shrinking vehicles and backlogged withdrawal queues."
+       "strategy": "Coinbase has focused on expanding blockchain-based financial rails by bringing traditional institutional assets and funds directly onchain.",
+       "event": "Coinbase launched tokens on its Base network tied to 11 BlackRock iShares ETFs, each backed 1:1 by an ETF share held in trust.",
+       "why": "The offering enables eligible users to trade S&P 500, gold, and bitcoin ETF exposures around the clock on decentralized applications."
       },
       "jargon": [
        {
-        "term": "private credit",
-        "plain": "Loans made to companies by non-bank financial institutions rather than traditional commercial banks."
+        "term": "tokenizes",
+        "plain": "Converts ownership rights of a real-world financial asset into a digital unit tracked on a blockchain."
        },
        {
-        "term": "Exchange-Traded Interval Fund",
-        "plain": "A type of closed-end fund that periodically offers to buy back a set percentage of its shares from investors."
+        "term": "held in trust",
+        "plain": "Assets kept securely by an independent custodian for the legal benefit of token buyers."
        },
        {
-        "term": "redemption squeeze",
-        "plain": "A situation where too many investors try to withdraw money simultaneously from a fund with illiquid assets."
+        "term": "decentralized applications",
+        "plain": "Digital programs that run autonomously on a blockchain network rather than on single corporate servers."
        }
       ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/blackrocks-etif-provides-elegant-solution-231710858.html",
-      "source": "Pitchbook",
-      "image": "https://media.zenfs.com/en/pitchbook_790/85cf95952dfe188c62ddaaf7b098dc00.jpg",
-      "published": "2026-12-15",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-puts-p-500-gold-101113740.html",
+      "source": "Unchained",
+      "image": "https://media.zenfs.com/en/unchained_510/494430669887a81a58f64712b35439b7.png",
+      "published": "2026-12-17",
       "related": [
+       "COIN",
+       "GC=F",
+       "BTC-USD",
        "BLK",
-       "APO"
+       "ETH-USD",
+       "^NDX",
+       "IVV",
+       "IAU",
+       "TLT",
+       "IBIT",
+       "^GSPC",
+       "SI=F"
       ],
       "link_verified": true,
-      "symbol": "BLK",
+      "symbol": "COIN",
       "growth": {
-       "w1": -5.45,
-       "y1": -1.55,
-       "y5": 18.83,
-       "as_of": "2026-12-14"
+       "w1": -19.39,
+       "y1": -65.73,
+       "y5": -64.98,
+       "as_of": "2026-12-16"
       },
       "facts": {
-       "name": "BlackRock, Inc.",
+       "name": "Coinbase Global, Inc.",
        "currency": "USD",
-       "price": 1061.13,
-       "market_cap": 163863330816,
+       "price": 86.57,
+       "market_cap": 22920568832,
        "country": "United States",
-       "industry": "Asset Management",
-       "website": "https://www.blackrock.com",
-       "logo": "https://www.google.com/s2/favicons?domain=blackrock.com&sz=128",
-       "exchange": "NYSE",
+       "industry": "Financial Data & Stock Exchanges",
+       "website": "https://www.coinbase.com",
+       "logo": "https://www.google.com/s2/favicons?domain=coinbase.com&sz=128",
+       "exchange": "NasdaqGS",
        "partial": false,
        "consensus": {
-        "rating": "Strong Buy",
-        "mean": 1.37,
-        "analysts": 18,
-        "target_mean": 1380.33,
-        "upside": 30.1,
+        "rating": "Buy",
+        "mean": 1.82,
+        "analysts": 35,
+        "target_mean": 175.28,
+        "upside": 102.5,
         "breakdown": {
-         "buy": 18,
-         "hold": 1,
-         "sell": 0
+         "buy": 27,
+         "hold": 10,
+         "sell": 2
         }
        },
-       "ratings_ticker": "BLK",
+       "ratings_ticker": "COIN",
        "ratings": [
         {
-         "firm": "Evercore ISI Group",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-06",
-         "target": 1315.0
+         "firm": "B. Riley Securities",
+         "grade": "Neutral",
+         "rating": "hold",
+         "action": "reit",
+         "date": "2026-11-12",
+         "target": 150.0
         },
         {
-         "firm": "TD Cowen",
+         "firm": "Freedom Broker",
          "grade": "Buy",
          "rating": "buy",
-         "action": "up",
-         "date": "2026-10-20",
-         "target": 1405.0
+         "action": "main",
+         "date": "2026-11-07",
+         "target": 175.0
         },
         {
-         "firm": "BMO Capital",
+         "firm": "Keefe, Bruyette & Woods",
          "grade": "Outperform",
          "rating": "buy",
          "action": "main",
-         "date": "2026-10-19",
-         "target": 1350.0
+         "date": "2026-11-03",
+         "target": 221.0
         }
        ]
       }
      }
-    ],
-    "stale": true
+    ]
    },
    "XLV": {
     "name": "Health Care",
@@ -4471,5 +4472,6 @@
    "gemini-3.8-flash-tts",
    "gemini-3.8-flash-lite-tts"
   ]
- }
+ },
+ "catchup_at": "2026-12-17T10:54:00Z"
 }

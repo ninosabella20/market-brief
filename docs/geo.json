@@ -4,8 +4,7 @@
   "census": {
    "key": "set",
    "2026-11": "exports 204 '' | imports 204 ''",
-   "2026-10": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
-   "2026-09": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"1847530728674\",\"2026-09\"], [\"0003\",\"EUROPEAN UNION\",\"344184157103\",\"2026-09\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"41980632'",
+   "2026-10": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"2074689660709\",\"2026-10\"], [\"0003\",\"EUROPEAN UNION\",\"387961066801\",\"2026-10\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"47482156'",
    "rows": "249 export rows / 249 names"
   },
   "tic": {
@@ -31,6 +30,8 @@
    ]
   },
   "worldbank": {
+   "error1": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=120)",
+   "error2": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=120)",
    "status": 200,
    "found": 11
   }
@@ -39,14 +40,14 @@
   {
    "code": "eu",
    "name": "European Union",
-   "score": 88.7,
+   "score": 88.6,
    "numbers": {
-    "us_exports_b": 344.2,
-    "us_imports_b": 419.8,
-    "trade_b": 764.0,
-    "balance_b": -75.6,
+    "us_exports_b": 388.0,
+    "us_imports_b": 474.8,
+    "trade_b": 862.8,
+    "balance_b": -86.9,
     "treasuries_b": 1694.9,
-    "gdp_b": 21243.0
+    "gdp_b": 21325.0
    },
    "rank": 1,
    "profile": {
@@ -98,11 +99,11 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Eli Lilly received European approval for its oral GLP-1 pill to treat type 2 diabetes.",
+    "line": "US Treasury yields climbed alongside European bond yields ahead of upcoming interest rate decisions from the ECB and Bank of England.",
     "links": [
      {
-      "title": "Eli Lilly’s GLP-1 Pill Receives Approval to Treat Type 2 Diabetes in Europe",
-      "url": "https://finance.yahoo.com/m/71f3b7eb-bd22-3b2a-afee-740c57a28a6d/eli-lilly%E2%80%99s-glp-1-pill.html",
+      "title": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions",
+      "url": "https://finance.yahoo.com/m/0215de74-e024-3885-9592-e737571a16b8/treasury%2C-european-bond.html",
       "publisher": "The Wall Street Journal"
      }
     ]
@@ -111,12 +112,12 @@
   {
    "code": "cn",
    "name": "China",
-   "score": 59.5,
+   "score": 59.7,
    "numbers": {
-    "us_exports_b": 83.5,
-    "us_imports_b": 215.0,
-    "trade_b": 298.5,
-    "balance_b": -131.5,
+    "us_exports_b": 95.7,
+    "us_imports_b": 247.8,
+    "trade_b": 343.5,
+    "balance_b": -152.1,
     "treasuries_b": 558.7,
     "gdp_b": 19498.0
    },
@@ -171,17 +172,17 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Semiconductor stocks rallied after China reported that Trump signaled a willingness to cooperate and allow increased US chip sales.",
+    "line": "PetroChina locked in 20 years of US LNG supply, while the US signaled plans to raise limits on Nvidia chip sales to China.",
     "links": [
      {
-      "title": "China Says Trump Backs Increased US Chip Sales. That Lifted the AI Trade.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/china-says-trump-backs-increased-211325743.html",
-      "publisher": "Investopedia"
+      "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-h200-most-advanced-chip-093331368.html",
+      "publisher": "Reuters"
      },
      {
-      "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
-      "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
-      "publisher": "Yahoo Finance"
+      "title": "China's PetroChina locks in 20 years of US LNG as Trump pitches crude sales to Beijing",
+      "url": "https://finance.yahoo.com/energy/articles/chinas-petrochina-locks-20-years-045126411.html",
+      "publisher": "IntelliNews"
      }
     ]
    }
@@ -191,12 +192,12 @@
    "name": "Mexico",
    "score": 53.9,
    "numbers": {
-    "us_exports_b": 297.6,
-    "us_imports_b": 481.6,
-    "trade_b": 779.2,
-    "balance_b": -184.0,
+    "us_exports_b": 334.2,
+    "us_imports_b": 548.6,
+    "trade_b": 882.9,
+    "balance_b": -214.4,
     "treasuries_b": null,
-    "gdp_b": 1833.0
+    "gdp_b": 1835.0
    },
    "rank": 3,
    "profile": {
@@ -255,14 +256,14 @@
   {
    "code": "ca",
    "name": "Canada",
-   "score": 49.7,
+   "score": 49.3,
    "numbers": {
-    "us_exports_b": 264.0,
-    "us_imports_b": 304.6,
-    "trade_b": 568.6,
-    "balance_b": -40.5,
+    "us_exports_b": 294.2,
+    "us_imports_b": 339.6,
+    "trade_b": 633.8,
+    "balance_b": -45.4,
     "treasuries_b": 429.9,
-    "gdp_b": 2320.0
+    "gdp_b": 2321.0
    },
    "rank": 4,
    "profile": {
@@ -316,7 +317,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Canada and the United States are scheduled to hold trade agreement negotiations in the coming days.",
+    "line": "Canada and the US are set to hold bilateral trade deal negotiations in the coming days.",
     "links": [
      {
       "title": "Carney says Canada, US will have talks on a trade deal in coming days",
@@ -331,10 +332,10 @@
    "name": "Japan",
    "score": 44.3,
    "numbers": {
-    "us_exports_b": 74.9,
-    "us_imports_b": 108.7,
-    "trade_b": 183.6,
-    "balance_b": -33.8,
+    "us_exports_b": 84.9,
+    "us_imports_b": 122.0,
+    "trade_b": 206.9,
+    "balance_b": -37.0,
     "treasuries_b": 1094.0,
     "gdp_b": 4435.0
    },
@@ -387,16 +388,11 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Altria and Japan Tobacco increased their joint takeover offer for Imperial Brands to approximately $48 per share.",
+    "line": "Imperial Brands rejected a $36.77 billion joint takeover bid from Altria and Japan Tobacco.",
     "links": [
      {
-      "title": "Imperial Brands Rejects a Takeover Bid From Altria and Japan Tobacco",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-rejects-takeover-bid-194820688.html",
-      "publisher": "24/7 Wall St."
-     },
-     {
-      "title": "Update: Altria, Japan Tobacco Raise Latest Offer for Imperial Brands to About $48 Per Share",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/altria-japan-tobacco-raise-latest-175105020.html",
+      "title": "Altria, Japan Tobacco's $36.77 Billion Takeover Offer for Imperial Brands Rejected",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/altria-japan-tobacco-apos-36-085254394.html",
       "publisher": "MT Newswires"
      }
     ]
@@ -405,12 +401,12 @@
   {
    "code": "tw",
    "name": "Taiwan",
-   "score": 42.5,
+   "score": 42.7,
    "numbers": {
-    "us_exports_b": 44.2,
-    "us_imports_b": 215.3,
-    "trade_b": 259.5,
-    "balance_b": -171.1,
+    "us_exports_b": 50.4,
+    "us_imports_b": 248.4,
+    "trade_b": 298.9,
+    "balance_b": -198.0,
     "treasuries_b": 293.4,
     "gdp_b": 860.0
    },
@@ -465,17 +461,12 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Taiwan Semiconductor advanced after confirming a $23 billion Texas factory amid surging demand and US-China chip talks.",
+    "line": "Applied Materials stock gained an AI sales boost driven by growing demand in Taiwan.",
     "links": [
      {
-      "title": "Taiwan Semiconductor Soars 5% on Trump-Xi Chip Talks, $22.6 Billion Texas Plant: CEO Cites “Immense Market Demand”",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-soars-5-trump-221924101.html",
-      "publisher": "TIKR"
-     },
-     {
-      "title": "TSMC Is Bringing Its $23 Billion Chip Factory to Texas",
-      "url": "https://finance.yahoo.com/technology/articles/tsmc-bringing-23-billion-chip-211117645.html",
-      "publisher": "Moby"
+      "title": "Applied Materials Stock Gets An AI Sales Boost As Taiwan Demand Grows",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stock-gets-ai-042256703.html",
+      "publisher": "Simply Wall St."
      }
     ]
    }
@@ -485,12 +476,12 @@
    "name": "United Kingdom",
    "score": 34.1,
    "numbers": {
-    "us_exports_b": 84.4,
-    "us_imports_b": 49.8,
-    "trade_b": 134.1,
-    "balance_b": 34.6,
+    "us_exports_b": 94.4,
+    "us_imports_b": 55.9,
+    "trade_b": 150.3,
+    "balance_b": 38.5,
     "treasuries_b": 944.9,
-    "gdp_b": 4003.0
+    "gdp_b": 4009.0
    },
    "rank": 7,
    "profile": {
@@ -549,14 +540,14 @@
   {
    "code": "in",
    "name": "India",
-   "score": 24.8,
+   "score": 24.7,
    "numbers": {
-    "us_exports_b": 39.3,
-    "us_imports_b": 76.9,
-    "trade_b": 116.1,
-    "balance_b": -37.6,
+    "us_exports_b": 44.2,
+    "us_imports_b": 86.8,
+    "trade_b": 131.0,
+    "balance_b": -42.6,
     "treasuries_b": 222.6,
-    "gdp_b": 3956.0
+    "gdp_b": 3909.0
    },
    "rank": 8,
    "profile": {
@@ -609,7 +600,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Meta shares climbed after its Muse AI agent launched to 500 million WhatsApp users in India.",
+    "line": "Meta stock rose 1.84% as the company expanded its Muse AI agent to 500 million WhatsApp users in India.",
     "links": [
      {
       "title": "Meta Stocks Rise 1.84% as Muse AI Agent Reaches India's 500 Million WhatsApp Users",
@@ -624,12 +615,12 @@
    "name": "Saudi Arabia",
    "score": 23.9,
    "numbers": {
-    "us_exports_b": 12.5,
-    "us_imports_b": 7.2,
-    "trade_b": 19.7,
-    "balance_b": 5.2,
+    "us_exports_b": 14.0,
+    "us_imports_b": 8.1,
+    "trade_b": 22.1,
+    "balance_b": 5.9,
     "treasuries_b": 122.0,
-    "gdp_b": 1277.0
+    "gdp_b": 1274.0
    },
    "rank": 9,
    "profile": {
@@ -682,7 +673,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "US officials signaled Nvidia chip sales to Saudi Arabia can proceed, while Lockheed Martin moved toward a potential $24 billion Saudi F-35 agreement.",
+    "line": "US officials signaled Nvidia chip sales to Saudi Arabia can continue, while Lockheed Martin potentially neared a $24 billion Saudi F-35 agreement.",
     "links": [
      {
       "title": "Rubio, Stephen Miller Signal Nvidia Chip Sales to Saudi Arabia Can Continue — But There’s a Catch",
@@ -703,9 +694,9 @@
    "score": 19.4,
    "numbers": {
     "us_exports_b": 0.5,
-    "us_imports_b": 2.4,
-    "trade_b": 2.9,
-    "balance_b": -2.0,
+    "us_imports_b": 2.8,
+    "trade_b": 3.3,
+    "balance_b": -2.3,
     "treasuries_b": null,
     "gdp_b": 2561.0
    },
@@ -801,7 +792,7 @@
   }
  },
  "data_as_of": {
-  "trade": "Jan-Sep 2026",
+  "trade": "Jan-Oct 2026",
   "treasuries": "2026-10",
   "gdp": "World Bank 2025 (Taiwan approx.)"
  },
@@ -812,8 +803,8 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-14T05:25:03Z",
- "week_updated_at": "2026-12-17T05:12:05Z",
- "generated_at": "2026-12-17T05:12:05Z",
+ "week_updated_at": "2026-12-17T11:02:15Z",
+ "generated_at": "2026-12-17T11:02:15Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.8-flash": 1
@@ -822,47 +813,47 @@
  },
  "raw": {
   "trade": {
-   "as_of": "Jan-Sep 2026",
+   "as_of": "Jan-Oct 2026",
    "values": {
     "cn": {
-     "exports": 83516774979.0,
-     "imports": 215008592978.0
+     "exports": 95729866699.0,
+     "imports": 247790812322.0
     },
     "ca": {
-     "exports": 264039032991.0,
-     "imports": 304564918147.0
+     "exports": 294188674108.0,
+     "imports": 339610650410.0
     },
     "mx": {
-     "exports": 297567268136.0,
-     "imports": 481586248393.0
+     "exports": 334222964305.0,
+     "imports": 548630223619.0
     },
     "eu": {
-     "exports": 344184157103.0,
-     "imports": 419806320158.0
+     "exports": 387961066801.0,
+     "imports": 474821562677.0
     },
     "jp": {
-     "exports": 74902499049.0,
-     "imports": 108702924816.0
+     "exports": 84931918557.0,
+     "imports": 121967587214.0
     },
     "tw": {
-     "exports": 44211452672.0,
-     "imports": 215331976377.0
+     "exports": 50420298990.0,
+     "imports": 248435881429.0
     },
     "gb": {
-     "exports": 84375394244.0,
-     "imports": 49769823240.0
+     "exports": 94430538341.0,
+     "imports": 55908678672.0
     },
     "in": {
-     "exports": 39259323232.0,
-     "imports": 76883878625.0
+     "exports": 44242405754.0,
+     "imports": 86798689403.0
     },
     "sa": {
-     "exports": 12458670594.0,
-     "imports": 7234437118.0
+     "exports": 13969675390.0,
+     "imports": 8106513159.0
     },
     "ru": {
-     "exports": 450734237.0,
-     "imports": 2411693555.0
+     "exports": 504620026.0,
+     "imports": 2771590197.0
     }
    }
   },
@@ -885,14 +876,14 @@
    "as_of": "World Bank 2025 (Taiwan approx.)",
    "values": {
     "cn": 19498.0393880426,
-    "ca": 2319.8997724259198,
-    "mx": 1832.64136477552,
-    "eu": 21243.2125701633,
+    "ca": 2321.18150674159,
+    "mx": 1835.0393992298798,
+    "eu": 21325.260007167602,
     "jp": 4435.16299997694,
-    "gb": 4002.5875418460096,
-    "in": 3956.0671157716297,
-    "sa": 1276.94293333333,
-    "ru": 2561.31016935874,
+    "gb": 4008.81948693678,
+    "in": 3908.96317879646,
+    "sa": 1273.5546666666698,
+    "ru": 2561.31016935934,
     "us": 30769.7,
     "tw": 860
    }
