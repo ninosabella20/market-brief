@@ -30,8 +30,6 @@
    ]
   },
   "worldbank": {
-   "error1": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=120)",
-   "error2": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=120)",
    "status": 200,
    "found": 11
   }
@@ -47,7 +45,7 @@
     "trade_b": 862.8,
     "balance_b": -86.9,
     "treasuries_b": 1694.9,
-    "gdp_b": 21325.0
+    "gdp_b": 21243.0
    },
    "rank": 1,
    "profile": {
@@ -99,11 +97,16 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "US Treasury yields climbed alongside European bond yields ahead of upcoming interest rate decisions from the ECB and Bank of England.",
+    "line": "The ECB raised interest rates and signaled further hikes, driving global bond yields higher and pointing to policy divergence from the Fed.",
     "links": [
      {
-      "title": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions",
-      "url": "https://finance.yahoo.com/m/0215de74-e024-3885-9592-e737571a16b8/treasury%2C-european-bond.html",
+      "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
+      "url": "https://finance.yahoo.com/economy/policy/articles/boe-rate-pause-ecb-hike-173309819.html",
+      "publisher": "Reuters"
+     },
+     {
+      "title": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
+      "url": "https://finance.yahoo.com/m/0215de74-e024-3885-9592-e737571a16b8/treasury-yields-rise%2C.html",
       "publisher": "The Wall Street Journal"
      }
     ]
@@ -172,17 +175,17 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "PetroChina locked in 20 years of US LNG supply, while the US signaled plans to raise limits on Nvidia chip sales to China.",
+    "line": "Renewed U.S.-China chip talks and easing trade tensions fueled a sharp rally in U.S. semiconductor stocks.",
     "links": [
      {
-      "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-h200-most-advanced-chip-093331368.html",
-      "publisher": "Reuters"
+      "title": "What Is Driving Sandisk (SNDK) Higher On Renewed US China Chip Talks?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/driving-sandisk-sndk-higher-renewed-221153229.html",
+      "publisher": "Simply Wall St."
      },
      {
-      "title": "China's PetroChina locks in 20 years of US LNG as Trump pitches crude sales to Beijing",
-      "url": "https://finance.yahoo.com/energy/articles/chinas-petrochina-locks-20-years-045126411.html",
-      "publisher": "IntelliNews"
+      "title": "Coherent Soars 11%, Lumentum Up 11% as Chip Rally Extends on Easing China Trade Fears",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/coherent-soars-11-lumentum-11-211827598.html",
+      "publisher": "TIKR"
      }
     ]
    }
@@ -197,7 +200,7 @@
     "trade_b": 882.9,
     "balance_b": -214.4,
     "treasuries_b": null,
-    "gdp_b": 1835.0
+    "gdp_b": 1833.0
    },
    "rank": 3,
    "profile": {
@@ -249,8 +252,14 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "U.S.-Mexico freight operators braced for increased trade uncertainty after the G20 summit concluded without an agreement.",
+    "links": [
+     {
+      "title": "No deal at G20: US-Mexico freight braces for more trade uncertainty",
+      "url": "https://finance.yahoo.com/economy/policy/articles/no-deal-g20-us-mexico-201919415.html",
+      "publisher": "FreightWaves"
+     }
+    ]
    }
   },
   {
@@ -263,7 +272,7 @@
     "trade_b": 633.8,
     "balance_b": -45.4,
     "treasuries_b": 429.9,
-    "gdp_b": 2321.0
+    "gdp_b": 2320.0
    },
    "rank": 4,
    "profile": {
@@ -317,14 +326,8 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Canada and the US are set to hold bilateral trade deal negotiations in the coming days.",
-    "links": [
-     {
-      "title": "Carney says Canada, US will have talks on a trade deal in coming days",
-      "url": "https://finance.yahoo.com/news/carney-says-canada-us-talks-205539613.html",
-      "publisher": "Reuters"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -388,12 +391,17 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Imperial Brands rejected a $36.77 billion joint takeover bid from Altria and Japan Tobacco.",
+    "line": "The Bank of Japan raised its benchmark rate to a 31-year high of around 1.5% and signaled further hikes.",
     "links": [
      {
-      "title": "Altria, Japan Tobacco's $36.77 Billion Takeover Offer for Imperial Brands Rejected",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/altria-japan-tobacco-apos-36-085254394.html",
-      "publisher": "MT Newswires"
+      "title": "Bank of Japan raises rates to 31-year high, signals more hikes",
+      "url": "https://finance.yahoo.com/economy/policy/articles/bank-japan-raise-rates-31-001758137.html",
+      "publisher": "Reuters"
+     },
+     {
+      "title": "Japan's central bank raises its benchmark interest rate to around 1.5%",
+      "url": "https://finance.yahoo.com/economy/policy/articles/japans-central-bank-raises-benchmark-030106810.html",
+      "publisher": "Associated Press"
      }
     ]
    }
@@ -461,12 +469,17 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Applied Materials stock gained an AI sales boost driven by growing demand in Taiwan.",
+    "line": "TSMC committed to a $22.6 billion 2-nanometer fab in Texas, driving gains across U.S. semiconductor and equipment stocks.",
     "links": [
      {
-      "title": "Applied Materials Stock Gets An AI Sales Boost As Taiwan Demand Grows",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stock-gets-ai-042256703.html",
-      "publisher": "Simply Wall St."
+      "title": "Taiwan Semi Locks in on Texas County For $22.6 Billion Project",
+      "url": "https://finance.yahoo.com/technology/articles/taiwan-semi-locks-texas-county-193419816.html",
+      "publisher": "Motley Fool"
+     },
+     {
+      "title": "TSMC Stocks Rise 4.72% After $22.6 Billion Texas 2-Nanometer Fab Plan",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-rise-4-72-160515407.html",
+      "publisher": "GuruFocus.com"
      }
     ]
    }
@@ -481,7 +494,7 @@
     "trade_b": 150.3,
     "balance_b": 38.5,
     "treasuries_b": 944.9,
-    "gdp_b": 4009.0
+    "gdp_b": 4003.0
    },
    "rank": 7,
    "profile": {
@@ -540,14 +553,14 @@
   {
    "code": "in",
    "name": "India",
-   "score": 24.7,
+   "score": 24.8,
    "numbers": {
     "us_exports_b": 44.2,
     "us_imports_b": 86.8,
     "trade_b": 131.0,
     "balance_b": -42.6,
     "treasuries_b": 222.6,
-    "gdp_b": 3909.0
+    "gdp_b": 3956.0
    },
    "rank": 8,
    "profile": {
@@ -600,11 +613,11 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Meta stock rose 1.84% as the company expanded its Muse AI agent to 500 million WhatsApp users in India.",
+    "line": "Meta stock rose following the rollout of its new Muse AI agent targeting 500 million WhatsApp users in India.",
     "links": [
      {
-      "title": "Meta Stocks Rise 1.84% as Muse AI Agent Reaches India's 500 Million WhatsApp Users",
-      "url": "https://finance.yahoo.com/technology/ai/articles/meta-stocks-rise-1-84-184046702.html",
+      "title": "Meta Stock Rises as New Muse AI Agent Targets India's 500 Million WhatsApp Users",
+      "url": "https://finance.yahoo.com/technology/ai/articles/meta-stock-rises-muse-ai-134422207.html",
       "publisher": "GuruFocus.com"
      }
     ]
@@ -620,7 +633,7 @@
     "trade_b": 22.1,
     "balance_b": 5.9,
     "treasuries_b": 122.0,
-    "gdp_b": 1274.0
+    "gdp_b": 1277.0
    },
    "rank": 9,
    "profile": {
@@ -673,7 +686,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "US officials signaled Nvidia chip sales to Saudi Arabia can continue, while Lockheed Martin potentially neared a $24 billion Saudi F-35 agreement.",
+    "line": "U.S. officials signaled Nvidia chip sales to Saudi Arabia can continue, while Lockheed Martin eyed a potential $24 billion Saudi fighter jet deal.",
     "links": [
      {
       "title": "Rubio, Stephen Miller Signal Nvidia Chip Sales to Saudi Arabia Can Continue — But There’s a Catch",
@@ -776,16 +789,16 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "Mega-cap chipmakers pushed US equity indexes higher even as Treasury yields climbed following fresh economic data and the dollar surged.",
+   "line": "U.S. equity indexes jumped as semiconductor mega-caps rallied, while Treasury yields and crude oil surged.",
    "links": [
     {
-     "title": "U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed",
-     "url": "https://finance.yahoo.com/m/220b17f7-e893-3c86-b1a2-22914eb53bcc/u.s.-treasury-yields-rise.html",
-     "publisher": "The Wall Street Journal"
+     "title": "Update: US Equity Indexes Jump as Semiconductor Mega-Caps Rally Amid Gains in Treasury Yields, Crude Oil",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-semiconductor-221258722.html",
+     "publisher": "MT Newswires"
     },
     {
-     "title": "Update: Mega-Cap Chipmakers Push US Equity Indexes Higher Amid Rising Treasury Yields, Surging Dollar",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/mega-cap-chipmakers-push-us-205203931.html",
+     "title": "Update: Chipmakers Propel US Equity Indexes Amid Surging Treasury Yields",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/chipmakers-propel-us-equity-indexes-205733962.html",
      "publisher": "MT Newswires"
     }
    ]
@@ -803,8 +816,8 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-14T05:25:03Z",
- "week_updated_at": "2026-12-17T11:02:15Z",
- "generated_at": "2026-12-17T11:02:15Z",
+ "week_updated_at": "2026-12-18T05:23:44Z",
+ "generated_at": "2026-12-18T05:23:44Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.8-flash": 1
@@ -876,14 +889,14 @@
    "as_of": "World Bank 2025 (Taiwan approx.)",
    "values": {
     "cn": 19498.0393880426,
-    "ca": 2321.18150674159,
-    "mx": 1835.0393992298798,
-    "eu": 21325.260007167602,
+    "ca": 2319.8997724259198,
+    "mx": 1832.64136477552,
+    "eu": 21243.2125701633,
     "jp": 4435.16299997694,
-    "gb": 4008.81948693678,
-    "in": 3908.96317879646,
-    "sa": 1273.5546666666698,
-    "ru": 2561.31016935934,
+    "gb": 4002.5875418460096,
+    "in": 3956.0671157716297,
+    "sa": 1276.94293333333,
+    "ru": 2561.31016935874,
     "us": 30769.7,
     "tw": 860
    }
