@@ -3,9 +3,12 @@
  "debug": {
   "census": {
    "key": "set",
-   "2026-11": "exports 204 '' | imports 204 ''",
-   "2026-10": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"2074689660709\",\"2026-10\"], [\"0003\",\"EUROPEAN UNION\",\"387961066801\",\"2026-10\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"47482156'",
-   "rows": "249 export rows / 249 names"
+   "2026-11": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
+   "2026-10": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
+   "2026-09": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
+   "2026-08": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
+   "2026-07": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
+   "2026-06": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)"
   },
   "tic": {
    "slt_table5.txt": 200,
@@ -30,8 +33,10 @@
    ]
   },
   "worldbank": {
-   "status": 200,
-   "found": 11
+   "status": 502,
+   "error1": "Expecting value: line 1 column 1 (char 0)",
+   "error2": "Expecting value: line 1 column 1 (char 0)",
+   "error3": "Expecting value: line 1 column 1 (char 0)"
   }
  },
  "players": [
@@ -97,19 +102,8 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "The ECB raised interest rates and signaled further hikes, driving global bond yields higher and pointing to policy divergence from the Fed.",
-    "links": [
-     {
-      "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
-      "url": "https://finance.yahoo.com/economy/policy/articles/boe-rate-pause-ecb-hike-173309819.html",
-      "publisher": "Reuters"
-     },
-     {
-      "title": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
-      "url": "https://finance.yahoo.com/m/0215de74-e024-3885-9592-e737571a16b8/treasury-yields-rise%2C.html",
-      "publisher": "The Wall Street Journal"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -175,17 +169,12 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Renewed U.S.-China chip talks and easing trade tensions fueled a sharp rally in U.S. semiconductor stocks.",
+    "line": "The Port of Los Angeles is set to break container volume records following a US-China trade truce.",
     "links": [
      {
-      "title": "What Is Driving Sandisk (SNDK) Higher On Renewed US China Chip Talks?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/driving-sandisk-sndk-higher-renewed-221153229.html",
-      "publisher": "Simply Wall St."
-     },
-     {
-      "title": "Coherent Soars 11%, Lumentum Up 11% as Chip Rally Extends on Easing China Trade Fears",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/coherent-soars-11-lumentum-11-211827598.html",
-      "publisher": "TIKR"
+      "title": "Los Angeles container port set to break volume record after US-China trade truce",
+      "url": "https://finance.yahoo.com/economy/policy/articles/los-angeles-container-port-set-191119926.html",
+      "publisher": "Reuters"
      }
     ]
    }
@@ -252,7 +241,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "U.S.-Mexico freight operators braced for increased trade uncertainty after the G20 summit concluded without an agreement.",
+    "line": "US-Mexico freight sectors face renewed trade uncertainty after failing to reach a deal at the G20.",
     "links": [
      {
       "title": "No deal at G20: US-Mexico freight braces for more trade uncertainty",
@@ -326,8 +315,14 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Canada is nearing a tariff reduction deal with the United States, according to Prime Minister Carney.",
+    "links": [
+     {
+      "title": "Canada nearing tariff reduction deal with U.S., Carney says",
+      "url": "https://finance.yahoo.com/economy/policy/articles/canada-nearing-tariff-reduction-deal-021716659.html",
+      "publisher": "Investing.com"
+     }
+    ]
    }
   },
   {
@@ -391,17 +386,12 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "The Bank of Japan raised its benchmark rate to a 31-year high of around 1.5% and signaled further hikes.",
+    "line": "The Bank of Japan raised interest rates, leaving the yen lower and propelling the US dollar on its best run since 2023.",
     "links": [
      {
-      "title": "Bank of Japan raises rates to 31-year high, signals more hikes",
-      "url": "https://finance.yahoo.com/economy/policy/articles/bank-japan-raise-rates-31-001758137.html",
+      "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/yen-holds-ground-boj-delivers-034403392.html",
       "publisher": "Reuters"
-     },
-     {
-      "title": "Japan's central bank raises its benchmark interest rate to around 1.5%",
-      "url": "https://finance.yahoo.com/economy/policy/articles/japans-central-bank-raises-benchmark-030106810.html",
-      "publisher": "Associated Press"
      }
     ]
    }
@@ -469,17 +459,17 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "TSMC committed to a $22.6 billion 2-nanometer fab in Texas, driving gains across U.S. semiconductor and equipment stocks.",
+    "line": "TSMC is planning a $23 billion Texas chip campus as US officials target domestic production of 40-50% of advanced chips.",
     "links": [
      {
-      "title": "Taiwan Semi Locks in on Texas County For $22.6 Billion Project",
-      "url": "https://finance.yahoo.com/technology/articles/taiwan-semi-locks-texas-county-193419816.html",
-      "publisher": "Motley Fool"
+      "title": "Taiwan Semiconductor Manufacturing (TSM) Plans $23 Billion Texas Chip Campus With State Grants",
+      "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-plans-211042899.html",
+      "publisher": "Simply Wall St."
      },
      {
-      "title": "TSMC Stocks Rise 4.72% After $22.6 Billion Texas 2-Nanometer Fab Plan",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-rise-4-72-160515407.html",
-      "publisher": "GuruFocus.com"
+      "title": "America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion",
+      "url": "https://finance.yahoo.com/technology/articles/america-track-manufacture-40-50-194102438.html",
+      "publisher": "TIKR"
      }
     ]
    }
@@ -546,8 +536,19 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "The Bank of England unexpectedly held rates at 4%, breaking with the Federal Reserve and whipsawing gold and bitcoin.",
+    "links": [
+     {
+      "title": "Bank of England Surprises With 5-4 Hold at 4%",
+      "url": "https://finance.yahoo.com/economy/policy/articles/bank-england-surprises-5-4-153040610.html",
+      "publisher": "GuruFocus.com"
+     },
+     {
+      "title": "Pound Slides, Bitcoin and Gold Whipsaw After Bank of England Breaks From the Fed",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/pound-slides-bitcoin-gold-whipsaw-144030207.html",
+      "publisher": "BeInCrypto"
+     }
+    ]
    }
   },
   {
@@ -613,12 +614,12 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Meta stock rose following the rollout of its new Muse AI agent targeting 500 million WhatsApp users in India.",
+    "line": "Indian exporters gained approval under new trade deals reached with the United States, the European Union, and Canada.",
     "links": [
      {
-      "title": "Meta Stock Rises as New Muse AI Agent Targets India's 500 Million WhatsApp Users",
-      "url": "https://finance.yahoo.com/technology/ai/articles/meta-stock-rises-muse-ai-134422207.html",
-      "publisher": "GuruFocus.com"
+      "title": "3 India Export Stocks To Watch After New US EU And Canada Trade Deals",
+      "url": "https://finance.yahoo.com/economy/policy/articles/3-india-export-stocks-watch-211306883.html",
+      "publisher": "Simply Wall St."
      }
     ]
    }
@@ -686,7 +687,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "U.S. officials signaled Nvidia chip sales to Saudi Arabia can continue, while Lockheed Martin eyed a potential $24 billion Saudi fighter jet deal.",
+    "line": "US officials signaled Nvidia chip sales to Saudi Arabia can proceed, while rebounding regional oil output erased Exxon's war premium.",
     "links": [
      {
       "title": "Rubio, Stephen Miller Signal Nvidia Chip Sales to Saudi Arabia Can Continue — But There’s a Catch",
@@ -694,9 +695,9 @@
       "publisher": "Benzinga"
      },
      {
-      "title": "Lockheed Martin Stock: A $24 Billion Saudi F-35 Deal Could Be Coming",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-stock-24-billion-180226950.html",
-      "publisher": "24/7 Wall St."
+      "title": "Bessent: Saudi, UAE and Iraq Output Is Back “to Pre-Conflict Levels.” Exxon’s War Premium Is Gone",
+      "url": "https://finance.yahoo.com/energy/articles/bessent-saudi-uae-iraq-output-130818505.html",
+      "publisher": "TIKR"
      }
     ]
    }
@@ -764,8 +765,19 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Raytheon tapped GM Defense to manufacture Tomahawk missile components, lifting shares of both US defense contractors.",
+    "links": [
+     {
+      "title": "GM Tapped to Make Tomahawk Parts. Why That’s a Good Idea.",
+      "url": "https://finance.yahoo.com/m/695708ad-33bf-3174-852c-1d497ded5ecb/gm-tapped-to-make-tomahawk.html",
+      "publisher": "Barrons.com"
+     },
+     {
+      "title": "RTX, GM Shares Edge Higher As Raytheon Taps GM Defense To Manufacture Tomahawk Missile Components",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rtx-gm-shares-edge-higher-153604724.html",
+      "publisher": "Stocktwits"
+     }
+    ]
    }
   }
  ],
@@ -789,16 +801,16 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "U.S. equity indexes jumped as semiconductor mega-caps rallied, while Treasury yields and crude oil surged.",
+   "line": "US equity indexes climbed as a Big Tech Santa rally outweighed higher Treasury yields and a 21-month high in the dollar.",
    "links": [
     {
-     "title": "Update: US Equity Indexes Jump as Semiconductor Mega-Caps Rally Amid Gains in Treasury Yields, Crude Oil",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-semiconductor-221258722.html",
+     "title": "Update: US Equity Indexes Jump as Big-Tech Software Helps Outweigh Higher Treasury Yields, Stronger Dollar",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-big-213652832.html",
      "publisher": "MT Newswires"
     },
     {
-     "title": "Update: Chipmakers Propel US Equity Indexes Amid Surging Treasury Yields",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/chipmakers-propel-us-equity-indexes-205733962.html",
+     "title": "US Equity Indexes Rise This Week as Santa Rally in Big Tech Defies Higher Treasury Yields, Dollar's 21-Month High",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-week-211621976.html",
      "publisher": "MT Newswires"
     }
    ]
@@ -816,8 +828,8 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-14T05:25:03Z",
- "week_updated_at": "2026-12-18T05:23:44Z",
- "generated_at": "2026-12-18T05:23:44Z",
+ "week_updated_at": "2026-12-19T05:17:28Z",
+ "generated_at": "2026-12-19T05:17:28Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.8-flash": 1
