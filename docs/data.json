@@ -1,8 +1,6 @@
 {
  "generated_at": "2026-12-19T05:01:17Z",
- "notices": [
-  "Stories not refreshed for: Real Estate (showing previous stories where available)."
- ],
+ "notices": [],
  "model": "gemini-3.5-flash-lite",
  "market": {
   "rows": [
@@ -191,7 +189,7 @@
   }
  },
  "stories": {
-  "updated_at": "2026-12-19T05:07:54Z",
+  "updated_at": "2026-12-19T09:59:55Z",
   "sectors": {
    "XLK": {
     "name": "Information Technology",
@@ -3871,32 +3869,32 @@
    },
    "XLRE": {
     "name": "Real Estate",
-    "updated_at": "2026-12-18T05:10:10Z",
+    "updated_at": "2026-12-19T09:59:46Z",
     "items": [
      {
-      "headline": "Realty Income to Reorganize into UPREIT Structure by 2027",
+      "headline": "Realty Income to Reorganize into UPREIT Holding Company Structure by 2027",
       "company": "Realty Income Corporation",
       "ticker": "O",
       "country": "United States",
-      "profile": "Realty Income Corporation is a major S&P 500 real estate investment trust specializing in single-tenant commercial properties under long-term net lease agreements.",
-      "why_it_matters": "The UPREIT format provides Realty Income with tax-advantaged acquisition currency to attract private landlords and acquire substantial portfolios without cash outlays.",
+      "profile": "Realty Income is a large-cap real estate investment trust specializing in freestanding single-tenant commercial properties across North America and Europe.",
+      "why_it_matters": "Adopting an UPREIT structure significantly enhances Realty Income's ability to acquire large private real estate portfolios on a tax-deferred basis, driving external growth without operational disruption.",
       "what_happened": {
-       "strategy": "Realty Income seeks to expand its portfolio through acquisitions of commercial properties under net lease agreements across North America and Europe.",
-       "event": "Realty Income announced plans to reorganize into an UPREIT holding company structure, targeting completion by 2027 to broaden acquisition options.",
-       "why": "The shift allows property owners to contribute assets for operating partnership units, providing tax-deferred exit alternatives for potential real estate sellers."
+       "strategy": "Realty Income sought to expand its acquisition pipeline by acquiring property portfolios directly from private owners seeking tax-efficient transaction structures.",
+       "event": "The company announced plans to reorganize into an UPREIT holding company structure, with completion targeted by 2027.",
+       "why": "The shift aims to expand acquisition options by allowing property owners to contribute assets for operating partnership units rather than paying immediate taxes."
       },
       "jargon": [
        {
         "term": "UPREIT",
-        "plain": "A corporate structure that lets property owners transfer real estate into a trust tax-free in exchange for partnership units."
+        "plain": "An umbrella partnership structure allowing property owners to exchange real estate for partnership shares without triggering immediate tax."
        },
        {
         "term": "operating partnership units",
-        "plain": "Partnership shares that can later be swapped for regular company stock or cash, delaying capital gains taxes."
+        "plain": "Ownership units in an umbrella partnership that can typically be converted into cash or company shares."
        },
        {
-        "term": "net lease",
-        "plain": "A rental agreement where the tenant pays base rent plus operating costs like property taxes, insurance, and maintenance."
+        "term": "real estate investment trust",
+        "plain": "A company that owns or finances income-producing commercial properties and pays out most of its earnings as dividends."
        }
       ],
       "url": "https://finance.yahoo.com/real-estate/articles/realty-income-o-reorganizing-upreit-220807761.html",
@@ -3909,16 +3907,16 @@
       "link_verified": true,
       "symbol": "O",
       "growth": {
-       "w1": 0.05,
-       "y1": 1.49,
-       "y5": -13.51,
-       "as_of": "2026-12-17"
+       "w1": -1.11,
+       "y1": 2.41,
+       "y5": -14.22,
+       "as_of": "2026-12-18"
       },
       "facts": {
        "name": "Realty Income Corporation",
        "currency": "USD",
-       "price": 58.62,
-       "market_cap": 55904653312,
+       "price": 58.14,
+       "market_cap": 55446888448,
        "country": "United States",
        "industry": "REIT - Retail",
        "website": "https://www.realtyincome.com",
@@ -3930,7 +3928,7 @@
         "mean": 2.52,
         "analysts": 21,
         "target_mean": 63.87,
-        "upside": 9.0,
+        "upside": 9.9,
         "breakdown": {
          "buy": 7,
          "hold": 17,
@@ -3967,25 +3965,89 @@
       }
      },
      {
+      "headline": "Dream Industrial REIT Completes C$300 Million Debenture Issue",
+      "company": "Dream Industrial Real Estate Investment Trust",
+      "ticker": "DIR-UN.TO",
+      "country": "Canada",
+      "profile": "Dream Industrial REIT is an open-ended real estate investment trust that owns and operates industrial and logistics properties across Canada, the U.S., and Europe.",
+      "why_it_matters": "The C$300 million debt raise strengthens liquidity and refinancing capacity for the industrial landlord, clarifying its cost of capital amid fluctuating market interest rates.",
+      "what_happened": {
+       "strategy": "Dream Industrial REIT maintained an ongoing capital management strategy to fund its portfolio of industrial logistics and distribution properties.",
+       "event": "The trust completed an issue of C$300 million in debentures, while its unit price traded around C$13.01.",
+       "why": "The debenture issue secures debt financing to support the trust's ongoing capital needs and fund the cash flow it expects to generate."
+      },
+      "jargon": [
+       {
+        "term": "debenture",
+        "plain": "A type of long-term debt issued by a company that is backed by general credit rather than collateral."
+       },
+       {
+        "term": "real estate investment trust",
+        "plain": "A company that owns or operates income-generating real estate and passes most profits directly to investors."
+       }
+      ],
+      "url": "https://finance.yahoo.com/real-estate/articles/dream-industrial-real-estate-investment-011231553.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/184fe5eb62dd4a51a10b55a844abdd82.jpg",
+      "published": "2026-12-19",
+      "related": [
+       "DIR-UN.TO"
+      ],
+      "link_verified": true,
+      "symbol": "DIR-UN.TO",
+      "growth": {
+       "w1": 3.42,
+       "y1": 3.01,
+       "y5": -22.47,
+       "as_of": "2026-12-18"
+      },
+      "facts": {
+       "name": "Dream Industrial Real Estate Investment Trust",
+       "currency": "CAD",
+       "price": 13.01,
+       "market_cap": 3743054592,
+       "country": "Canada",
+       "industry": "REIT - Industrial",
+       "website": "https://www.dreamindustrialreit.ca",
+       "logo": "https://www.google.com/s2/favicons?domain=dreamindustrialreit.ca&sz=128",
+       "exchange": "Toronto",
+       "partial": false,
+       "consensus": {
+        "rating": "Strong Buy",
+        "mean": 1.5,
+        "analysts": 10,
+        "target_mean": 15.2,
+        "upside": 16.8,
+        "breakdown": {
+         "buy": 10,
+         "hold": 0,
+         "sell": 0
+        }
+       },
+       "ratings_ticker": "DIR-UN.TO",
+       "ratings": []
+      }
+     },
+     {
       "headline": "Public Storage Appoints Karl Sanft as Chief Operating Officer",
       "company": "Public Storage",
       "ticker": "PSA",
       "country": "United States",
-      "profile": "Public Storage is the largest self-storage real estate investment trust in the United States, headquartered in Glendale, California.",
-      "why_it_matters": "Executive leadership changes at the sector's bellwether can impact store-level execution, cost containment, and digital transformation across thousands of properties.",
+      "profile": "Public Storage is the largest self-storage real estate investment trust in the United States, operating thousands of storage facilities nationwide.",
+      "why_it_matters": "Leadership changes at the sector's largest operator can directly influence operational efficiency, facility-level margins, and customer retention strategies across its massive portfolio.",
       "what_happened": {
-       "strategy": "Public Storage focuses on optimizing facility operations, customer experience, and field management across its vast national self-storage footprint.",
-       "event": "The company announced that Karl Sanft, age 56, will join as Chief Operating Officer effective January 4, 2027.",
-       "why": "The appointment fills a critical executive leadership role to oversee operational management across the company's nationwide property portfolio."
+       "strategy": "Public Storage focused on managing day-to-day facility operations and customer execution across its nationwide self-storage real estate portfolio.",
+       "event": "The company appointed 56-year-old Karl Sanft as Chief Operating Officer, effective on January 4, 2027.",
+       "why": "The appointment fills the company's chief operating officer role to lead operations across its expanding self-storage network."
       },
       "jargon": [
        {
         "term": "Chief Operating Officer",
-        "plain": "A high-level corporate executive responsible for overseeing a company's daily business operations and administrative functions."
+        "plain": "A high-ranking corporate executive responsible for managing a company's daily administrative and operational activities."
        },
        {
         "term": "real estate investment trust",
-        "plain": "A company that owns or finances income-producing real estate and pays out most of its profits as dividends."
+        "plain": "A corporation that owns and manages income-producing properties and distributes most profits as dividends."
        }
       ],
       "url": "https://finance.yahoo.com/real-estate/articles/public-storage-announces-hiring-karl-210500948.html",
@@ -3999,16 +4061,16 @@
       "link_verified": true,
       "symbol": "PSA",
       "growth": {
-       "w1": -2.19,
-       "y1": 21.01,
-       "y5": -10.63,
-       "as_of": "2026-12-17"
+       "w1": -1.97,
+       "y1": 23.98,
+       "y5": -10.42,
+       "as_of": "2026-12-18"
       },
       "facts": {
        "name": "Public Storage",
        "currency": "USD",
-       "price": 323.3,
-       "market_cap": 60406489088,
+       "price": 324.05,
+       "market_cap": 60546621440,
        "country": "United States",
        "industry": "REIT - Industrial",
        "website": "https://www.publicstorage.com",
@@ -4019,8 +4081,8 @@
         "rating": "Hold",
         "mean": 2.55,
         "analysts": 18,
-        "target_mean": 348.83,
-        "upside": 7.9,
+        "target_mean": 348.5,
+        "upside": 7.5,
         "breakdown": {
          "buy": 6,
          "hold": 16,
@@ -4057,25 +4119,25 @@
       }
      },
      {
-      "headline": "Public Storage Partners with Fluent to Launch Checkout Media Revenue Stream",
+      "headline": "Public Storage Partners with Fluent to Launch Post-Transaction Digital Monetization",
       "company": "Public Storage",
       "ticker": "PSA",
       "country": "United States",
-      "profile": "Public Storage is the largest self-storage real estate investment trust in the United States, headquartered in Glendale, California.",
-      "why_it_matters": "The deal highlights how major real estate operators are increasingly monetizing high-intent web traffic to capture high-margin advertising income alongside rental revenue.",
+      "profile": "Public Storage is the largest self-storage real estate investment trust in the United States, operating thousands of storage facilities nationwide.",
+      "why_it_matters": "Digital post-transaction monetization provides a capital-light, high-margin ancillary revenue stream that boosts tenant-level earnings without requiring additional physical facility investments.",
       "what_happened": {
-       "strategy": "Public Storage seeks to monetize digital customer touchpoints and generate ancillary revenue across its online platforms.",
-       "event": "Fluent and Public Storage signed a multi-year partnership to place personalized post-transaction advertiser offers into Public Storage's digital checkout.",
-       "why": "The partnership creates a commerce media channel that generates incremental revenue from digital customers completing storage reservations."
+       "strategy": "Public Storage looked to enhance digital customer engagement and create new ancillary revenue streams from customer transactions.",
+       "event": "The company formed a multi-year partnership with Fluent to deliver personalized post-transaction digital media offers to Public Storage customers.",
+       "why": "The partnership aims to turn digital customer engagement into an additional revenue engine by monetizing post-transaction customer interactions."
       },
       "jargon": [
        {
         "term": "ancillary revenue",
-        "plain": "Secondary income generated from products or services outside of a company's primary core business activities."
+        "plain": "Secondary income generated from products or services outside of a company's primary core business."
        },
        {
-        "term": "commerce media",
-        "plain": "Advertising placed directly within digital shopping and transaction flows to present offers to active buyers."
+        "term": "real estate investment trust",
+        "plain": "A company that owns or operates income-producing real estate and distributes most profits to shareholders."
        }
       ],
       "url": "https://finance.yahoo.com/media-advertising/articles/fluent-partners-public-storage-turn-140000181.html",
@@ -4089,16 +4151,16 @@
       "link_verified": true,
       "symbol": "PSA",
       "growth": {
-       "w1": -2.19,
-       "y1": 21.01,
-       "y5": -10.63,
-       "as_of": "2026-12-17"
+       "w1": -1.97,
+       "y1": 23.98,
+       "y5": -10.42,
+       "as_of": "2026-12-18"
       },
       "facts": {
        "name": "Public Storage",
        "currency": "USD",
-       "price": 323.3,
-       "market_cap": 60406489088,
+       "price": 324.05,
+       "market_cap": 60546621440,
        "country": "United States",
        "industry": "REIT - Industrial",
        "website": "https://www.publicstorage.com",
@@ -4109,8 +4171,8 @@
         "rating": "Hold",
         "mean": 2.55,
         "analysts": 18,
-        "target_mean": 348.83,
-        "upside": 7.9,
+        "target_mean": 348.5,
+        "upside": 7.5,
         "breakdown": {
          "buy": 6,
          "hold": 16,
@@ -4145,73 +4207,8 @@
         }
        ]
       }
-     },
-     {
-      "headline": "Inovalis REIT Declares Special Non-Cash Distribution of $0.063 per Unit",
-      "company": "Inovalis Real Estate Investment Trust",
-      "ticker": "INO-UN.TO",
-      "country": "Canada",
-      "profile": "Inovalis Real Estate Investment Trust is a Canadian trust that invests in European office properties across France, Germany, and Spain.",
-      "why_it_matters": "Paying the special distribution in additional units rather than cash allows the trust to fulfill legal tax distribution obligations while conserving cash liquidity.",
-      "what_happened": {
-       "strategy": "Inovalis REIT manages European commercial real estate and must distribute taxable income to unitholders to preserve its tax status.",
-       "event": "The REIT declared a special non-cash distribution of $0.063 per unit for unitholders of record as of December 31, 2026.",
-       "why": "The payout is required to distribute taxable income realized by the trust from recent property transactions."
-      },
-      "jargon": [
-       {
-        "term": "non-cash distribution",
-        "plain": "A dividend paid in additional units or shares rather than cash, often to fulfill tax rules without spending funds."
-       },
-       {
-        "term": "unitholder",
-        "plain": "An investor who owns units in an investment trust, equivalent to a shareholder in a regular corporation."
-       }
-      ],
-      "url": "https://finance.yahoo.com/real-estate/articles/inovalis-real-estate-investment-trust-220000636.html",
-      "source": "Business Wire",
-      "image": null,
-      "published": "2026-12-15",
-      "related": [
-       "INO-UN.TO"
-      ],
-      "link_verified": true,
-      "symbol": "INO-UN.TO",
-      "growth": {
-       "w1": -2.33,
-       "y1": -53.33,
-       "y5": -96.3,
-       "as_of": "2026-12-16"
-      },
-      "facts": {
-       "name": "Inovalis Real Estate Investment Trust",
-       "currency": "CAD",
-       "price": 0.4,
-       "market_cap": 13578960,
-       "country": "Canada",
-       "industry": "REIT - Office",
-       "website": "https://www.inovalisreit.com",
-       "logo": "https://www.google.com/s2/favicons?domain=inovalisreit.com&sz=128",
-       "exchange": "Toronto",
-       "partial": false,
-       "consensus": {
-        "rating": null,
-        "mean": null,
-        "analysts": 1,
-        "target_mean": 0.85,
-        "upside": 112.5,
-        "breakdown": {
-         "buy": 0,
-         "hold": 1,
-         "sell": 0
-        }
-       },
-       "ratings_ticker": "INO-UN.TO",
-       "ratings": []
-      }
      }
-    ],
-    "stale": true
+    ]
    }
   }
  },
@@ -4262,5 +4259,6 @@
    "gemini-3.8-flash-tts",
    "gemini-3.8-flash-lite-tts"
   ]
- }
+ },
+ "catchup_at": "2026-12-19T09:58:28Z"
 }

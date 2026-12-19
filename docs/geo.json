@@ -3,12 +3,9 @@
  "debug": {
   "census": {
    "key": "set",
-   "2026-11": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
-   "2026-10": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
-   "2026-09": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
-   "2026-08": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
-   "2026-07": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
-   "2026-06": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)"
+   "2026-11": "exports 204 '' | imports 204 ''",
+   "2026-10": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"2074689660709\",\"2026-10\"], [\"0003\",\"EUROPEAN UNION\",\"387961066801\",\"2026-10\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"47482156'",
+   "rows": "249 export rows / 249 names"
   },
   "tic": {
    "slt_table5.txt": 200,
@@ -33,10 +30,8 @@
    ]
   },
   "worldbank": {
-   "status": 502,
-   "error1": "Expecting value: line 1 column 1 (char 0)",
-   "error2": "Expecting value: line 1 column 1 (char 0)",
-   "error3": "Expecting value: line 1 column 1 (char 0)"
+   "status": 200,
+   "found": 11
   }
  },
  "players": [
@@ -102,8 +97,19 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "The ECB's interest rate decision shaped the diverging global monetary policy outlook alongside the Federal Reserve heading toward 2027.",
+    "links": [
+     {
+      "title": "Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-ecb-boe-boj-decisions-212009271.html",
+      "publisher": "Investing.com"
+     },
+     {
+      "title": "European shares gain as investors digest ECB rate decision",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-steady-investors-digest-082742082.html",
+      "publisher": "Reuters"
+     }
+    ]
    }
   },
   {
@@ -169,7 +175,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "The Port of Los Angeles is set to break container volume records following a US-China trade truce.",
+    "line": "The Port of Los Angeles is set to break container volume records following a US-China trade truce, easing bilateral freight pressures.",
     "links": [
      {
       "title": "Los Angeles container port set to break volume record after US-China trade truce",
@@ -241,7 +247,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "US-Mexico freight sectors face renewed trade uncertainty after failing to reach a deal at the G20.",
+    "line": "Freight between the US and Mexico braces for heightened trade uncertainty after the two nations failed to reach a deal at the G20.",
     "links": [
      {
       "title": "No deal at G20: US-Mexico freight braces for more trade uncertainty",
@@ -315,7 +321,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Canada is nearing a tariff reduction deal with the United States, according to Prime Minister Carney.",
+    "line": "Canada is nearing a tariff reduction deal with the United States, signaling potential easing of cross-border trade friction.",
     "links": [
      {
       "title": "Canada nearing tariff reduction deal with U.S., Carney says",
@@ -386,8 +392,13 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "The Bank of Japan raised interest rates, leaving the yen lower and propelling the US dollar on its best run since 2023.",
+    "line": "An expected Bank of Japan interest rate hike propelled the US dollar to its best run since 2023 as the yen weakened.",
     "links": [
+     {
+      "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-us-tech-015018982.html",
+      "publisher": "Reuters"
+     },
      {
       "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
       "url": "https://finance.yahoo.com/markets/currencies/articles/yen-holds-ground-boj-delivers-034403392.html",
@@ -459,7 +470,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "TSMC is planning a $23 billion Texas chip campus as US officials target domestic production of 40-50% of advanced chips.",
+    "line": "TSMC planned a $23 billion Texas chip campus, supporting US Commerce projections that America will manufacture 40% to 50% of advanced chips.",
     "links": [
      {
       "title": "Taiwan Semiconductor Manufacturing (TSM) Plans $23 Billion Texas Chip Campus With State Grants",
@@ -536,7 +547,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "The Bank of England unexpectedly held rates at 4%, breaking with the Federal Reserve and whipsawing gold and bitcoin.",
+    "line": "The Bank of England unexpectedly held interest rates at 4%, diverging from the Fed and sending the pound lower while gold whipsawed.",
     "links": [
      {
       "title": "Bank of England Surprises With 5-4 Hold at 4%",
@@ -614,7 +625,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Indian exporters gained approval under new trade deals reached with the United States, the European Union, and Canada.",
+    "line": "The US approved new trade arrangements facilitating Indian exports, creating new market dynamics for trade flows.",
     "links": [
      {
       "title": "3 India Export Stocks To Watch After New US EU And Canada Trade Deals",
@@ -687,7 +698,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "US officials signaled Nvidia chip sales to Saudi Arabia can proceed, while rebounding regional oil output erased Exxon's war premium.",
+    "line": "US officials indicated Nvidia chip sales to Saudi Arabia may continue, while restored regional crude production eliminated Exxon's conflict-driven premium.",
     "links": [
      {
       "title": "Rubio, Stephen Miller Signal Nvidia Chip Sales to Saudi Arabia Can Continue — But There’s a Catch",
@@ -765,19 +776,8 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Raytheon tapped GM Defense to manufacture Tomahawk missile components, lifting shares of both US defense contractors.",
-    "links": [
-     {
-      "title": "GM Tapped to Make Tomahawk Parts. Why That’s a Good Idea.",
-      "url": "https://finance.yahoo.com/m/695708ad-33bf-3174-852c-1d497ded5ecb/gm-tapped-to-make-tomahawk.html",
-      "publisher": "Barrons.com"
-     },
-     {
-      "title": "RTX, GM Shares Edge Higher As Raytheon Taps GM Defense To Manufacture Tomahawk Missile Components",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/rtx-gm-shares-edge-higher-153604724.html",
-      "publisher": "Stocktwits"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   }
  ],
@@ -801,7 +801,7 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "US equity indexes climbed as a Big Tech Santa rally outweighed higher Treasury yields and a 21-month high in the dollar.",
+   "line": "US equity indexes rose this week as a big-tech rally outweighed higher Treasury yields and a dollar trading at 21-month highs.",
    "links": [
     {
      "title": "Update: US Equity Indexes Jump as Big-Tech Software Helps Outweigh Higher Treasury Yields, Stronger Dollar",
@@ -828,8 +828,8 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-14T05:25:03Z",
- "week_updated_at": "2026-12-19T05:17:28Z",
- "generated_at": "2026-12-19T05:17:28Z",
+ "week_updated_at": "2026-12-19T10:02:51Z",
+ "generated_at": "2026-12-19T10:02:51Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.8-flash": 1
