@@ -30,6 +30,8 @@
    ]
   },
   "worldbank": {
+   "error1": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=120)",
+   "error2": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=120)",
    "status": 200,
    "found": 11
   }
@@ -45,7 +47,7 @@
     "trade_b": 862.8,
     "balance_b": -86.9,
     "treasuries_b": 1694.9,
-    "gdp_b": 21243.0
+    "gdp_b": 21325.0
    },
    "rank": 1,
    "profile": {
@@ -97,7 +99,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "The ECB's interest rate decision shaped the diverging global monetary policy outlook alongside the Federal Reserve heading toward 2027.",
+    "line": "Global rate decisions from the Fed and ECB shaped the rate outlook, with European shares gaining as investors digested the ECB decision.",
     "links": [
      {
       "title": "Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027",
@@ -175,12 +177,17 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "The Port of Los Angeles is set to break container volume records following a US-China trade truce, easing bilateral freight pressures.",
+    "line": "Concerns grew over the US losing control of Nvidia chips reaching China, with Micron noting sales in China have dropped to single digits.",
     "links": [
      {
-      "title": "Los Angeles container port set to break volume record after US-China trade truce",
-      "url": "https://finance.yahoo.com/economy/policy/articles/los-angeles-container-port-set-191119926.html",
-      "publisher": "Reuters"
+      "title": "‘As Serious as Four Heart Attacks’: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA’s Next Move",
+      "url": "https://finance.yahoo.com/technology/ai/articles/serious-four-heart-attacks-john-193005310.html",
+      "publisher": "Benzinga"
+     },
+     {
+      "title": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-china-sales-down-single-192103432.html",
+      "publisher": "TIKR"
      }
     ]
    }
@@ -195,7 +202,7 @@
     "trade_b": 882.9,
     "balance_b": -214.4,
     "treasuries_b": null,
-    "gdp_b": 1833.0
+    "gdp_b": 1835.0
    },
    "rank": 3,
    "profile": {
@@ -247,8 +254,13 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Freight between the US and Mexico braces for heightened trade uncertainty after the two nations failed to reach a deal at the G20.",
+    "line": "Mexico's central bank held its benchmark interest rate at 6.25% while lifting its near-term inflation view amid ongoing trade uncertainty.",
     "links": [
+     {
+      "title": "Banxico holds key rate at 6.25% in 4–1 vote, lifts near-term inflation view",
+      "url": "https://finance.yahoo.com/economy/policy/articles/banxico-holds-key-rate-6-210923341.html",
+      "publisher": "Investing.com"
+     },
      {
       "title": "No deal at G20: US-Mexico freight braces for more trade uncertainty",
       "url": "https://finance.yahoo.com/economy/policy/articles/no-deal-g20-us-mexico-201919415.html",
@@ -267,7 +279,7 @@
     "trade_b": 633.8,
     "balance_b": -45.4,
     "treasuries_b": 429.9,
-    "gdp_b": 2320.0
+    "gdp_b": 2321.0
    },
    "rank": 4,
    "profile": {
@@ -321,7 +333,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Canada is nearing a tariff reduction deal with the United States, signaling potential easing of cross-border trade friction.",
+    "line": "Canada reported it is nearing a tariff reduction deal with the United States.",
     "links": [
      {
       "title": "Canada nearing tariff reduction deal with U.S., Carney says",
@@ -392,7 +404,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "An expected Bank of Japan interest rate hike propelled the US dollar to its best run since 2023 as the yen weakened.",
+    "line": "The US dollar reached its best run since 2023, while the Japanese yen briefly strengthened following an expected Bank of Japan rate hike.",
     "links": [
      {
       "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
@@ -470,17 +482,17 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "TSMC planned a $23 billion Texas chip campus, supporting US Commerce projections that America will manufacture 40% to 50% of advanced chips.",
+    "line": "TSMC made another massive $22.6 billion US investment to build a new chip plant, driving significant sales growth.",
     "links": [
      {
-      "title": "Taiwan Semiconductor Manufacturing (TSM) Plans $23 Billion Texas Chip Campus With State Grants",
-      "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-plans-211042899.html",
-      "publisher": "Simply Wall St."
+      "title": "TSMC makes another massive US investment with $22.6 billion move",
+      "url": "https://finance.yahoo.com/technology/articles/tsmc-makes-another-massive-us-194700631.html",
+      "publisher": "TheStreet"
      },
      {
-      "title": "America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion",
-      "url": "https://finance.yahoo.com/technology/articles/america-track-manufacture-40-50-194102438.html",
-      "publisher": "TIKR"
+      "title": "What Stands Out in TSMC’s (TSM) 63.5% Sales Jump",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stands-tsmc-tsm-63-5-223736319.html",
+      "publisher": "Insider Monkey"
      }
     ]
    }
@@ -495,7 +507,7 @@
     "trade_b": 150.3,
     "balance_b": 38.5,
     "treasuries_b": 944.9,
-    "gdp_b": 4003.0
+    "gdp_b": 4009.0
    },
    "rank": 7,
    "profile": {
@@ -547,7 +559,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "The Bank of England unexpectedly held interest rates at 4%, diverging from the Fed and sending the pound lower while gold whipsawed.",
+    "line": "The Bank of England surprised markets by holding interest rates at 4%, causing the British pound to slide as it broke from the Fed.",
     "links": [
      {
       "title": "Bank of England Surprises With 5-4 Hold at 4%",
@@ -565,14 +577,14 @@
   {
    "code": "in",
    "name": "India",
-   "score": 24.8,
+   "score": 24.7,
    "numbers": {
     "us_exports_b": 44.2,
     "us_imports_b": 86.8,
     "trade_b": 131.0,
     "balance_b": -42.6,
     "treasuries_b": 222.6,
-    "gdp_b": 3956.0
+    "gdp_b": 3909.0
    },
    "rank": 8,
    "profile": {
@@ -625,7 +637,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "The US approved new trade arrangements facilitating Indian exports, creating new market dynamics for trade flows.",
+    "line": "New US, EU, and Canada trade deals put India export stocks into focus alongside local logistics and manufacturing developments.",
     "links": [
      {
       "title": "3 India Export Stocks To Watch After New US EU And Canada Trade Deals",
@@ -645,7 +657,7 @@
     "trade_b": 22.1,
     "balance_b": 5.9,
     "treasuries_b": 122.0,
-    "gdp_b": 1277.0
+    "gdp_b": 1274.0
    },
    "rank": 9,
    "profile": {
@@ -698,17 +710,12 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "US officials indicated Nvidia chip sales to Saudi Arabia may continue, while restored regional crude production eliminated Exxon's conflict-driven premium.",
+    "line": "US officials signaled that Nvidia chip sales to Saudi Arabia can continue under certain conditions.",
     "links": [
      {
       "title": "Rubio, Stephen Miller Signal Nvidia Chip Sales to Saudi Arabia Can Continue — But There’s a Catch",
       "url": "https://finance.yahoo.com/technology/ai/articles/rubio-stephen-miller-signal-nvidia-213006751.html",
       "publisher": "Benzinga"
-     },
-     {
-      "title": "Bessent: Saudi, UAE and Iraq Output Is Back “to Pre-Conflict Levels.” Exxon’s War Premium Is Gone",
-      "url": "https://finance.yahoo.com/energy/articles/bessent-saudi-uae-iraq-output-130818505.html",
-      "publisher": "TIKR"
      }
     ]
    }
@@ -776,8 +783,19 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Defense contractors saw varying momentum as RTX tapped GM Defense to manufacture Tomahawk missile components.",
+    "links": [
+     {
+      "title": "GM Tapped to Make Tomahawk Parts. Why That’s a Good Idea.",
+      "url": "https://finance.yahoo.com/m/695708ad-33bf-3174-852c-1d497ded5ecb/gm-tapped-to-make-tomahawk.html",
+      "publisher": "Barrons.com"
+     },
+     {
+      "title": "RTX, GM Shares Edge Higher As Raytheon Taps GM Defense To Manufacture Tomahawk Missile Components",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rtx-gm-shares-edge-higher-153604724.html",
+      "publisher": "Stocktwits"
+     }
+    ]
    }
   }
  ],
@@ -801,7 +819,7 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "US equity indexes rose this week as a big-tech rally outweighed higher Treasury yields and a dollar trading at 21-month highs.",
+   "line": "US equity indexes rose this week as a Big Tech software Santa rally helped outweigh higher Treasury yields and a strong dollar.",
    "links": [
     {
      "title": "Update: US Equity Indexes Jump as Big-Tech Software Helps Outweigh Higher Treasury Yields, Stronger Dollar",
@@ -828,13 +846,15 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-14T05:25:03Z",
- "week_updated_at": "2026-12-19T10:02:51Z",
- "generated_at": "2026-12-19T10:02:51Z",
+ "week_updated_at": "2026-12-20T05:20:57Z",
+ "generated_at": "2026-12-20T05:20:57Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.8-flash": 1
+   "gemini-3.5-flash-lite": 1
   },
-  "errors": {}
+  "errors": {
+   "gemini-3.8-flash": "no answer within 150s"
+  }
  },
  "raw": {
   "trade": {
@@ -901,14 +921,14 @@
    "as_of": "World Bank 2025 (Taiwan approx.)",
    "values": {
     "cn": 19498.0393880426,
-    "ca": 2319.8997724259198,
-    "mx": 1832.64136477552,
-    "eu": 21243.2125701633,
+    "ca": 2321.18150674159,
+    "mx": 1835.0393992298798,
+    "eu": 21325.260007167602,
     "jp": 4435.16299997694,
-    "gb": 4002.5875418460096,
-    "in": 3956.0671157716297,
-    "sa": 1276.94293333333,
-    "ru": 2561.31016935874,
+    "gb": 4008.81948693678,
+    "in": 3908.96317879646,
+    "sa": 1273.5546666666698,
+    "ru": 2561.31016935934,
     "us": 30769.7,
     "tw": 860
    }
