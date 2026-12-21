@@ -1,8 +1,6 @@
 {
  "generated_at": "2026-12-21T05:01:42Z",
- "notices": [
-  "Stories not refreshed for: Real Estate (showing previous stories where available)."
- ],
+ "notices": [],
  "model": "gemini-3.5-flash-lite",
  "market": {
   "rows": [
@@ -191,7 +189,7 @@
   }
  },
  "stories": {
-  "updated_at": "2026-12-21T05:08:18Z",
+  "updated_at": "2026-12-21T11:48:04Z",
   "sectors": {
    "XLK": {
     "name": "Information Technology",
@@ -4164,28 +4162,32 @@
    },
    "XLRE": {
     "name": "Real Estate",
-    "updated_at": "2026-12-20T05:11:21Z",
+    "updated_at": "2026-12-21T11:47:55Z",
     "items": [
      {
-      "headline": "Equinix Agrees to Sell 80% Stake in European Data Centers to Wren House",
+      "headline": "Kuwait's Wren House acquires 80% stake in Equinix European data center joint venture",
       "company": "Equinix, Inc.",
       "ticker": "EQIX",
       "country": "United States",
-      "profile": "Equinix operates digital infrastructure and data centers globally, ranking as a leading real estate investment trust in the sector, headquartered in the United States.",
-      "why_it_matters": "This transaction highlights robust institutional valuation and capital recycling strategies within the data center REIT sector, demonstrating strong investor appetite for digital real estate.",
+      "profile": "Equinix is a global digital infrastructure company and the world's largest data center real estate investment trust, headquartered in Redwood City, California.",
+      "why_it_matters": "The transaction highlights strong private institutional demand and solid valuations for European digital assets. It provides Equinix with capital to fund development without overleveraging its balance sheet.",
       "what_happened": {
-       "strategy": "Equinix aimed to monetize its data center portfolio and bring in institutional capital for its European properties.",
+       "strategy": "Equinix pursues capital-efficient growth by partnering with institutional investors to finance large-scale data center facilities while retaining operational management and minority ownership.",
        "event": "Kuwait's Wren House agreed to acquire an 80% interest in a joint venture holding Equinix-built European data centers, leaving Equinix with a 20% stake.",
-       "why": "Strong institutional investor demand for European digital infrastructure assets drove the transaction."
+       "why": "Equinix monetizes mature digital assets to recycle capital into expanding development pipelines and meet escalating cloud and artificial intelligence infrastructure demand."
       },
       "jargon": [
        {
-        "term": "REIT",
-        "plain": "A company that owns and operates income-producing real estate, allowing everyday investors to buy shares in property portfolios."
+        "term": "joint venture",
+        "plain": "A business arrangement where two or more parties pool resources to manage a project while sharing ownership, risks, and returns."
        },
        {
-        "term": "joint venture",
-        "plain": "A business arrangement where two or more parties pool their resources to accomplish a specific task or project."
+        "term": "data center",
+        "plain": "A specialized facility housing computing servers and networked storage equipment to process and store digital information."
+       },
+       {
+        "term": "balance sheet",
+        "plain": "A financial statement showing what a company owns, what it owes, and the amount invested by shareholders."
        }
       ],
       "url": "https://finance.yahoo.com/markets/stocks/articles/equinix-eqix-sells-data-center-140826680.html",
@@ -4229,6 +4231,14 @@
        "ratings_ticker": "EQIX",
        "ratings": [
         {
+         "firm": "TD Cowen",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-12-08",
+         "target": 1117.0
+        },
+        {
          "firm": "JP Morgan",
          "grade": "Overweight",
          "rating": "buy",
@@ -4243,106 +4253,83 @@
          "action": "main",
          "date": "2026-10-29",
          "target": 1320.0
-        },
-        {
-         "firm": "TD Cowen",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-29",
-         "target": 1210.0
         }
        ]
       }
      },
      {
-      "headline": "Public Storage Partners with Fluent to Launch Digital Customer Engagement Revenue Engine",
-      "company": "Public Storage",
-      "ticker": "PSA",
-      "country": "United States",
-      "profile": "Public Storage is a self-storage real estate investment trust and industry leader, headquartered in the United States.",
-      "why_it_matters": "This partnership illustrates how real estate operators are increasingly utilizing digital media and targeted marketing to extract ancillary revenue beyond standard space rentals.",
+      "headline": "Dream Industrial REIT issues C$300 million debenture offering",
+      "company": "Dream Industrial Real Estate Investment Trust",
+      "ticker": "DIR-UN.TO",
+      "country": "Canada",
+      "profile": "Dream Industrial Real Estate Investment Trust is an open-ended real estate investment trust that owns and manages industrial properties in Canada, the United States, and Europe.",
+      "why_it_matters": "The successful issuance confirms steady debt market access for industrial property landlords despite restrictive interest rate conditions. It bolsters liquidity without diluting existing unitholders.",
       "what_happened": {
-       "strategy": "Public Storage sought to enhance customer monetization through digital engagement platforms.",
-       "event": "Public Storage partnered with Fluent in a multi-year agreement to introduce personalized post-transaction offers as a new revenue engine.",
-       "why": "The collaboration leverages digital marketing to drive incremental ancillary revenue from existing storage customers."
+       "strategy": "The trust actively manages debt maturities and liquidity to fund logistics real estate acquisitions and capital improvements across North American and European markets.",
+       "event": "Dream Industrial Real Estate Investment Trust completed a C$300 million debenture issue.",
+       "why": "The REIT issued the debt to reinforce its balance sheet, manage debt obligations, and ensure access to liquidity for future investment opportunities."
       },
       "jargon": [
        {
-        "term": "ancillary revenue",
-        "plain": "Extra income generated from services or products outside of a company's core offerings."
+        "term": "debenture",
+        "plain": "A type of long-term debt or bond issued by a company that is backed only by its general creditworthiness."
+       },
+       {
+        "term": "real estate investment trust",
+        "plain": "A company that owns and operates income-producing real estate properties and distributes most of its income to investors."
+       },
+       {
+        "term": "unitholder",
+        "plain": "An investor who owns units in an investment trust, equivalent to a shareholder in a traditional corporation."
+       },
+       {
+        "term": "liquidity",
+        "plain": "The amount of cash or easily cashable assets an organization has readily available to meet short-term financial obligations."
        }
       ],
-      "url": "https://finance.yahoo.com/media-advertising/articles/fluent-partners-public-storage-turn-140000181.html",
-      "source": "GlobeNewswire",
-      "image": "https://media.zenfs.com/en/globenewswire.com/8a0b26f8122fc8d73b8d2f2c60406afe.png",
-      "published": "2026-12-17",
+      "url": "https://finance.yahoo.com/real-estate/articles/dream-industrial-real-estate-investment-011231553.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/184fe5eb62dd4a51a10b55a844abdd82.jpg",
+      "published": "2026-12-19",
       "related": [
-       "PSA",
-       "FLNT"
+       "DIR-UN.TO"
       ],
       "link_verified": true,
-      "symbol": "PSA",
+      "symbol": "DIR-UN.TO",
       "growth": {
-       "w1": -1.97,
-       "y1": 23.98,
-       "y5": -10.42,
+       "w1": 3.42,
+       "y1": 3.01,
+       "y5": -22.47,
        "as_of": "2026-12-18"
       },
       "facts": {
-       "name": "Public Storage",
-       "currency": "USD",
-       "price": 324.05,
-       "market_cap": 60546621440,
-       "country": "United States",
+       "name": "Dream Industrial Real Estate Investment Trust",
+       "currency": "CAD",
+       "price": 13.01,
+       "market_cap": 3743054592,
+       "country": "Canada",
        "industry": "REIT - Industrial",
-       "website": "https://www.publicstorage.com",
-       "logo": "https://www.google.com/s2/favicons?domain=publicstorage.com&sz=128",
-       "exchange": "NYSE",
+       "website": "https://www.dreamindustrialreit.ca",
+       "logo": "https://www.google.com/s2/favicons?domain=dreamindustrialreit.ca&sz=128",
+       "exchange": "Toronto",
        "partial": false,
        "consensus": {
-        "rating": "Hold",
-        "mean": 2.55,
-        "analysts": 18,
-        "target_mean": 348.5,
-        "upside": 7.5,
+        "rating": "Strong Buy",
+        "mean": 1.5,
+        "analysts": 10,
+        "target_mean": 15.2,
+        "upside": 16.8,
         "breakdown": {
-         "buy": 6,
-         "hold": 16,
+         "buy": 10,
+         "hold": 0,
          "sell": 0
         }
        },
-       "ratings_ticker": "PSA",
-       "ratings": [
-        {
-         "firm": "Truist Securities",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-12",
-         "target": 365.0
-        },
-        {
-         "firm": "UBS",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-11-04",
-         "target": 334.0
-        },
-        {
-         "firm": "Evercore ISI Group",
-         "grade": "In-Line",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-11-02",
-         "target": 320.0
-        }
-       ]
+       "ratings_ticker": "DIR-UN.TO",
+       "ratings": []
       }
      }
-    ],
-    "stale": true
+    ]
    }
   }
  },
@@ -4393,5 +4380,6 @@
    "gemini-3.8-flash-tts",
    "gemini-3.8-flash-lite-tts"
   ]
- }
+ },
+ "catchup_at": "2026-12-21T11:41:44Z"
 }
