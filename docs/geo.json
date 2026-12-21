@@ -30,8 +30,6 @@
    ]
   },
   "worldbank": {
-   "error1": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=120)",
-   "error2": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=120)",
    "status": 200,
    "found": 11
   }
@@ -99,7 +97,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Global rate decisions from the Fed and ECB shaped the rate outlook, with European shares gaining as investors digested the ECB decision.",
+    "line": "The ECB rate decision helped shape the 2027 global interest rate outlook alongside the Fed, while European shares gained.",
     "links": [
      {
       "title": "Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027",
@@ -177,17 +175,12 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Concerns grew over the US losing control of Nvidia chips reaching China, with Micron noting sales in China have dropped to single digits.",
+    "line": "President Trump labeled TSMC’s Taiwan-made chips as “Made in China,” stoking trade and tariff concerns for the US semiconductor and technology sectors.",
     "links": [
      {
-      "title": "‘As Serious as Four Heart Attacks’: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA’s Next Move",
-      "url": "https://finance.yahoo.com/technology/ai/articles/serious-four-heart-attacks-john-193005310.html",
-      "publisher": "Benzinga"
-     },
-     {
-      "title": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-china-sales-down-single-192103432.html",
-      "publisher": "TIKR"
+      "title": "Trump Calls TSMC’s Taiwan Chips “Made in China”",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-calls-tsmc-taiwan-chips-143705823.html",
+      "publisher": "24/7 Wall St."
      }
     ]
    }
@@ -254,13 +247,8 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Mexico's central bank held its benchmark interest rate at 6.25% while lifting its near-term inflation view amid ongoing trade uncertainty.",
+    "line": "A lack of agreement at the G20 left US-Mexico freight bracing for heightened cross-border trade uncertainty.",
     "links": [
-     {
-      "title": "Banxico holds key rate at 6.25% in 4–1 vote, lifts near-term inflation view",
-      "url": "https://finance.yahoo.com/economy/policy/articles/banxico-holds-key-rate-6-210923341.html",
-      "publisher": "Investing.com"
-     },
      {
       "title": "No deal at G20: US-Mexico freight braces for more trade uncertainty",
       "url": "https://finance.yahoo.com/economy/policy/articles/no-deal-g20-us-mexico-201919415.html",
@@ -333,7 +321,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Canada reported it is nearing a tariff reduction deal with the United States.",
+    "line": "Canada is nearing a tariff reduction agreement with the United States, according to Prime Minister Carney.",
     "links": [
      {
       "title": "Canada nearing tariff reduction deal with U.S., Carney says",
@@ -404,19 +392,8 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "The US dollar reached its best run since 2023, while the Japanese yen briefly strengthened following an expected Bank of Japan rate hike.",
-    "links": [
-     {
-      "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-us-tech-015018982.html",
-      "publisher": "Reuters"
-     },
-     {
-      "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/yen-holds-ground-boj-delivers-034403392.html",
-      "publisher": "Reuters"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -482,17 +459,17 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "TSMC made another massive $22.6 billion US investment to build a new chip plant, driving significant sales growth.",
+    "line": "TSMC committed to a massive $22.6 billion investment to build a chip plant in Texas, significantly expanding US domestic semiconductor manufacturing.",
     "links": [
+     {
+      "title": "TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape",
+      "url": "https://finance.yahoo.com/technology/articles/tsmcs-22-6-billion-texas-153000978.html",
+      "publisher": "MarketBeat"
+     },
      {
       "title": "TSMC makes another massive US investment with $22.6 billion move",
       "url": "https://finance.yahoo.com/technology/articles/tsmc-makes-another-massive-us-194700631.html",
       "publisher": "TheStreet"
-     },
-     {
-      "title": "What Stands Out in TSMC’s (TSM) 63.5% Sales Jump",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stands-tsmc-tsm-63-5-223736319.html",
-      "publisher": "Insider Monkey"
      }
     ]
    }
@@ -559,7 +536,7 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "The Bank of England surprised markets by holding interest rates at 4%, causing the British pound to slide as it broke from the Fed.",
+    "line": "The Bank of England unexpectedly held interest rates at 4%, diverging from the Fed and driving sharp moves in Bitcoin and gold.",
     "links": [
      {
       "title": "Bank of England Surprises With 5-4 Hold at 4%",
@@ -637,14 +614,8 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "New US, EU, and Canada trade deals put India export stocks into focus alongside local logistics and manufacturing developments.",
-    "links": [
-     {
-      "title": "3 India Export Stocks To Watch After New US EU And Canada Trade Deals",
-      "url": "https://finance.yahoo.com/economy/policy/articles/3-india-export-stocks-watch-211306883.html",
-      "publisher": "Simply Wall St."
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -710,12 +681,17 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "US officials signaled that Nvidia chip sales to Saudi Arabia can continue under certain conditions.",
+    "line": "US officials indicated Nvidia chip sales to Saudi Arabia could proceed, while restored Gulf oil production erased Exxon's war premium.",
     "links": [
      {
       "title": "Rubio, Stephen Miller Signal Nvidia Chip Sales to Saudi Arabia Can Continue — But There’s a Catch",
       "url": "https://finance.yahoo.com/technology/ai/articles/rubio-stephen-miller-signal-nvidia-213006751.html",
       "publisher": "Benzinga"
+     },
+     {
+      "title": "Bessent: Saudi, UAE and Iraq Output Is Back “to Pre-Conflict Levels.” Exxon’s War Premium Is Gone",
+      "url": "https://finance.yahoo.com/energy/articles/bessent-saudi-uae-iraq-output-130818505.html",
+      "publisher": "TIKR"
      }
     ]
    }
@@ -783,19 +759,8 @@
    },
    "profile_as_of": "2026-12-14T05:25:03Z",
    "week": {
-    "line": "Defense contractors saw varying momentum as RTX tapped GM Defense to manufacture Tomahawk missile components.",
-    "links": [
-     {
-      "title": "GM Tapped to Make Tomahawk Parts. Why That’s a Good Idea.",
-      "url": "https://finance.yahoo.com/m/695708ad-33bf-3174-852c-1d497ded5ecb/gm-tapped-to-make-tomahawk.html",
-      "publisher": "Barrons.com"
-     },
-     {
-      "title": "RTX, GM Shares Edge Higher As Raytheon Taps GM Defense To Manufacture Tomahawk Missile Components",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/rtx-gm-shares-edge-higher-153604724.html",
-      "publisher": "Stocktwits"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   }
  ],
@@ -819,7 +784,7 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "US equity indexes rose this week as a Big Tech software Santa rally helped outweigh higher Treasury yields and a strong dollar.",
+   "line": "US equity indexes rose in a tech-driven rally, defying higher Treasury yields and a 21-month high in the US dollar.",
    "links": [
     {
      "title": "Update: US Equity Indexes Jump as Big-Tech Software Helps Outweigh Higher Treasury Yields, Stronger Dollar",
@@ -846,15 +811,13 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-14T05:25:03Z",
- "week_updated_at": "2026-12-20T05:20:57Z",
- "generated_at": "2026-12-20T05:20:57Z",
+ "week_updated_at": "2026-12-21T05:10:42Z",
+ "generated_at": "2026-12-21T05:10:42Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.5-flash-lite": 1
+   "gemini-3.8-flash": 1
   },
-  "errors": {
-   "gemini-3.8-flash": "no answer within 150s"
-  }
+  "errors": {}
  },
  "raw": {
   "trade": {
