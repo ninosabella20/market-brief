@@ -96,14 +96,8 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "European tech sector gains lifted Wall Street index futures ahead of the opening bell.",
-    "links": [
-     {
-      "title": "Tech on Deck to Lift Wall Street Pre-Bell; Asia, Europe Up",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tech-deck-lift-wall-street-110903561.html",
-      "publisher": "MT Newswires"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -167,12 +161,17 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "China has grown increasingly dependent on US ethane exports amid supply disruptions from the war in Iran.",
+    "line": "Asian shares fell as Congress unanimously passed a sweeping China chip crackdown bill and the US approved new export controls.",
     "links": [
      {
-      "title": "China Becomes Even More Dependent on US Ethane Due to Iran War",
-      "url": "https://finance.yahoo.com/energy/articles/china-becomes-even-more-dependent-035853096.html",
-      "publisher": "Bloomberg"
+      "title": "Asian shares mostly fall after US approves chip exports controls on China",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mostly-fall-us-041823743.html",
+      "publisher": "Associated Press"
+     },
+     {
+      "title": "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’",
+      "url": "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html",
+      "publisher": "Benzinga"
      }
     ]
    }
@@ -239,14 +238,8 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "US-Mexico freight operators face mounting cross-border trade uncertainty following the lack of a deal at the G20.",
-    "links": [
-     {
-      "title": "No deal at G20: US-Mexico freight braces for more trade uncertainty",
-      "url": "https://finance.yahoo.com/economy/policy/articles/no-deal-g20-us-mexico-201919415.html",
-      "publisher": "FreightWaves"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -311,14 +304,8 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Canada is nearing an agreement with the United States to reduce tariffs, according to Prime Minister Carney.",
-    "links": [
-     {
-      "title": "Canada nearing tariff reduction deal with U.S., Carney says",
-      "url": "https://finance.yahoo.com/economy/policy/articles/canada-nearing-tariff-reduction-deal-021716659.html",
-      "publisher": "Investing.com"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -382,19 +369,8 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "US-based Altria and Japan Tobacco increased their joint takeover bid for Imperial Brands to £29.87 billion.",
-    "links": [
-     {
-      "title": "Altria and Japan Tobacco raise Imperial Brands bid before Christmas deadline",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/altria-japan-tobacco-raise-imperial-095445709.html",
-      "publisher": "Euronews"
-     },
-     {
-      "title": "Altria, Japan Tobacco boost Imperial Brands bid to £29.87 billion",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/altria-japan-tobacco-raise-imperial-081210244.html",
-      "publisher": "Investing.com"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -459,12 +435,17 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "TSMC's $22.6 billion investment in Texas is poised to significantly reshape the United States domestic semiconductor manufacturing landscape.",
+    "line": "Semiconductor stocks slumped as the US Senate passed a sweeping China chip export bill and export controls triggered Asian stock declines.",
     "links": [
      {
-      "title": "TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape",
-      "url": "https://finance.yahoo.com/technology/articles/tsmcs-22-6-billion-texas-153000978.html",
-      "publisher": "MarketBeat"
+      "title": "Asian stocks fall as chipmakers retreat after U.S. export-control vote",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-chipmakers-retreat-044221495.html",
+      "publisher": "Investing.com"
+     },
+     {
+      "title": "KLA Sinks 6% as Senate Passes China Chip Export Bill: Schumer Calls It “A Giant Stop Sign”",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/kla-sinks-6-senate-passes-165044367.html",
+      "publisher": "TIKR"
      }
     ]
    }
@@ -528,19 +509,8 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "The Bank of England unexpectedly held rates at 4%, diverging from the Fed and spurring sharp volatility in currencies and commodities.",
-    "links": [
-     {
-      "title": "Bank of England Surprises With 5-4 Hold at 4%",
-      "url": "https://finance.yahoo.com/economy/policy/articles/bank-england-surprises-5-4-153040610.html",
-      "publisher": "GuruFocus.com"
-     },
-     {
-      "title": "Pound Slides, Bitcoin and Gold Whipsaw After Bank of England Breaks From the Fed",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/pound-slides-bitcoin-gold-whipsaw-144030207.html",
-      "publisher": "BeInCrypto"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -606,12 +576,12 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "US supermarket chain Kroger continues plans to offshore American corporate jobs to India despite a domestic hiring push.",
+    "line": "A massive $500 billion U.S.-India deal was announced to target China’s rare earth dominance.",
     "links": [
      {
-      "title": "Kroger's hiring spree doesn’t change its plan to send American jobs to India",
-      "url": "https://finance.yahoo.com/economy/policy/articles/krogers-hiring-spree-doesn-t-023700226.html",
-      "publisher": "TheStreet"
+      "title": "The $500 Billion U.S.-India Deal Targeting China’s Rare Earth Dominance",
+      "url": "https://finance.yahoo.com/energy/articles/500-billion-u-india-deal-160000463.html",
+      "publisher": "Oilprice.com"
      }
     ]
    }
@@ -679,19 +649,8 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Oil prices rose after Houthi attacks targeted Saudi refineries, while US officials signaled Nvidia chip sales to the kingdom may proceed.",
-    "links": [
-     {
-      "title": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
-      "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-houthis-target-054500647.html",
-      "publisher": "Oilprice.com"
-     },
-     {
-      "title": "Rubio, Stephen Miller Signal Nvidia Chip Sales to Saudi Arabia Can Continue — But There’s a Catch",
-      "url": "https://finance.yahoo.com/technology/ai/articles/rubio-stephen-miller-signal-nvidia-213006751.html",
-      "publisher": "Benzinga"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -783,12 +742,17 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "US gas prices dropped to $3.34 per gallon, reaching their lowest level since March.",
+   "line": "US equity indexes advanced as communication services offset chipmaker declines, while a Trump economic adviser pre-blamed the Federal Reserve for a potential recession.",
    "links": [
     {
-     "title": "Gas prices drop to $3.34 a gallon, lowest since March, White House memo hails",
-     "url": "https://finance.yahoo.com/energy/articles/gas-prices-drop-3-34-192015027.html",
-     "publisher": "Fox Business"
+     "title": "Update: US Equity Indexes Advance as Communication Services Offsets Declines in Chipmakers While Treasury Yields Rise",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-communication-220701803.html",
+     "publisher": "MT Newswires"
+    },
+    {
+     "title": "Trump economic adviser is pre-blaming the Federal Reserve for a possible recession next year",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-economic-adviser-pre-blaming-123000658.html",
+     "publisher": "Moneywise"
     }
    ]
   }
@@ -805,11 +769,10 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-21T11:59:06Z",
- "week_updated_at": "2026-12-21T11:59:06Z",
- "generated_at": "2026-12-21T11:59:06Z",
+ "week_updated_at": "2026-12-22T05:21:57Z",
+ "generated_at": "2026-12-22T05:21:57Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.8-flash": 3,
    "gemini-3.5-flash-lite": 1
   },
   "errors": {
