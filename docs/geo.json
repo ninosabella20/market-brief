@@ -96,8 +96,14 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Chip export outlook damps Wall Street pre-bell sentiment as European markets rise.",
+    "links": [
+     {
+      "title": "Chip Export Outlook Damps Wall Street Pre-Bell; Asia Off, Europe Up",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/chip-export-outlook-damps-wall-110355348.html",
+      "publisher": "MT Newswires"
+     }
+    ]
    }
   },
   {
@@ -161,17 +167,17 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Asian shares fell as Congress unanimously passed a sweeping China chip crackdown bill and the US approved new export controls.",
+    "line": "New US chip export rules and export limits on companies like KLA sparked investor concern, causing Nvidia to slide and Nasdaq to tank.",
     "links": [
      {
-      "title": "Asian shares mostly fall after US approves chip exports controls on China",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mostly-fall-us-041823743.html",
-      "publisher": "Associated Press"
+      "title": "3 Chip Stocks With Lower China Revenue Exposure After New US Export Rules",
+      "url": "https://finance.yahoo.com/technology/articles/3-chip-stocks-lower-china-020927735.html",
+      "publisher": "Simply Wall St."
      },
      {
-      "title": "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’",
-      "url": "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html",
-      "publisher": "Benzinga"
+      "title": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-tanks-nvidia-slides-china-213204508.html",
+      "publisher": "NY Post"
      }
     ]
    }
@@ -238,8 +244,14 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Mexico seeks to keep Taiwan server exports from inflating the US trade surplus.",
+    "links": [
+     {
+      "title": "Market Chatter: Mexico Seeks to Keep Taiwan Server Exports From Inflating US Trade Surplus",
+      "url": "https://finance.yahoo.com/economy/policy/articles/market-chatter-mexico-seeks-keep-184610542.html",
+      "publisher": "MT Newswires"
+     }
+    ]
    }
   },
   {
@@ -435,17 +447,17 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Semiconductor stocks slumped as the US Senate passed a sweeping China chip export bill and export controls triggered Asian stock declines.",
+    "line": "Congress sends China chip curbs to Trump as tech stocks slide, while Trump signals skepticism on the chip export bill.",
     "links": [
      {
-      "title": "Asian stocks fall as chipmakers retreat after U.S. export-control vote",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-chipmakers-retreat-044221495.html",
+      "title": "Trump signals skepticism on chip export bill in WSJ interview",
+      "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
       "publisher": "Investing.com"
      },
      {
-      "title": "KLA Sinks 6% as Senate Passes China Chip Export Bill: Schumer Calls It “A Giant Stop Sign”",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/kla-sinks-6-senate-passes-165044367.html",
-      "publisher": "TIKR"
+      "title": "Michael Burry Ditched His NVIDIA Calls in Less Than a Week. Today It’s Sliding 4% as Congress Sends China Chip Curbs to Trump",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-ditched-nvidia-calls-165445461.html",
+      "publisher": "24/7 Wall St."
      }
     ]
    }
@@ -509,8 +521,14 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "U.S. now collects $20 billion a month in tariffs as the deficit continues to grow.",
+    "links": [
+     {
+      "title": "On This Day in 1807, Napoleon Banned All Trade With Britain to Wage Economic War, but the U.S. Now Collects $20 Billion a Month in Tariffs and the Deficit Still Grows",
+      "url": "https://finance.yahoo.com/economy/policy/articles/day-1807-napoleon-banned-trade-165222341.html",
+      "publisher": "24/7 Wall St."
+     }
+    ]
    }
   },
   {
@@ -576,14 +594,8 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "A massive $500 billion U.S.-India deal was announced to target China’s rare earth dominance.",
-    "links": [
-     {
-      "title": "The $500 Billion U.S.-India Deal Targeting China’s Rare Earth Dominance",
-      "url": "https://finance.yahoo.com/energy/articles/500-billion-u-india-deal-160000463.html",
-      "publisher": "Oilprice.com"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -742,17 +754,17 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "US equity indexes advanced as communication services offset chipmaker declines, while a Trump economic adviser pre-blamed the Federal Reserve for a potential recession.",
+   "line": "Congress clears chip export package and White House orders agencies to police AI using existing laws, impacting tech sector markets.",
    "links": [
     {
-     "title": "Update: US Equity Indexes Advance as Communication Services Offsets Declines in Chipmakers While Treasury Yields Rise",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-communication-220701803.html",
-     "publisher": "MT Newswires"
+     "title": "'Unduly Burdensome Regulation': White House Orders Agencies to Police AI Using Existing Laws as Microsoft, OpenAI, Anthropic Seek Tougher Rules",
+     "url": "https://finance.yahoo.com/technology/ai/articles/unduly-burdensome-regulation-white-house-031038508.html",
+     "publisher": "Benzinga"
     },
     {
-     "title": "Trump economic adviser is pre-blaming the Federal Reserve for a possible recession next year",
-     "url": "https://finance.yahoo.com/economy/policy/articles/trump-economic-adviser-pre-blaming-123000658.html",
-     "publisher": "Moneywise"
+     "title": "Chip Export Package Clears Congress 331-0 and Heads to the White House",
+     "url": "https://finance.yahoo.com/news/chip-export-package-clears-congress-151800058.html",
+     "publisher": "CNW Group"
     }
    ]
   }
@@ -769,8 +781,8 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-21T11:59:06Z",
- "week_updated_at": "2026-12-22T05:21:57Z",
- "generated_at": "2026-12-22T05:21:57Z",
+ "week_updated_at": "2026-12-23T05:12:08Z",
+ "generated_at": "2026-12-23T05:12:08Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.5-flash-lite": 1
