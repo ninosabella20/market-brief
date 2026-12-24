@@ -96,12 +96,17 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Chip export outlook damps Wall Street pre-bell sentiment as European markets rise.",
+    "line": "Tesla sales in Europe soared 140%, while regional inflation and growth opportunities captured investor attention.",
     "links": [
      {
-      "title": "Chip Export Outlook Damps Wall Street Pre-Bell; Asia Off, Europe Up",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/chip-export-outlook-damps-wall-110355348.html",
-      "publisher": "MT Newswires"
+      "title": "Christmas 2026: Where inflation is hitting Europe's festive budgets hardest",
+      "url": "https://finance.yahoo.com/economy/articles/christmas-2026-where-inflation-hitting-084501977.html",
+      "publisher": "Euronews"
+     },
+     {
+      "title": "Tesla Europe Sales Soar 140%",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-europe-sales-soar-140-145247866.html",
+      "publisher": "24/7 Wall St."
      }
     ]
    }
@@ -167,17 +172,17 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "New US chip export rules and export limits on companies like KLA sparked investor concern, causing Nvidia to slide and Nasdaq to tank.",
+    "line": "A U.S.-China trade truce extension provided a Christmas lift to U.S. and Asian stock futures, though skepticism lingered over critical supply chains.",
     "links": [
      {
-      "title": "3 Chip Stocks With Lower China Revenue Exposure After New US Export Rules",
-      "url": "https://finance.yahoo.com/technology/articles/3-chip-stocks-lower-china-020927735.html",
-      "publisher": "Simply Wall St."
+      "title": "US, China trade truce lends Christmas lift to stocks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-china-trade-truce-lends-033105868.html",
+      "publisher": "Reuters"
      },
      {
-      "title": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-tanks-nvidia-slides-china-213204508.html",
-      "publisher": "NY Post"
+      "title": "MP, USAR, CRML, UAMY Stocks Tumble Overnight: Critical Metals CEO Says China Truce Won’t Fix Supply Chains – Retail Calls It ‘An Empty Box’",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mp-usar-crml-uamy-stocks-022054138.html",
+      "publisher": "Stocktwits"
      }
     ]
    }
@@ -244,12 +249,12 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Mexico seeks to keep Taiwan server exports from inflating the US trade surplus.",
+    "line": "The U.S. was urged to tackle Mexico's secondhand clothing rules during the upcoming 2027 USMCA review.",
     "links": [
      {
-      "title": "Market Chatter: Mexico Seeks to Keep Taiwan Server Exports From Inflating US Trade Surplus",
-      "url": "https://finance.yahoo.com/economy/policy/articles/market-chatter-mexico-seeks-keep-184610542.html",
-      "publisher": "MT Newswires"
+      "title": "US urged to tackle Mexico secondhand clothing rules in 2027 USMCA review",
+      "url": "https://finance.yahoo.com/news/us-urged-tackle-mexico-secondhand-112508305.html",
+      "publisher": "Just Style"
      }
     ]
    }
@@ -316,8 +321,19 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "The Bank of Canada reached a consensus to raise interest rates to combat inflation risks, while October GDP advances were deemed unlikely to prompt hikes.",
+    "links": [
+     {
+      "title": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show",
+      "url": "https://finance.yahoo.com/economy/policy/articles/bank-canada-reached-clear-consensus-183843525.html",
+      "publisher": "Reuters"
+     },
+     {
+      "title": "Economists Say October GDP Advance Unlikely to Spur Bank of Canada Rate Hike",
+      "url": "https://finance.yahoo.com/economy/articles/economists-october-gdp-advance-unlikely-163425463.html",
+      "publisher": "MT Newswires"
+     }
+    ]
    }
   },
   {
@@ -381,8 +397,19 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Mizuho explored POWL structures to expand U.S. share sales in Japan, alongside major corporate developments in retail bonds and cross-border finance.",
+    "links": [
+     {
+      "title": "Japan to more than double retail bond issuance in fiscal 2027, Bloomberg reports",
+      "url": "https://finance.yahoo.com/economy/policy/articles/japan-more-double-retail-bond-015657711.html",
+      "publisher": "Investing.com"
+     },
+     {
+      "title": "Mizuho eyes POWL structure to expand U.S. share sales in Japan, Bloomberg reports",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-eyes-powl-structure-expand-165015090.html",
+      "publisher": "Investing.com"
+     }
+    ]
    }
   },
   {
@@ -447,16 +474,16 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Congress sends China chip curbs to Trump as tech stocks slide, while Trump signals skepticism on the chip export bill.",
+    "line": "Taiwan reported surging industrial output driven by the AI boom, while intense chip stock volatility continued to impact markets.",
     "links": [
      {
-      "title": "Trump signals skepticism on chip export bill in WSJ interview",
-      "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
-      "publisher": "Investing.com"
+      "title": "Taiwan industrial output surges 29% in November on AI boom",
+      "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-industrial-output-surges-29-205126172.html",
+      "publisher": "IntelliNews"
      },
      {
-      "title": "Michael Burry Ditched His NVIDIA Calls in Less Than a Week. Today It’s Sliding 4% as Congress Sends China Chip Curbs to Trump",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-ditched-nvidia-calls-165445461.html",
+      "title": "Chip Stocks Have Swung 5% or More in a Day 33 Times in 2026. In 2008, It Happened 23 Times",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-swung-5-more-203222612.html",
       "publisher": "24/7 Wall St."
      }
     ]
@@ -521,7 +548,7 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "U.S. now collects $20 billion a month in tariffs as the deficit continues to grow.",
+    "line": "The U.S. now collects $20 billion a month in tariffs as trade deficits persist, amid ongoing discussions regarding British and U.K. market investments.",
     "links": [
      {
       "title": "On This Day in 1807, Napoleon Banned All Trade With Britain to Wage Economic War, but the U.S. Now Collects $20 Billion a Month in Tariffs and the Deficit Still Grows",
@@ -594,8 +621,14 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "President Trump thanked Air India for purchasing Boeing Dreamliners, praising the U.S. plane maker.",
+    "links": [
+     {
+      "title": "Trump Thanks Air India for Buying Boeing Dreamliners, Calls Plane Maker 'a Great American Company'",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-thanks-air-india-buying-032213998.html",
+      "publisher": "Benzinga"
+     }
+    ]
    }
   },
   {
@@ -661,8 +694,19 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "State Street targeted Saudi Arabia's wealth market to expand its Middle East presence, and Citigroup received approval to open a new branch.",
+    "links": [
+     {
+      "title": "Market Chatter: State Street Targets Saudi Arabia's Wealth Market to Expand Middle East Presence",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-state-street-targets-094601143.html",
+      "publisher": "MT Newswires"
+     },
+     {
+      "title": "Citigroup Receives Approval to Open Branch in Saudi Arabia",
+      "url": "https://finance.yahoo.com/economy/policy/articles/citigroup-receives-approval-open-branch-111125542.html",
+      "publisher": "MT Newswires"
+     }
+    ]
    }
   },
   {
@@ -729,8 +773,14 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "SpaceX faced congressional backlash and drew scrutiny over its restriction of Starlink in Ukraine due to unauthorized drone usage.",
+    "links": [
+     {
+      "title": "SpaceX Admits Restricting Starlink In Ukraine Over Unauthorized Drone Use, Drawing Congressional Backlash: ‘Made the Case for That Legislation’",
+      "url": "https://finance.yahoo.com/technology/articles/spacex-admits-restricting-starlink-ukraine-021354639.html",
+      "publisher": "Benzinga"
+     }
+    ]
    }
   }
  ],
@@ -754,17 +804,17 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "Congress clears chip export package and White House orders agencies to police AI using existing laws, impacting tech sector markets.",
+   "line": "US Treasury clarified state pathways for stablecoin issuers under the GENIUS Act, while new Section 232 proposed tariffs and supply chain shifts drew focus.",
    "links": [
     {
-     "title": "'Unduly Burdensome Regulation': White House Orders Agencies to Police AI Using Existing Laws as Microsoft, OpenAI, Anthropic Seek Tougher Rules",
-     "url": "https://finance.yahoo.com/technology/ai/articles/unduly-burdensome-regulation-white-house-031038508.html",
-     "publisher": "Benzinga"
+     "title": "US Treasury Clarifies State Pathway for Stablecoin Issuers Under GENIUS Act",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/us-treasury-clarifies-state-pathway-001921900.html",
+     "publisher": "BeInCrypto"
     },
     {
-     "title": "Chip Export Package Clears Congress 331-0 and Heads to the White House",
-     "url": "https://finance.yahoo.com/news/chip-export-package-clears-congress-151800058.html",
-     "publisher": "CNW Group"
+     "title": "Commerce’s 14 Proposed Section 232 Derivative Articles: No-Deadline Commerce-USTR Decision | Same-Day Steel, Aluminum, and Copper Tariffs Could Reshape Sourcing",
+     "url": "https://finance.yahoo.com/economy/policy/articles/commerce-14-proposed-section-232-162700876.html",
+     "publisher": "GlobeNewswire"
     }
    ]
   }
@@ -781,8 +831,8 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-21T11:59:06Z",
- "week_updated_at": "2026-12-23T05:12:08Z",
- "generated_at": "2026-12-23T05:12:08Z",
+ "week_updated_at": "2026-12-24T05:11:44Z",
+ "generated_at": "2026-12-24T05:11:44Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.5-flash-lite": 1
