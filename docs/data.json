@@ -1,8 +1,6 @@
 {
  "generated_at": "2026-12-25T05:01:31Z",
- "notices": [
-  "Stories not refreshed for: Consumer Staples (showing previous stories where available)."
- ],
+ "notices": [],
  "model": "gemini-3.5-flash-lite",
  "market": {
   "rows": [
@@ -191,7 +189,7 @@
   }
  },
  "stories": {
-  "updated_at": "2026-12-25T05:08:25Z",
+  "updated_at": "2026-12-25T11:30:19Z",
   "sectors": {
    "XLK": {
     "name": "Information Technology",
@@ -1498,134 +1496,336 @@
    },
    "XLP": {
     "name": "Consumer Staples",
-    "updated_at": "2026-12-24T05:04:51Z",
+    "updated_at": "2026-12-25T11:30:05Z",
     "items": [
      {
-      "headline": "Altria and Japan Tobacco Submit $40 Billion Final Bid for Imperial Brands",
-      "company": "Imperial Brands PLC",
-      "ticker": "IMB.L",
-      "country": "United Kingdom",
-      "profile": "Imperial Brands is a British multinational tobacco manufacturer and one of the world's largest cigarette companies, headquartered in Bristol, United Kingdom.",
-      "why_it_matters": "This multi-billion-dollar cross-border buyout proposal represents major consolidation within the global tobacco industry, signaling aggressive strategic maneuvers by major players to secure scale and alternative nicotine assets.",
+      "headline": "Japan Tobacco and Altria Advance Takeover Proposal for Imperial Brands",
+      "company": "Japan Tobacco Inc.",
+      "ticker": "2914.T",
+      "country": "Japan",
+      "profile": "Japan Tobacco is a multinational tobacco company, ranking among the world's largest tobacco manufacturers, headquartered in Tokyo, Japan.",
+      "why_it_matters": "This potential mega-merger represents a massive consolidation within the global tobacco industry, altering market share dynamics and reshaping capital allocation strategies for major consumer staples players.",
       "what_happened": {
-       "strategy": "Imperial Brands has navigated declining traditional cigarette volumes by investing in next-generation nicotine products while facing pressure from major international competitors.",
-       "event": "Altria and Japan Tobacco submitted a best and final takeover proposal valuing Imperial Brands at up to 31.32 billion pounds ($40 billion).",
-       "why": "The consortium seeks to consolidate global tobacco market share and expand scale as smoking rates decline and alternative product investments accelerate."
+       "strategy": "The companies pursued an expanded regional acquisition strategy to consolidate tobacco operations.",
+       "event": "Japan Tobacco shares rose after Imperial Brands signaled support for a joint takeover proposal from Japan Tobacco and Altria.",
+       "why": "Imperial Brands indicated readiness to back the proposal, prompting higher investor confidence."
       },
       "jargon": [
        {
         "term": "takeover proposal",
-        "plain": "An official offer made by one company to buy another company."
+        "plain": "An offer made by one company to buy control of another company."
        }
       ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-stock-surges-altria-142949241.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/japan-tobacco-shares-rise-imperial-060858499.html",
       "source": "Investing.com",
       "image": null,
-      "published": "2026-12-23",
+      "published": "2026-12-25",
       "related": [
-       "MO",
        "IMB.L",
+       "MO",
        "2914.T",
+       "^N225",
        "2914"
       ],
       "link_verified": true,
-      "symbol": "IMB.L",
+      "symbol": "2914.T",
       "growth": {
-       "w1": -6.03,
-       "y1": 9.0,
-       "y5": 111.28,
-       "as_of": "2026-12-22"
+       "w1": 3.24,
+       "y1": 6.5,
+       "y5": 157.89,
+       "as_of": "2026-12-25"
       },
       "facts": {
-       "name": "Imperial Brands PLC",
-       "currency": "GBp",
-       "price": 3657.0,
-       "market_cap": 27300939776,
-       "country": "United Kingdom",
+       "name": "Japan Tobacco Inc.",
+       "currency": "JPY",
+       "price": 6143.0,
+       "market_cap": 10906465468416,
+       "country": "Japan",
        "industry": "Tobacco",
-       "website": "https://www.imperialbrandsplc.com",
-       "logo": "https://www.google.com/s2/favicons?domain=imperialbrandsplc.com&sz=128",
-       "exchange": "LSE",
+       "website": "https://www.jt.com",
+       "logo": "https://www.google.com/s2/favicons?domain=jt.com&sz=128",
+       "exchange": "Tokyo",
        "partial": false,
        "consensus": {
-        "rating": "Hold",
-        "mean": 2.56,
-        "analysts": 8,
-        "target_mean": 3593.75,
-        "upside": -1.7,
+        "rating": "Buy",
+        "mean": 1.92,
+        "analysts": 12,
+        "target_mean": 6853.67,
+        "upside": 11.6,
         "breakdown": {
-         "buy": 2,
-         "hold": 7,
-         "sell": 0
+         "buy": 9,
+         "hold": 2,
+         "sell": 1
         }
        },
-       "ratings_ticker": "IMB.L",
+       "ratings_ticker": "2914.T",
        "ratings": []
       }
      },
      {
-      "headline": "Varun Beverages Withdraws From Proposed Acquisition of Dairibord",
-      "company": "Varun Beverages Ltd",
-      "ticker": "VBL.NS",
-      "country": "India",
-      "profile": "Varun Beverages is a large Indian franchisee and distributor of PepsiCo beverage products, operating across multiple international markets.",
-      "why_it_matters": "The termination of this cross-border transaction highlights the regulatory hurdles and complexities consumer staples companies face when pursuing emerging-market expansion and regional acquisitions.",
+      "headline": "Coca-Cola Raises 2026 Outlook Driven by Resilient Demand and Pricing",
+      "company": "The Coca-Cola Company",
+      "ticker": "KO",
+      "country": "United States",
+      "profile": "The Coca-Cola Company is the world's largest non-alcoholic beverage maker and distributor, headquartered in Atlanta, Georgia, United States.",
+      "why_it_matters": "Upgraded earnings guidance from an industry bellwether signals that major consumer staples firms are successfully navigating cost pressures through pricing power and stable demand.",
       "what_happened": {
-       "strategy": "Varun Beverages pursued regional inorganic expansion through the planned acquisition of shares in Zimbabwean dairy producer Dairibord.",
-       "event": "Varun Beverages pulled out of the deal after confirming the planned share purchase by three investors would not proceed to regulatory determination.",
-       "why": "The transaction failed to advance through the required regulatory review by Zimbabwe's Competition and Tariff Commission."
+       "strategy": "Coca-Cola relied on broad scale, volume momentum, and distribution partnerships to sustain financial growth.",
+       "event": "Coca-Cola lifted its 2026 outlook, projecting at least 11% comparable EPS growth backed by firm pricing and new customer agreements like KFC.",
+       "why": "Resilient consumer demand and successful distribution wins drove stronger cash generation expectations."
       },
       "jargon": [
        {
-        "term": "franchisee",
-        "plain": "A business given the right by a larger company to sell its branded products."
+        "term": "EPS growth",
+        "plain": "An increase in the portion of a company's profit allocated to each share of stock."
+       },
+       {
+        "term": "bellwether",
+        "plain": "A leading company that indicates the direction of an entire industry."
        }
       ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/varun-beverages-pulls-dairibord-deal-132545119.html",
-      "source": "Just Food",
-      "image": "https://media.zenfs.com/en/just_food_692/a01ed80a8f56685860cad4fe45d738fb.jpg",
-      "published": "2026-12-23",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/raised-earnings-outlook-coca-cola-151125019.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/71e11254e29213fe4e4e37c45c1fc2ce.jpg",
+      "published": "2026-12-24",
       "related": [
-       "VBL.NS",
-       "PEP"
+       "KO"
       ],
       "link_verified": true,
-      "symbol": "VBL.NS",
+      "symbol": "KO",
       "growth": {
-       "w1": -1.65,
-       "y1": -10.84,
-       "y5": 280.5,
+       "w1": 1.38,
+       "y1": 34.17,
+       "y5": 61.58,
        "as_of": "2026-12-24"
       },
       "facts": {
-       "name": "Varun Beverages Limited",
-       "currency": "INR",
-       "price": 425.75,
-       "market_cap": 1440121749504,
-       "country": "India",
+       "name": "The Coca-Cola Company",
+       "currency": "USD",
+       "price": 94.07,
+       "market_cap": 404679950336,
+       "country": "United States",
        "industry": "Beverages - Non-Alcoholic",
-       "website": "https://www.varunbeverages.com",
-       "logo": "https://www.google.com/s2/favicons?domain=varunbeverages.com&sz=128",
-       "exchange": "NSE",
+       "website": "https://www.coca-colacompany.com",
+       "logo": "https://www.google.com/s2/favicons?domain=coca-colacompany.com&sz=128",
+       "exchange": "NYSE",
        "partial": false,
        "consensus": {
-        "rating": "Strong Buy",
-        "mean": 1.26,
-        "analysts": 27,
-        "target_mean": 515.41,
-        "upside": 21.1,
+        "rating": "Buy",
+        "mean": 1.81,
+        "analysts": 25,
+        "target_mean": 101.04,
+        "upside": 7.4,
         "breakdown": {
-         "buy": 25,
-         "hold": 2,
+         "buy": 20,
+         "hold": 6,
+         "sell": 1
+        }
+       },
+       "ratings_ticker": "KO",
+       "ratings": [
+        {
+         "firm": "Morgan Stanley",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-12-07",
+         "target": 108.0
+        },
+        {
+         "firm": "Wolfe Research",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "init",
+         "date": "2026-11-18",
+         "target": null
+        },
+        {
+         "firm": "TD Cowen",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-17",
+         "target": 112.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Costco Slashes Prices Following Tariff Refunds to Aid Consumers",
+      "company": "Costco Wholesale Corporation",
+      "ticker": "COST",
+      "country": "United States",
+      "profile": "Costco Wholesale Corporation is a multinational membership warehouse club operator, ranking as one of the largest retailers in the world, headquartered in Issaquah, Washington, United States.",
+      "why_it_matters": "Price reductions by major warehouse retailers illustrate shifting retail dynamics and efforts to alleviate consumer wallet strain, impacting sector-wide margins and promotional strategies.",
+      "what_happened": {
+       "strategy": "Costco aimed to pass savings back to its members to reinforce customer value during inflationary periods.",
+       "event": "Costco announced it is slashing prices on key items after receiving tariff refunds to help strapped consumers.",
+       "why": "Management decided to invest tariff refund dollars directly into lowering member prices."
+      },
+      "jargon": [
+       {
+        "term": "tariff refunds",
+        "plain": "Money returned by the government from import taxes previously paid."
+       }
+      ],
+      "url": "https://finance.yahoo.com/economy/policy/articles/costco-says-slashing-prices-tariff-110000188.html",
+      "source": "Moneywise",
+      "image": "https://media.zenfs.com/en/moneywise_327/220a811a45c06f48ab1867ddb3450bc3.jpg",
+      "published": "2026-12-24",
+      "related": [
+       "COST"
+      ],
+      "link_verified": true,
+      "symbol": "COST",
+      "growth": {
+       "w1": 3.15,
+       "y1": 20.64,
+       "y5": 91.11,
+       "as_of": "2026-12-24"
+      },
+      "facts": {
+       "name": "Costco Wholesale Corporation",
+       "currency": "USD",
+       "price": 1051.81,
+       "market_cap": 466765152256,
+       "country": "United States",
+       "industry": "Discount Stores",
+       "website": "https://www.costco.com",
+       "logo": "https://www.google.com/s2/favicons?domain=costco.com&sz=128",
+       "exchange": "NasdaqGS",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 2.07,
+        "analysts": 36,
+        "target_mean": 1119.47,
+        "upside": 6.4,
+        "breakdown": {
+         "buy": 23,
+         "hold": 16,
+         "sell": 2
+        }
+       },
+       "ratings_ticker": "COST",
+       "ratings": [
+        {
+         "firm": "Evercore ISI Group",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-12-08",
+         "target": 1170.0
+        },
+        {
+         "firm": "RBC Capital",
+         "grade": "Sector Perform",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-12-04",
+         "target": 1003.0
+        },
+        {
+         "firm": "Truist Securities",
+         "grade": "Hold",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-12-03",
+         "target": 1027.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Mondelez Affirms Early 2027 Dividend and Appoints New Regional Leader",
+      "company": "Mondelez International, Inc.",
+      "ticker": "MDLZ",
+      "country": "United States",
+      "profile": "Mondelez International is a leading global snack and confectionery food manufacturing company, headquartered in Chicago, Illinois, United States.",
+      "why_it_matters": "Leadership changes in emerging high-growth markets combined with stable dividend commitments highlight how packaged food giants balance expansion efforts with reliable shareholder payouts.",
+      "what_happened": {
+       "strategy": "Mondelez focused on expanding leadership in core growth geographies while maintaining steady shareholder returns.",
+       "event": "Mondelez appointed Haris Bajramovic as VP Managing Director for Southern Africa and affirmed a regular quarterly dividend of $0.52 per share for early 2027.",
+       "why": "Management placed a seasoned FMCG leader over a designated key growth region to boost regional performance."
+      },
+      "jargon": [
+       {
+        "term": "FMCG",
+        "plain": "Products that are sold quickly and at a relatively low cost, such as packaged foods and toiletries."
+       },
+       {
+        "term": "quarterly dividend",
+        "plain": "A regular payment of cash made by a company to its shareholders every three months."
+       }
+      ],
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mondelez-international-mdlz-bargain-dividend-051310913.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/b8a19914e2c650ac64b2231c7ce1fc3f.jpg",
+      "published": "2026-12-25",
+      "related": [
+       "MDLZ"
+      ],
+      "link_verified": true,
+      "symbol": "MDLZ",
+      "growth": {
+       "w1": 2.03,
+       "y1": 16.97,
+       "y5": -1.62,
+       "as_of": "2026-12-24"
+      },
+      "facts": {
+       "name": "Mondelez International, Inc.",
+       "currency": "USD",
+       "price": 63.89,
+       "market_cap": 80874414080,
+       "country": "United States",
+       "industry": "Confectioners",
+       "website": "https://www.mondelezinternational.com",
+       "logo": "https://www.google.com/s2/favicons?domain=mondelezinternational.com&sz=128",
+       "exchange": "NasdaqGS",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 1.79,
+        "analysts": 23,
+        "target_mean": 71.61,
+        "upside": 12.1,
+        "breakdown": {
+         "buy": 17,
+         "hold": 7,
          "sell": 0
         }
        },
-       "ratings_ticker": "VBL.NS",
-       "ratings": []
+       "ratings_ticker": "MDLZ",
+       "ratings": [
+        {
+         "firm": "Freedom Broker",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "up",
+         "date": "2026-10-31",
+         "target": 71.0
+        },
+        {
+         "firm": "TD Cowen",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-30",
+         "target": 75.0
+        },
+        {
+         "firm": "BNP Paribas",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-30",
+         "target": 72.0
+        }
+       ]
       }
      }
-    ],
-    "stale": true
+    ]
    },
    "XLF": {
     "name": "Financials",
@@ -4157,5 +4357,6 @@
    "gemini-3.8-flash-tts",
    "gemini-3.8-flash-lite-tts"
   ]
- }
+ },
+ "catchup_at": "2026-12-25T11:27:24Z"
 }
