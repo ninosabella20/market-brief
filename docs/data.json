@@ -1,8 +1,6 @@
 {
  "generated_at": "2026-12-26T05:01:32Z",
- "notices": [
-  "Stories not refreshed for: Consumer Discretionary (showing previous stories where available)."
- ],
+ "notices": [],
  "model": "gemini-3.5-flash-lite",
  "market": {
   "rows": [
@@ -191,7 +189,7 @@
   }
  },
  "stories": {
-  "updated_at": "2026-12-26T05:10:00Z",
+  "updated_at": "2026-12-26T10:59:33Z",
   "sectors": {
    "XLK": {
     "name": "Information Technology",
@@ -1015,440 +1013,268 @@
    },
    "XLY": {
     "name": "Consumer Discretionary",
-    "updated_at": "2026-12-25T05:05:24Z",
+    "updated_at": "2026-12-26T10:59:30Z",
     "items": [
      {
-      "headline": "Tesla Delivers First $29,990 Cybercab to Private Customer",
-      "company": "Tesla, Inc.",
-      "ticker": "TSLA",
+      "headline": "Chipotle Expands Share Buyback by $1.3 Billion Following $2.1 Billion Repurchase",
+      "company": "Chipotle Mexican Grill, Inc.",
+      "ticker": "CMG",
       "country": "United States",
-      "profile": "Tesla designs, manufactures, and sells electric vehicles, energy storage systems, and solar panels, ranking as the world's most valuable automaker and headquartered in the United States.",
-      "why_it_matters": "Commercializing low-cost autonomous robotaxis could fundamentally disrupt traditional ride-hailing economics and establish a new high-margin software and fleet service revenue model for the automotive sector.",
+      "profile": "Chipotle operates a fast-casual Mexican restaurant chain globally and is a major player in the restaurant industry, headquartered in the United States.",
+      "why_it_matters": "Massive share buybacks signal strong ongoing free cash flow generation within the consumer discretionary restaurant space, bolstering investor confidence in earnings stability.",
       "what_happened": {
-       "strategy": "Tesla pursued autonomous robotaxi development alongside its core electric vehicle production to expand its future revenue streams.",
-       "event": "Tesla delivered its first Cybercab to a private customer at a base price of $29,990.",
-       "why": "The delivery marks an operational milestone in Elon Musk's timeline to scale autonomous commercial vehicle services ahead of 2027."
+       "strategy": "The company aimed to return capital to shareholders through aggressive capital allocation and equity repurchases.",
+       "event": "Chipotle bought back $2.1 billion of stock in 2026 and its board added $1.3 billion to its buyback authorization.",
+       "why": "The board expanded the repurchase program to capitalize on share value and return excess cash to investors."
       },
       "jargon": [
        {
-        "term": "robotaxi",
-        "plain": "An autonomous self-driving vehicle operated for commercial passenger transport without a human driver."
+        "term": "share buyback",
+        "plain": "A company buying its own shares from the open market to reduce the total number of available stocks and usually increase their value."
        }
       ],
-      "url": "https://finance.yahoo.com/technology/articles/tesla-delivers-first-29-990-173834283.html",
-      "source": "GuruFocus.com",
-      "image": null,
-      "published": "2026-12-24",
-      "related": [
-       "TSLA"
-      ],
-      "link_verified": true,
-      "symbol": "TSLA",
-      "growth": {
-       "w1": 4.65,
-       "y1": -18.93,
-       "y5": 10.64,
-       "as_of": "2026-12-24"
-      },
-      "facts": {
-       "name": "Tesla, Inc.",
-       "currency": "USD",
-       "price": 393.52,
-       "market_cap": 1555489226752,
-       "country": "United States",
-       "industry": "Auto Manufacturers",
-       "website": "https://www.tesla.com",
-       "logo": "https://www.google.com/s2/favicons?domain=tesla.com&sz=128",
-       "exchange": "NasdaqGS",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 2.32,
-        "analysts": 43,
-        "target_mean": 407.37,
-        "upside": 3.5,
-        "breakdown": {
-         "buy": 21,
-         "hold": 23,
-         "sell": 3
-        }
-       },
-       "ratings_ticker": "TSLA",
-       "ratings": [
-        {
-         "firm": "GLJ Research",
-         "grade": "Sell",
-         "rating": "sell",
-         "action": "reit",
-         "date": "2026-11-05",
-         "target": 24.86
-        },
-        {
-         "firm": "Barclays",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "up",
-         "date": "2026-10-26",
-         "target": 450.0
-        },
-        {
-         "firm": "UBS",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-22",
-         "target": 425.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Tesla Plans Thousands of New Jobs at Giga Berlin for Cybercab Production",
-      "company": "Tesla, Inc.",
-      "ticker": "TSLA",
-      "country": "United States",
-      "profile": "Tesla designs, manufactures, and sells electric vehicles, energy storage systems, and solar panels, ranking as the world's most valuable automaker and headquartered in the United States.",
-      "why_it_matters": "Substantial workforce expansions at major manufacturing hubs indicate that automotive companies are accelerating capital expenditure for next-generation vehicle architectures.",
-      "what_happened": {
-       "strategy": "Tesla aimed to scale manufacturing capacity internationally to support its upcoming autonomous vehicle fleet rollout.",
-       "event": "Tesla announced plans to hire thousands of additional workers at its Giga Berlin facility ahead of early 2027 construction preparations.",
-       "why": "Plant management confirmed the expansion is directly driven by the need to ramp up manufacturing capacity for the Cybercab robotaxi."
-      },
-      "jargon": [
-       {
-        "term": "Giga Berlin",
-        "plain": "Tesla's major manufacturing factory located in Germany."
-       }
-      ],
-      "url": "https://finance.yahoo.com/technology/articles/tesla-plans-thousands-jobs-germany-013004664.html",
-      "source": "Benzinga",
-      "image": "https://media.zenfs.com/en/benzinga_79/f66c46e157f60499a63c0efe205ced10.jpg",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/chipotle-bought-back-2-1-111940630.html",
+      "source": "TIKR",
+      "image": "https://media.zenfs.com/en/tikr_258/42441fc35a5063de142010dffebb5033",
       "published": "2026-12-25",
       "related": [
-       "TSLA"
+       "CMG",
+       "MCD",
+       "CAVA"
       ],
       "link_verified": true,
-      "symbol": "TSLA",
+      "symbol": "CMG",
       "growth": {
-       "w1": 4.65,
-       "y1": -18.93,
-       "y5": 10.64,
+       "w1": 7.46,
+       "y1": -1.93,
+       "y5": 6.28,
        "as_of": "2026-12-24"
       },
       "facts": {
-       "name": "Tesla, Inc.",
+       "name": "Chipotle Mexican Grill, Inc.",
        "currency": "USD",
-       "price": 393.52,
-       "market_cap": 1555489226752,
-       "country": "United States",
-       "industry": "Auto Manufacturers",
-       "website": "https://www.tesla.com",
-       "logo": "https://www.google.com/s2/favicons?domain=tesla.com&sz=128",
-       "exchange": "NasdaqGS",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 2.32,
-        "analysts": 43,
-        "target_mean": 407.37,
-        "upside": 3.5,
-        "breakdown": {
-         "buy": 21,
-         "hold": 23,
-         "sell": 3
-        }
-       },
-       "ratings_ticker": "TSLA",
-       "ratings": [
-        {
-         "firm": "GLJ Research",
-         "grade": "Sell",
-         "rating": "sell",
-         "action": "reit",
-         "date": "2026-11-05",
-         "target": 24.86
-        },
-        {
-         "firm": "Barclays",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "up",
-         "date": "2026-10-26",
-         "target": 450.0
-        },
-        {
-         "firm": "UBS",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-22",
-         "target": 425.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Starbucks Tests Smaller Formats and Closes Underperforming Stores",
-      "company": "Starbucks Corporation",
-      "ticker": "SBUX",
-      "country": "United States",
-      "profile": "Starbucks is the world's largest specialty coffeehouse chain, roasting, marketing, and retailing coffee beverages globally from its headquarters in the United States.",
-      "why_it_matters": "Physical footprint optimization is a critical lever for restaurant operators seeking to protect operating margins in an environment characterized by selective consumer spending.",
-      "what_happened": {
-       "strategy": "Starbucks focused on optimizing its physical store footprint to navigate shifting consumer traffic and improve unit profitability.",
-       "event": "Starbucks is closing underperforming North American stores while testing smaller formats to improve efficiency.",
-       "why": "The portfolio reset is designed to cut operational costs and enhance overall store-level profitability amidst shifting retail demand."
-      },
-      "jargon": [
-       {
-        "term": "unit profitability",
-        "plain": "The net profit generated by a single individual store location after all operating expenses are paid."
-       }
-      ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sbuxs-store-closures-portfolio-reset-124300279.html",
-      "source": "Zacks",
-      "image": "https://media.zenfs.com/en/zacks.com/99ba349c4eac0255aadbb1fbcc06cd96.jpg_up.jpg",
-      "published": "2026-12-24",
-      "related": [
-       "SBUX",
-       "QSR",
-       "BROS"
-      ],
-      "link_verified": true,
-      "symbol": "SBUX",
-      "growth": {
-       "w1": 3.78,
-       "y1": 26.12,
-       "y5": -5.08,
-       "as_of": "2026-12-24"
-      },
-      "facts": {
-       "name": "Starbucks Corporation",
-       "currency": "USD",
-       "price": 106.66,
-       "market_cap": 121603063808,
+       "price": 37.17,
+       "market_cap": 47019118592,
        "country": "United States",
        "industry": "Restaurants",
-       "website": "https://www.starbucks.com",
-       "logo": "https://www.google.com/s2/favicons?domain=starbucks.com&sz=128",
-       "exchange": "NasdaqGS",
+       "website": "https://www.chipotle.com",
+       "logo": "https://www.google.com/s2/favicons?domain=chipotle.com&sz=128",
+       "exchange": "NYSE",
        "partial": false,
        "consensus": {
         "rating": "Buy",
-        "mean": 2.32,
-        "analysts": 31,
-        "target_mean": 111.48,
-        "upside": 4.5,
+        "mean": 1.86,
+        "analysts": 32,
+        "target_mean": 41.31,
+        "upside": 11.1,
         "breakdown": {
-         "buy": 16,
-         "hold": 18,
-         "sell": 3
-        }
-       },
-       "ratings_ticker": "SBUX",
-       "ratings": [
-        {
-         "firm": "UBS",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-11-06",
-         "target": 110.0
-        },
-        {
-         "firm": "Citigroup",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-11-02",
-         "target": 107.0
-        },
-        {
-         "firm": "Guggenheim",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-11-02",
-         "target": 103.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "GameStop's Stake in eBay Slips as eBay Stock Hits Eight-Month Low",
-      "company": "eBay Inc.",
-      "ticker": "EBAY",
-      "country": "United States",
-      "profile": "eBay operates a massive global e-commerce marketplace facilitating consumer-to-consumer and business-to-consumer online trade, headquartered in the United States.",
-      "why_it_matters": "Markdowns on large corporate equity holdings can constrain liquidity and force strategic portfolio reallocations for retail and e-commerce sector participants.",
-      "what_happened": {
-       "strategy": "GameStop built a multi-billion dollar equity stake in peer platforms to deploy excess capital and diversify asset holdings.",
-       "event": "GameStop's $4.4 billion equity stake went underwater as eBay stock dropped to an eight-month low.",
-       "why": "A broader decline in eBay's share price pushed the market value of GameStop's investment below its initial acquisition cost."
-      },
-      "jargon": [
-       {
-        "term": "underwater",
-        "plain": "An investment whose current market value has fallen below the original purchase price paid for it."
-       }
-      ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-4-4-billion-ebay-135249536.html",
-      "source": "24/7 Wall St.",
-      "image": "https://media.zenfs.com/en/24_7_wall_st__718/75c0fee49ba6f863158e2d04a55bcc28.jpg",
-      "published": "2026-12-24",
-      "related": [
-       "EBAY",
-       "GME"
-      ],
-      "link_verified": true,
-      "symbol": "EBAY",
-      "growth": {
-       "w1": -1.09,
-       "y1": 16.48,
-       "y5": 51.86,
-       "as_of": "2026-12-24"
-      },
-      "facts": {
-       "name": "eBay Inc.",
-       "currency": "USD",
-       "price": 98.54,
-       "market_cap": 43259060224,
-       "country": "United States",
-       "industry": "Internet Retail",
-       "website": "https://www.ebayinc.com",
-       "logo": "https://www.google.com/s2/favicons?domain=ebayinc.com&sz=128",
-       "exchange": "NasdaqGS",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 2.47,
-        "analysts": 27,
-        "target_mean": 127.26,
-        "upside": 29.1,
-        "breakdown": {
-         "buy": 12,
-         "hold": 18,
-         "sell": 2
-        }
-       },
-       "ratings_ticker": "EBAY",
-       "ratings": [
-        {
-         "firm": "Argus Research",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-05",
-         "target": 138.0
-        },
-        {
-         "firm": "Citigroup",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-30",
-         "target": 145.0
-        },
-        {
-         "firm": "Susquehanna",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-30",
-         "target": 125.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Booking Holdings Trades at Forward Discount Amid AI Fears",
-      "company": "Booking Holdings Inc.",
-      "ticker": "BKNG",
-      "country": "United States",
-      "profile": "Booking Holdings is the world's largest online travel agency conglomerate, offering lodging, flight, and rental reservations through brands like Booking.com, headquartered in the United States.",
-      "why_it_matters": "Dislocations between fundamental earnings growth expectations and depressed multiples in major travel intermediaries can present re-rating opportunities for sector investors.",
-      "what_happened": {
-       "strategy": "Booking Holdings maintained its core online travel aggregation platform while analysts projected long-term double-digit earnings growth.",
-       "event": "Booking Holdings traded at a forward P/E of 13x, falling well below its five-year average of 20x.",
-       "why": "Market-wide selloffs driven by unfounded investor fears regarding generative artificial intelligence disrupting travel aggregators created a valuation discount."
-      },
-      "jargon": [
-       {
-        "term": "forward P/E",
-        "plain": "A valuation metric comparing a company's current stock price to its estimated future earnings per share."
-       }
-      ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-booking-selloff-mostly-over-133829725.html",
-      "source": "TIKR",
-      "image": "https://media.zenfs.com/en/tikr_258/79f013972e8edf2b81b7b120c8c79c32",
-      "published": "2026-12-24",
-      "related": [
-       "BKNG",
-       "EXPE",
-       "ABNB"
-      ],
-      "link_verified": true,
-      "symbol": "BKNG",
-      "growth": {
-       "w1": 3.23,
-       "y1": -29.77,
-       "y5": 59.23,
-       "as_of": "2026-12-24"
-      },
-      "facts": {
-       "name": "Booking Holdings Inc.",
-       "currency": "USD",
-       "price": 153.0,
-       "market_cap": 113786290176,
-       "country": "United States",
-       "industry": "Travel Services",
-       "website": "https://www.bookingholdings.com",
-       "logo": "https://www.google.com/s2/favicons?domain=bookingholdings.com&sz=128",
-       "exchange": "NasdaqGS",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 1.54,
-        "analysts": 35,
-        "target_mean": 213.43,
-        "upside": 39.5,
-        "breakdown": {
-         "buy": 30,
-         "hold": 7,
+         "buy": 22,
+         "hold": 14,
          "sell": 0
         }
        },
-       "ratings_ticker": "BKNG",
+       "ratings_ticker": "CMG",
        "ratings": [
-        {
-         "firm": "UBS",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-04",
-         "target": 267.0
-        },
-        {
-         "firm": "Citigroup",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-04",
-         "target": 220.0
-        },
         {
          "firm": "JP Morgan",
          "grade": "Overweight",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-04",
-         "target": 205.0
+         "date": "2026-12-09",
+         "target": 42.0
+        },
+        {
+         "firm": "Bernstein",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-29",
+         "target": 43.0
+        },
+        {
+         "firm": "RBC Capital",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-29",
+         "target": 40.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Tesla Delivers Privately Owned Cybercabs with Owner-Managed Insurance Terms",
+      "company": "Tesla, Inc.",
+      "ticker": "TSLA",
+      "country": "United States",
+      "profile": "Tesla designs and manufactures fully electric vehicles, solar roof panels, and energy storage systems, ranking as a global automotive and clean energy leader based in the United States.",
+      "why_it_matters": "Shifting product liability and insurance costs directly to private vehicle owners creates unique operational and regulatory precedents for autonomous vehicle deployment in the automotive sector.",
+      "what_happened": {
+       "strategy": "Tesla aimed to commercialize autonomous vehicles through a direct purchase and subscription model for consumer-owned robotaxis.",
+       "event": "Tesla delivered its first privately owned Cybercabs at $29,990 upfront plus $299 monthly, leaving insurance liability to the owner.",
+       "why": "The delivery marks the initial rollout phase of its planned autonomous vehicle and robotaxi commercial ecosystem."
+      },
+      "jargon": [
+       {
+        "term": "product liability",
+        "plain": "A manufacturer's legal responsibility for any injuries or damages caused by a defective product."
+       }
+      ],
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-not-assumed-product-liability-095506888.html",
+      "source": "TIKR",
+      "image": "https://media.zenfs.com/en/tikr_258/a64453bbc0158cded48264dfdd23715e",
+      "published": "2026-12-25",
+      "related": [
+       "TSLA",
+       "UBER"
+      ],
+      "link_verified": true,
+      "symbol": "TSLA",
+      "growth": {
+       "w1": 4.65,
+       "y1": -18.93,
+       "y5": 10.64,
+       "as_of": "2026-12-24"
+      },
+      "facts": {
+       "name": "Tesla, Inc.",
+       "currency": "USD",
+       "price": 393.52,
+       "market_cap": 1555489226752,
+       "country": "United States",
+       "industry": "Auto Manufacturers",
+       "website": "https://www.tesla.com",
+       "logo": "https://www.google.com/s2/favicons?domain=tesla.com&sz=128",
+       "exchange": "NasdaqGS",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 2.32,
+        "analysts": 43,
+        "target_mean": 407.37,
+        "upside": 3.5,
+        "breakdown": {
+         "buy": 21,
+         "hold": 23,
+         "sell": 3
+        }
+       },
+       "ratings_ticker": "TSLA",
+       "ratings": [
+        {
+         "firm": "BNP Paribas",
+         "grade": "Underperform",
+         "rating": "sell",
+         "action": "down",
+         "date": "2026-12-08",
+         "target": 268.0
+        },
+        {
+         "firm": "JP Morgan",
+         "grade": "Neutral",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-12-07",
+         "target": 380.0
+        },
+        {
+         "firm": "Jefferies",
+         "grade": "Hold",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-12-07",
+         "target": 435.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Amazon Cancels $45 Million OpenAI CEO Sam Altman Biopic Project",
+      "company": "Amazon.com, Inc.",
+      "ticker": "AMZN",
+      "country": "United States",
+      "profile": "Amazon is a multinational technology and e-commerce giant that also dominates cloud computing and digital streaming, headquartered in the United States.",
+      "why_it_matters": "Content write-downs and cancellation of multi-million dollar film projects highlight disciplined spending adjustments within major streaming and media platforms.",
+      "what_happened": {
+       "strategy": "Amazon sought to expand its original entertainment content catalog by developing high-profile biographical films.",
+       "event": "Amazon cancelled the planned release of Artificial, a $45 million biopic on OpenAI CEO Sam Altman.",
+       "why": "The production was scrapped during development for undisclosed strategic or creative reasons."
+      },
+      "jargon": [
+       {
+        "term": "biopic",
+        "plain": "A biographical motion picture that chronicles the life of a real historical person."
+       }
+      ],
+      "url": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-cancels-45-220707874.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/2292b802eaf1e7d4ac12a1e00159451c.jpg",
+      "published": "2026-12-25",
+      "related": [
+       "AMZN",
+       "OPAI.PVT"
+      ],
+      "link_verified": true,
+      "symbol": "AMZN",
+      "growth": {
+       "w1": 5.7,
+       "y1": 18.0,
+       "y5": 60.29,
+       "as_of": "2026-12-24"
+      },
+      "facts": {
+       "name": "Amazon.com, Inc.",
+       "currency": "USD",
+       "price": 274.21,
+       "market_cap": 2965070413824,
+       "country": "United States",
+       "industry": "Internet Retail",
+       "website": "https://www.amazon.com",
+       "logo": "https://www.google.com/s2/favicons?domain=amazon.com&sz=128",
+       "exchange": "NasdaqGS",
+       "partial": false,
+       "consensus": {
+        "rating": "Strong Buy",
+        "mean": 1.32,
+        "analysts": 61,
+        "target_mean": 327.2,
+        "upside": 19.3,
+        "breakdown": {
+         "buy": 60,
+         "hold": 3,
+         "sell": 0
+        }
+       },
+       "ratings_ticker": "AMZN",
+       "ratings": [
+        {
+         "firm": "Stifel",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "init",
+         "date": "2026-12-08",
+         "target": 325.0
+        },
+        {
+         "firm": "TD Cowen",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-12-07",
+         "target": 360.0
+        },
+        {
+         "firm": "RBC Capital",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "reit",
+         "date": "2026-12-02",
+         "target": 330.0
         }
        ]
       }
      }
-    ],
-    "stale": true
+    ]
    },
    "XLP": {
     "name": "Consumer Staples",
@@ -4528,5 +4354,6 @@
    "gemini-3.8-flash-tts",
    "gemini-3.8-flash-lite-tts"
   ]
- }
+ },
+ "catchup_at": "2026-12-26T10:55:05Z"
 }

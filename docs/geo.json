@@ -96,12 +96,12 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "The ECB is very likely to pause interest rate hikes at its next policy meeting.",
+    "line": "Wall Street pre-bell gains were lifted by China trade and oil outlooks as European markets traded higher.",
     "links": [
      {
-      "title": "ECB very likely to pause rate hikes at next meeting, Stournaras says - report",
-      "url": "https://finance.yahoo.com/economy/policy/articles/ecb-very-likely-pause-rate-110721128.html",
-      "publisher": "Investing.com"
+      "title": "China Trade, Oil Outlooks Lift Wall Street Pre-Bell; Asia, Europe Up",
+      "url": "https://finance.yahoo.com/markets/articles/china-trade-oil-outlooks-lift-111330713.html",
+      "publisher": "MT Newswires"
      }
     ]
    }
@@ -167,8 +167,13 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Trump folded on a China chip export bill after noting it was crashing chip stocks.",
+    "line": "Trump folded on the China chip bill as US-China trade tensions and rare-earth stock movements captured market attention.",
     "links": [
+     {
+      "title": "USA Rare Earth Rose 5% on Christmas Eve Despite a U.S.-China Truce Extension That Sank Rare-Earth Stocks Overnight",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-rose-5-150737324.html",
+      "publisher": "24/7 Wall St."
+     },
      {
       "title": "“I’m Going to Sign It”: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/m-going-sign-trump-folds-121715542.html",
@@ -239,8 +244,13 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Mexico sought to keep Taiwan server exports from inflating the US trade surplus.",
+    "line": "Mexico sought to keep Taiwan server exports from inflating the US trade surplus ahead of the 2027 USMCA review.",
     "links": [
+     {
+      "title": "US urged to tackle Mexico secondhand clothing rules in 2027 USMCA review",
+      "url": "https://finance.yahoo.com/news/us-urged-tackle-mexico-secondhand-112508305.html",
+      "publisher": "Just Style"
+     },
      {
       "title": "Market Chatter: Mexico Seeks to Keep Taiwan Server Exports From Inflating US Trade Surplus",
       "url": "https://finance.yahoo.com/economy/policy/articles/market-chatter-mexico-seeks-keep-184610542.html",
@@ -311,8 +321,14 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "American Airlines paused US-Canada flights due to low demand amid routine corporate updates.",
+    "links": [
+     {
+      "title": "American Airlines pauses U.S.-Canada flight due to low demand",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-pauses-u-canada-220656863.html",
+      "publisher": "TheStreet"
+     }
+    ]
    }
   },
   {
@@ -376,7 +392,7 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Japan's Marubeni signed a significant 20-year US LNG supply deal to diversify against supply risks.",
+    "line": "Marubeni signed a 20-year US LNG deal as Middle East risks prompted supply diversification.",
     "links": [
      {
       "title": "Japan's Marubeni signs 20-year US LNG deal as Hormuz risks spur diversification",
@@ -448,8 +464,13 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Nvidia shares surged amid pushback against chip export restrictions and continued AI sector momentum.",
+    "line": "Nvidia shares surged 15% as Donald Trump pushed back against chip export bills and AI infrastructure demand remained strong.",
     "links": [
+     {
+      "title": "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essentially-going-renting-product-says-160512366.html",
+      "publisher": "24/7 Wall St."
+     },
      {
       "title": "‘Obsolete in 15 Minutes,’ Says Donald Trump of NVIDIA’s Blackwell Chips. The Stock Has Surged 15% in a Week as He Pushes Back on a Chip Export Bill",
       "url": "https://finance.yahoo.com/markets/stocks/articles/obsolete-15-minutes-says-donald-145352854.html",
@@ -584,14 +605,8 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "President Trump thanked Air India for purchasing Boeing Dreamliners, praising the American manufacturer.",
-    "links": [
-     {
-      "title": "Trump Thanks Air India for Buying Boeing Dreamliners, Calls Plane Maker 'a Great American Company'",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-thanks-air-india-buying-032213998.html",
-      "publisher": "Benzinga"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -657,7 +672,7 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Crude oil prices fluctuated as Saudi exports hit an eight-month high amid shifting Middle East tensions.",
+    "line": "Brent crude declined after statements regarding Iran, while Saudi crude exports hit an eight-month high.",
     "links": [
      {
       "title": "Brent Declines After Trump Says ‘No Immediate Plan’ To Attack Iran, Saudi Crude Exports Hit Eight-Month High, Oil Stocks Rally In 2026",
@@ -731,12 +746,12 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Defense contractors like Boeing and RTX secured multi-million-dollar contracts amid positive Wall Street sentiment.",
+    "line": "SpaceX faced congressional backlash over restricting Starlink in Ukraine due to unauthorized drone usage.",
     "links": [
      {
-      "title": "Boeing, RTX Rake Up Multi-Million-Dollar Contracts — But Ondas Is The Standout Pick This Week",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-rtx-rake-multi-million-120000644.html",
-      "publisher": "Stocktwits"
+      "title": "SpaceX Admits Restricting Starlink In Ukraine Over Unauthorized Drone Use, Drawing Congressional Backlash: ‘Made the Case for That Legislation’",
+      "url": "https://finance.yahoo.com/technology/articles/spacex-admits-restricting-starlink-ukraine-021354639.html",
+      "publisher": "Benzinga"
      }
     ]
    }
@@ -762,17 +777,17 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "The Treasury issued a 12-month GENIUS Act bridge and safe harbor for qualifying state stablecoin issuers.",
+   "line": "Federal Reserve minutes dominated a holiday-shortened week as Treasury yields topped 5% and officials issued rare stock market warnings.",
    "links": [
     {
-     "title": "Treasury gives state stablecoin issuers like RLUSD’s a 12-month GENIUS Act bridge",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/treasury-gives-state-stablecoin-issuers-084922117.html",
-     "publisher": "Coinspeaker"
+     "title": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027.",
+     "url": "https://finance.yahoo.com/economy/policy/articles/stock-market-investors-just-got-093202908.html",
+     "publisher": "Motley Fool"
     },
     {
-     "title": "Treasury Limits GENIUS Act Safe Harbor to State Stablecoin Issuers Active Before Dec. 1",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/treasury-limits-genius-act-safe-104552963.html",
-     "publisher": "Unchained"
+     "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+     "url": "https://finance.yahoo.com/economy/policy/articles/federal-minutes-dominate-holiday-shortened-211821136.html",
+     "publisher": "Associated Press"
     }
    ]
   }
@@ -789,8 +804,8 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-21T11:59:06Z",
- "week_updated_at": "2026-12-26T05:14:03Z",
- "generated_at": "2026-12-26T05:14:03Z",
+ "week_updated_at": "2026-12-26T11:03:20Z",
+ "generated_at": "2026-12-26T11:03:20Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.5-flash-lite": 1
