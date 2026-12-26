@@ -96,12 +96,12 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Wall Street pre-bell trading was lifted by China trade and oil outlooks, alongside rising European and Asian markets.",
+    "line": "The ECB is very likely to pause interest rate hikes at its next policy meeting.",
     "links": [
      {
-      "title": "China Trade, Oil Outlooks Lift Wall Street Pre-Bell; Asia, Europe Up",
-      "url": "https://finance.yahoo.com/markets/articles/china-trade-oil-outlooks-lift-111330713.html",
-      "publisher": "MT Newswires"
+      "title": "ECB very likely to pause rate hikes at next meeting, Stournaras says - report",
+      "url": "https://finance.yahoo.com/economy/policy/articles/ecb-very-likely-pause-rate-110721128.html",
+      "publisher": "Investing.com"
      }
     ]
    }
@@ -167,12 +167,12 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Asian markets experienced mixed trading as a US-China trade truce helped offset ongoing concerns over US chip restrictions.",
+    "line": "Trump folded on a China chip export bill after noting it was crashing chip stocks.",
     "links": [
      {
-      "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-mixed-us-china-030233380.html",
-      "publisher": "AFP"
+      "title": "“I’m Going to Sign It”: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/m-going-sign-trump-folds-121715542.html",
+      "publisher": "24/7 Wall St."
      }
     ]
    }
@@ -239,12 +239,12 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "The US was urged to tackle Mexico secondhand clothing rules during the upcoming 2027 USMCA review.",
+    "line": "Mexico sought to keep Taiwan server exports from inflating the US trade surplus.",
     "links": [
      {
-      "title": "US urged to tackle Mexico secondhand clothing rules in 2027 USMCA review",
-      "url": "https://finance.yahoo.com/news/us-urged-tackle-mexico-secondhand-112508305.html",
-      "publisher": "Just Style"
+      "title": "Market Chatter: Mexico Seeks to Keep Taiwan Server Exports From Inflating US Trade Surplus",
+      "url": "https://finance.yahoo.com/economy/policy/articles/market-chatter-mexico-seeks-keep-184610542.html",
+      "publisher": "MT Newswires"
      }
     ]
    }
@@ -311,19 +311,8 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "American Airlines paused U.S.-Canada flights due to low demand, while EssilorLuxottica acquired New Look Vision Group.",
-    "links": [
-     {
-      "title": "American Airlines pauses U.S.-Canada flight due to low demand",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-pauses-u-canada-220656863.html",
-      "publisher": "TheStreet"
-     },
-     {
-      "title": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html",
-      "publisher": "Euronews"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -387,12 +376,12 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "JPMorgan Chase opened its Kinexys blockchain payments to banks in Japan.",
+    "line": "Japan's Marubeni signed a significant 20-year US LNG supply deal to diversify against supply risks.",
     "links": [
      {
-      "title": "JPMorgan Chase (JPM) Opens Kinexys Blockchain Payments To Banks In Japan",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-chase-jpm-opens-kinexys-110632372.html",
-      "publisher": "Simply Wall St."
+      "title": "Japan's Marubeni signs 20-year US LNG deal as Hormuz risks spur diversification",
+      "url": "https://finance.yahoo.com/energy/articles/japans-marubeni-signs-20-us-002124207.html",
+      "publisher": "IntelliNews"
      }
     ]
    }
@@ -459,17 +448,12 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Nvidia and Micron drove significant expected S&P earnings growth while tech stocks surged amid debate over chip export bills.",
+    "line": "Nvidia shares surged amid pushback against chip export restrictions and continued AI sector momentum.",
     "links": [
      {
       "title": "‘Obsolete in 15 Minutes,’ Says Donald Trump of NVIDIA’s Blackwell Chips. The Stock Has Surged 15% in a Week as He Pushes Back on a Chip Export Bill",
       "url": "https://finance.yahoo.com/markets/stocks/articles/obsolete-15-minutes-says-donald-145352854.html",
       "publisher": "24/7 Wall St."
-     },
-     {
-      "title": "“Just Two Stocks,” Micron and Nvidia, Drive About Half of Expected S&P Earnings Growth, Sonders Says. Index Funds Ride Them",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/just-two-stocks-micron-nvidia-130633756.html",
-      "publisher": "TIKR"
      }
     ]
    }
@@ -600,7 +584,7 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Donald Trump thanked Air India for purchasing Boeing Dreamliner aircraft, praising the US plane maker.",
+    "line": "President Trump thanked Air India for purchasing Boeing Dreamliners, praising the American manufacturer.",
     "links": [
      {
       "title": "Trump Thanks Air India for Buying Boeing Dreamliners, Calls Plane Maker 'a Great American Company'",
@@ -673,7 +657,7 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Brent crude declined after statements on Iran, while Saudi crude exports hit an eight-month high.",
+    "line": "Crude oil prices fluctuated as Saudi exports hit an eight-month high amid shifting Middle East tensions.",
     "links": [
      {
       "title": "Brent Declines After Trump Says ‘No Immediate Plan’ To Attack Iran, Saudi Crude Exports Hit Eight-Month High, Oil Stocks Rally In 2026",
@@ -747,12 +731,12 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "SpaceX restricted Starlink in Ukraine over unauthorized drone use, drawing congressional backlash.",
+    "line": "Defense contractors like Boeing and RTX secured multi-million-dollar contracts amid positive Wall Street sentiment.",
     "links": [
      {
-      "title": "SpaceX Admits Restricting Starlink In Ukraine Over Unauthorized Drone Use, Drawing Congressional Backlash: ‘Made the Case for That Legislation’",
-      "url": "https://finance.yahoo.com/technology/articles/spacex-admits-restricting-starlink-ukraine-021354639.html",
-      "publisher": "Benzinga"
+      "title": "Boeing, RTX Rake Up Multi-Million-Dollar Contracts — But Ondas Is The Standout Pick This Week",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-rtx-rake-multi-million-120000644.html",
+      "publisher": "Stocktwits"
      }
     ]
    }
@@ -778,7 +762,7 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "The US Treasury issued a 12-month GENIUS Act bridge and safe harbor guidelines for state stablecoin issuers.",
+   "line": "The Treasury issued a 12-month GENIUS Act bridge and safe harbor for qualifying state stablecoin issuers.",
    "links": [
     {
      "title": "Treasury gives state stablecoin issuers like RLUSD’s a 12-month GENIUS Act bridge",
@@ -805,8 +789,8 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-21T11:59:06Z",
- "week_updated_at": "2026-12-25T11:33:37Z",
- "generated_at": "2026-12-25T11:33:37Z",
+ "week_updated_at": "2026-12-26T05:14:03Z",
+ "generated_at": "2026-12-26T05:14:03Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.5-flash-lite": 1
