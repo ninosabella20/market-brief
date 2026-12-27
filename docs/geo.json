@@ -96,12 +96,12 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Wall Street pre-bell gains were lifted by China trade and oil outlooks as European markets traded higher.",
+    "line": "ECB policymaker Stournaras indicates the central bank is very likely to pause rate hikes at its next meeting.",
     "links": [
      {
-      "title": "China Trade, Oil Outlooks Lift Wall Street Pre-Bell; Asia, Europe Up",
-      "url": "https://finance.yahoo.com/markets/articles/china-trade-oil-outlooks-lift-111330713.html",
-      "publisher": "MT Newswires"
+      "title": "ECB very likely to pause rate hikes at next meeting, Stournaras says - report",
+      "url": "https://finance.yahoo.com/economy/policy/articles/ecb-very-likely-pause-rate-110721128.html",
+      "publisher": "Investing.com"
      }
     ]
    }
@@ -167,17 +167,17 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Trump folded on the China chip bill as US-China trade tensions and rare-earth stock movements captured market attention.",
+    "line": "Trump reportedly rules out a veto on Congress's AI chip bill, while China's industrial profit growth slows to a 3-month low.",
     "links": [
      {
-      "title": "USA Rare Earth Rose 5% on Christmas Eve Despite a U.S.-China Truce Extension That Sank Rare-Earth Stocks Overnight",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-rose-5-150737324.html",
-      "publisher": "24/7 Wall St."
+      "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
+      "url": "https://finance.yahoo.com/economy/articles/chinas-industrial-profit-growth-slows-024207349.html",
+      "publisher": "Reuters"
      },
      {
-      "title": "“I’m Going to Sign It”: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/m-going-sign-trump-folds-121715542.html",
-      "publisher": "24/7 Wall St."
+      "title": "Trump Reportedly Rules Out a Veto on the China Chip Bill. SK Hynix’s China Fabs Just Lost Their Way Out",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-reportedly-rules-veto-china-175022414.html",
+      "publisher": "TIKR"
      }
     ]
    }
@@ -244,13 +244,8 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Mexico sought to keep Taiwan server exports from inflating the US trade surplus ahead of the 2027 USMCA review.",
+    "line": "Mexico seeks to keep Taiwan server exports from inflating the US trade surplus.",
     "links": [
-     {
-      "title": "US urged to tackle Mexico secondhand clothing rules in 2027 USMCA review",
-      "url": "https://finance.yahoo.com/news/us-urged-tackle-mexico-secondhand-112508305.html",
-      "publisher": "Just Style"
-     },
      {
       "title": "Market Chatter: Mexico Seeks to Keep Taiwan Server Exports From Inflating US Trade Surplus",
       "url": "https://finance.yahoo.com/economy/policy/articles/market-chatter-mexico-seeks-keep-184610542.html",
@@ -321,12 +316,12 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "American Airlines paused US-Canada flights due to low demand amid routine corporate updates.",
+    "line": "EssilorLuxottica acquires Canada's New Look Vision Group, adding nearly 500 North American stores.",
     "links": [
      {
-      "title": "American Airlines pauses U.S.-Canada flight due to low demand",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-pauses-u-canada-220656863.html",
-      "publisher": "TheStreet"
+      "title": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essilorluxottica-buys-canadas-look-vision-072733266.html",
+      "publisher": "Euronews"
      }
     ]
    }
@@ -392,7 +387,7 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Marubeni signed a 20-year US LNG deal as Middle East risks prompted supply diversification.",
+    "line": "Marubeni signs a 20-year US LNG deal as Hormuz risks spur energy diversification.",
     "links": [
      {
       "title": "Japan's Marubeni signs 20-year US LNG deal as Hormuz risks spur diversification",
@@ -464,17 +459,12 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Nvidia shares surged 15% as Donald Trump pushed back against chip export bills and AI infrastructure demand remained strong.",
+    "line": "Taiwan Semiconductor posts strong sales and attracts major investments, highlighting its crucial position in the tech sector.",
     "links": [
      {
-      "title": "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/essentially-going-renting-product-says-160512366.html",
-      "publisher": "24/7 Wall St."
-     },
-     {
-      "title": "‘Obsolete in 15 Minutes,’ Says Donald Trump of NVIDIA’s Blackwell Chips. The Stock Has Surged 15% in a Week as He Pushes Back on a Chip Export Bill",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/obsolete-15-minutes-says-donald-145352854.html",
-      "publisher": "24/7 Wall St."
+      "title": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsmc-just-180502033.html",
+      "publisher": "Motley Fool"
      }
     ]
    }
@@ -538,8 +528,14 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Japan Tobacco and Altria run out of time to win Britain's Imperial Brands.",
+    "links": [
+     {
+      "title": "Japan Tobacco and Altria run out of time to win Britain's Imperial Brands",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/japan-tobacco-altria-run-time-212120378.html",
+      "publisher": "IntelliNews"
+     }
+    ]
    }
   },
   {
@@ -605,8 +601,14 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Carlyle-backed Quest Global files for up to a $1.16 billion IPO in India.",
+    "links": [
+     {
+      "title": "Market Chatter: Carlyle-Backed Quest Global Files for Up to $1.16 Billion IPO in India",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-carlyle-backed-quest-161855662.html",
+      "publisher": "MT Newswires"
+     }
+    ]
    }
   },
   {
@@ -672,12 +674,12 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Brent crude declined after statements regarding Iran, while Saudi crude exports hit an eight-month high.",
+    "line": "State Street steps up its Saudi wealth push to expand its Middle East presence.",
     "links": [
      {
-      "title": "Brent Declines After Trump Says ‘No Immediate Plan’ To Attack Iran, Saudi Crude Exports Hit Eight-Month High, Oil Stocks Rally In 2026",
-      "url": "https://finance.yahoo.com/energy/articles/brent-declines-trump-says-no-061042444.html",
-      "publisher": "Stocktwits"
+      "title": "State Street steps up Saudi wealth push – report",
+      "url": "https://finance.yahoo.com/news/state-street-steps-saudi-wealth-101143919.html",
+      "publisher": "Private Banker International"
      }
     ]
    }
@@ -746,12 +748,17 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "SpaceX faced congressional backlash over restricting Starlink in Ukraine due to unauthorized drone usage.",
+    "line": "Russia's retail investors shift heavily into bonds as yields near 18%, while economists estimate 2026 GDP growth.",
     "links": [
      {
-      "title": "SpaceX Admits Restricting Starlink In Ukraine Over Unauthorized Drone Use, Drawing Congressional Backlash: ‘Made the Case for That Legislation’",
-      "url": "https://finance.yahoo.com/technology/articles/spacex-admits-restricting-starlink-ukraine-021354639.html",
-      "publisher": "Benzinga"
+      "title": "Russia's retail investors put 11 times more into bonds than shares as yields near 18%",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/russias-retail-investors-put-11-132116875.html",
+      "publisher": "IntelliNews"
+     },
+     {
+      "title": "Economists estimate Russia GDP grew 0.76% in 2026 as deficit spending kept it out of recession",
+      "url": "https://finance.yahoo.com/economy/articles/economists-estimate-russia-gdp-grew-130634398.html",
+      "publisher": "IntelliNews"
      }
     ]
    }
@@ -777,17 +784,17 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "Federal Reserve minutes dominated a holiday-shortened week as Treasury yields topped 5% and officials issued rare stock market warnings.",
+   "line": "Treasury yields near 2001 year-end highs with 10-year topping 5%, while the Federal Reserve releases minutes dominating a holiday-shortened week.",
    "links": [
     {
-     "title": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027.",
-     "url": "https://finance.yahoo.com/economy/policy/articles/stock-market-investors-just-got-093202908.html",
-     "publisher": "Motley Fool"
+     "title": "Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone Warns",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slide-could-drag-stocks-032852587.html",
+     "publisher": "Stocktwits"
     },
     {
-     "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-     "url": "https://finance.yahoo.com/economy/policy/articles/federal-minutes-dominate-holiday-shortened-211821136.html",
-     "publisher": "Associated Press"
+     "title": "3 US Bank Stocks In Focus As 10 Year Treasury Yield Tops 5%",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/3-us-bank-stocks-focus-070727940.html",
+     "publisher": "Simply Wall St."
     }
    ]
   }
@@ -804,8 +811,8 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-21T11:59:06Z",
- "week_updated_at": "2026-12-26T11:03:20Z",
- "generated_at": "2026-12-26T11:03:20Z",
+ "week_updated_at": "2026-12-27T05:18:18Z",
+ "generated_at": "2026-12-27T05:18:18Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.5-flash-lite": 1
