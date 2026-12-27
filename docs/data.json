@@ -1,8 +1,6 @@
 {
  "generated_at": "2026-12-27T05:01:34Z",
- "notices": [
-  "Stories not refreshed for: Health Care (showing previous stories where available)."
- ],
+ "notices": [],
  "model": "gemini-3.5-flash-lite",
  "market": {
   "rows": [
@@ -191,7 +189,7 @@
   }
  },
  "stories": {
-  "updated_at": "2026-12-27T05:14:58Z",
+  "updated_at": "2026-12-27T11:08:05Z",
   "sectors": {
    "XLK": {
     "name": "Information Technology",
@@ -1923,122 +1921,21 @@
    },
    "XLV": {
     "name": "Health Care",
-    "updated_at": "2026-12-26T05:07:30Z",
+    "updated_at": "2026-12-27T11:07:54Z",
     "items": [
      {
-      "headline": "FDA Grants Priority Review to Moderna and Merck's Personalized Melanoma Vaccine",
-      "company": "Moderna, Inc.",
-      "ticker": "MRNA",
-      "country": "United States",
-      "profile": "Moderna is a US-based biotechnology company pioneering messenger RNA (mRNA) therapeutics and vaccines, ranking among the world's leading mRNA vaccine developers.",
-      "why_it_matters": "This regulatory milestone accelerates the potential market entry of a novel personalized cancer vaccine, challenging established therapies like Opdivo and validating the broader commercial viability of mRNA technology in oncology.",
-      "what_happened": {
-       "strategy": "Moderna and Merck aimed to expand their oncology pipeline by developing personalized mRNA-based cancer treatments.",
-       "event": "The FDA accepted Moderna and Merck's filing for their personalized melanoma vaccine with priority review, with a decision due by June 28, 2027.",
-       "why": "The priority review was granted following successful clinical filing and development progress in targeting skin cancer."
-      },
-      "jargon": [
-       {
-        "term": "priority review",
-        "plain": "A process where the health regulator speeds up its evaluation of a medical product that treats a serious condition."
-       },
-       {
-        "term": "melanoma",
-        "plain": "A serious type of skin cancer that develops in the cells that produce skin color."
-       },
-       {
-        "term": "mRNA",
-        "plain": "Genetic material that instructs cells to build specific proteins, used here to train the immune system to fight cancer."
-       }
-      ],
-      "url": "https://finance.yahoo.com/healthcare/articles/fda-gives-moderna-cancer-vaccine-111144686.html",
-      "source": "TIKR",
-      "image": "https://media.zenfs.com/en/tikr_258/b1009f244ada87c470087e6b35ebc066",
-      "published": "2026-12-25",
-      "related": [
-       "MRNA",
-       "^GSPC",
-       "BMY",
-       "MRK"
-      ],
-      "link_verified": true,
-      "symbol": "MRNA",
-      "growth": {
-       "w1": 3.64,
-       "y1": 665.98,
-       "y5": 0.35,
-       "as_of": "2026-12-24"
-      },
-      "facts": {
-       "name": "Moderna, Inc.",
-       "currency": "USD",
-       "price": 250.86,
-       "market_cap": 101503213568,
-       "country": "United States",
-       "industry": "Biotechnology",
-       "website": "https://www.modernatx.com",
-       "logo": "https://www.google.com/s2/favicons?domain=modernatx.com&sz=128",
-       "exchange": "NasdaqGS",
-       "partial": false,
-       "consensus": {
-        "rating": "Hold",
-        "mean": 3.0,
-        "analysts": 19,
-        "target_mean": 169.89,
-        "upside": -32.3,
-        "breakdown": {
-         "buy": 4,
-         "hold": 15,
-         "sell": 4
-        }
-       },
-       "ratings_ticker": "MRNA",
-       "ratings": [
-        {
-         "firm": "Goldman Sachs",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-11-09",
-         "target": 195.0
-        },
-        {
-         "firm": "Piper Sandler",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "reit",
-         "date": "2026-11-09",
-         "target": 305.0
-        },
-        {
-         "firm": "William Blair",
-         "grade": "Market Perform",
-         "rating": "hold",
-         "action": "down",
-         "date": "2026-10-27",
-         "target": null
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Amgen Enters Multiyear RNA Drug Agreement with Soufflé Therapeutics",
+      "headline": "Amgen Signs $7.1 Billion RNA Therapy Licensing Deal with Soufflé Therapeutics",
       "company": "Amgen Inc.",
       "ticker": "AMGN",
       "country": "United States",
-      "profile": "Amgen is a leading US-based multinational biopharmaceutical company that discovers, develops, and delivers innovative human therapeutics.",
-      "why_it_matters": "Large upfront investments in early-stage RNA partnerships highlight big pharma's aggressive pursuit of next-generation genetic platforms to offset impending patent cliffs on legacy biologics.",
+      "profile": "Amgen Inc. is a major American biotechnology company that develops human therapeutics for serious illnesses.",
+      "why_it_matters": "This major licensing deal underscores big pharma's aggressive investment in next-generation RNA platforms. It provides Amgen with long-term revenue opportunities outside its core legacy drug portfolio.",
       "what_happened": {
-       "strategy": "Amgen sought to expand its pipeline beyond liver targets into novel genetic medicine modalities through external collaborations.",
-       "event": "Amgen disclosed a multiyear research and license agreement with Soufflé Therapeutics involving a $500 million upfront payment and a $150M to $200M equity stake.",
-       "why": "The partnership was formed to co-develop siRNA medicines with a total potential deal value reaching up to $7.1 billion."
+       "strategy": "Expand its drug pipeline into advanced small interfering RNA therapies targeting non-liver diseases.",
+       "event": "Amgen signed a collaboration paying $500 million upfront plus equity, with total potential milestone payments reaching $7.1 billion.",
+       "why": "Amgen aims to leverage Soufflé’s RNA platform to develop therapeutics beyond traditional cardiovascular and metabolic targets."
       },
-      "jargon": [
-       {
-        "term": "siRNA",
-        "plain": "Small pieces of genetic material used to silence specific disease-causing genes in the body."
-       }
-      ],
+      "jargon": [],
       "url": "https://finance.yahoo.com/healthcare/articles/rna-drug-partnership-require-action-201712482.html",
       "source": "Simply Wall St.",
       "image": "https://media.zenfs.com/en/simply_wall_st__316/92dba52533990a2e14218ffea27d58e2.jpg",
@@ -2107,203 +2004,227 @@
       }
      },
      {
-      "headline": "Johnson & Johnson Reports New Clinical Data in Hematologic Oncology",
-      "company": "Johnson & Johnson",
-      "ticker": "JNJ",
+      "headline": "FDA Grants Priority Review to Merck and Moderna’s mRNA Cancer Vaccine",
+      "company": "Merck & Co., Inc.",
+      "ticker": "MRK",
       "country": "United States",
-      "profile": "Johnson & Johnson is a US-based multinational healthcare giant manufacturing medical devices, pharmaceuticals, and consumer packaged goods.",
-      "why_it_matters": "Robust clinical data in high-value hematologic cancers is critical for maintaining long-term pharmaceutical revenue growth as older blockbuster drugs face generic competition.",
+      "profile": "Merck & Co. is a global pharmaceutical company based in the United States known for its cancer treatments.",
+      "why_it_matters": "If approved, this would mark the first commercial personalized mRNA cancer vaccine. It positions Merck and Moderna at the forefront of tailored oncology care.",
       "what_happened": {
-       "strategy": "Johnson & Johnson aimed to strengthen its oncology and immunology portfolios through ongoing pipeline clinical trials.",
-       "event": "JNJ reported new clinical data across essential thrombocythemia, acute myeloid leukemia, and multiple myeloma, including pipeline updates for candidates like JNJ-9968, bleximenib, and ramantamig.",
-       "why": "The clinical updates reflect continuous progress in advancing experimental therapies through mid- and late-stage trial milestones."
+       "strategy": "Develop a personalized mRNA cancer vaccine combined with immunotherapy for high-risk melanoma patients after surgery.",
+       "event": "The FDA accepted and granted Priority Review to the Biologics License Application for intismeran autogene, with a decision due June 2027.",
+       "why": "Positive trial results supported evaluating the individualized therapy to reduce cancer recurrence risk after surgical tumor removal."
       },
       "jargon": [
        {
-        "term": "hematologic oncology",
-        "plain": "The medical study and treatment of cancers affecting blood, bone marrow, and lymph nodes."
+        "term": "FDA",
+        "plain": "The government agency responsible for approving new medicines for public sale."
        },
        {
-        "term": "essential thrombocythemia",
-        "plain": "A rare blood cancer where the body produces too many platelets, increasing the risk of blood clots."
+        "term": "Priority Review",
+        "plain": "An expedited review process that shortens regulatory decision timelines from ten months to six months."
        },
        {
-        "term": "acute myeloid leukemia",
-        "plain": "A fast-growing cancer of the blood and bone marrow characterized by the rapid growth of abnormal white blood cells."
+        "term": "Biologics License Application",
+        "plain": "A formal request asking health regulators for permission to sell a biological drug."
        },
        {
-        "term": "multiple myeloma",
-        "plain": "A cancer of plasma cells, a type of white blood cell normally responsible for producing antibodies to fight infection."
+        "term": "melanoma",
+        "plain": "A serious form of skin cancer."
+       },
+       {
+        "term": "mRNA",
+        "plain": "Genetic material that instructs cells to make specific proteins to train the body's defenses."
        }
       ],
-      "url": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-jnj-signaling-blood-220709664.html",
+      "url": "https://finance.yahoo.com/healthcare/articles/could-merck-mrk-near-first-031038432.html",
       "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/26bc613f849c30c3b3e62237f0c83012.jpg",
-      "published": "2026-12-25",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/164823fea6cf718c45e1afaceb00b462.jpg",
+      "published": "2026-12-27",
       "related": [
-       "JNJ"
+       "MRK",
+       "MRNA"
       ],
       "link_verified": true,
-      "symbol": "JNJ",
+      "symbol": "MRK",
       "growth": {
-       "w1": 1.91,
-       "y1": 24.05,
-       "y5": 53.2,
+       "w1": 0.7,
+       "y1": 30.45,
+       "y5": 83.36,
        "as_of": "2026-12-24"
       },
       "facts": {
-       "name": "Johnson & Johnson",
+       "name": "Merck & Co., Inc.",
        "currency": "USD",
-       "price": 257.76,
-       "market_cap": 620508348416,
+       "price": 138.86,
+       "market_cap": 342324019200,
        "country": "United States",
        "industry": "Drug Manufacturers - General",
-       "website": "https://www.jnj.com",
-       "logo": "https://www.google.com/s2/favicons?domain=jnj.com&sz=128",
+       "website": "https://www.merck.com",
+       "logo": "https://www.google.com/s2/favicons?domain=merck.com&sz=128",
        "exchange": "NYSE",
        "partial": false,
        "consensus": {
         "rating": "Buy",
-        "mean": 1.96,
-        "analysts": 22,
-        "target_mean": 285.76,
-        "upside": 10.9,
+        "mean": 1.82,
+        "analysts": 26,
+        "target_mean": 161.38,
+        "upside": 16.2,
         "breakdown": {
-         "buy": 16,
-         "hold": 5,
-         "sell": 2
+         "buy": 19,
+         "hold": 9,
+         "sell": 0
         }
        },
-       "ratings_ticker": "JNJ",
+       "ratings_ticker": "MRK",
        "ratings": [
         {
-         "firm": "Wells Fargo",
+         "firm": "Freedom Broker",
+         "grade": "Hold",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-11-02",
+         "target": 140.0
+        },
+        {
+         "firm": "Cantor Fitzgerald",
+         "grade": "Neutral",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-11-02",
+         "target": 155.0
+        },
+        {
+         "firm": "JP Morgan",
          "grade": "Overweight",
          "rating": "buy",
          "action": "main",
-         "date": "2026-10-16",
-         "target": 287.0
-        },
-        {
-         "firm": "Morgan Stanley",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-15",
-         "target": 292.0
-        },
-        {
-         "firm": "Leerink Partners",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-14",
-         "target": 272.0
+         "date": "2026-10-30",
+         "target": 175.0
         }
        ]
       }
      },
      {
-      "headline": "Haleon Secures FDA Approval for Two New Over-the-Counter Advil Products",
-      "company": "Haleon plc",
-      "ticker": "HLN",
-      "country": "United Kingdom",
-      "profile": "Haleon is a British multinational consumer healthcare company specializing in over-the-counter medicines, vitamins, and oral health products.",
-      "why_it_matters": "Product line extensions in trusted over-the-counter brands help consumer health companies defend market share, drive higher margins, and stimulate volume growth.",
+      "headline": "Gilead Gains FDA Accelerated Approval for CAR T-Cell Therapy ZENDDMYA",
+      "company": "Gilead Sciences, Inc.",
+      "ticker": "GILD",
+      "country": "United States",
+      "profile": "Gilead Sciences is a major American biopharmaceutical enterprise specializing in antiviral therapies and oncology treatments.",
+      "why_it_matters": "The approval strengthens Gilead's position in cell therapy and expands its oncology revenues. It offers a crucial option for late-stage blood cancer patients.",
       "what_happened": {
-       "strategy": "Haleon sought to expand its flagship analgesic brand portfolio with differentiated consumer-friendly dosage forms.",
-       "event": "Haleon secured U.S. FDA approval for Advil 12hr Extended Release and Advil Liquid, introducing the first extended-release ibuprofen tablet and adult liquid ibuprofen formulation.",
-       "why": "The approvals stem from successful regulatory reviews of product formulations designed to offer extended pain relief and alternative delivery mechanisms."
+       "strategy": "Expand its cell therapy portfolio for difficult-to-treat hematologic cancers.",
+       "event": "Gilead received FDA accelerated approval for ZENDDMYA, a BCMA-directed CAR T-cell therapy for heavily pretreated multiple myeloma.",
+       "why": "Clinical trials showed high response rates in blood cancer patients who had already failed multiple previous therapeutic regimens."
       },
       "jargon": [
        {
-        "term": "analgesic",
-        "plain": "A medication specifically designed to relieve pain."
+        "term": "Accelerated approval",
+        "plain": "Faster regulatory clearance granted based on promising early evidence before long-term trials finish."
+       },
+       {
+        "term": "CAR T-cell therapy",
+        "plain": "A treatment that alters a patient's own immune cells to fight cancer."
+       },
+       {
+        "term": "multiple myeloma",
+        "plain": "A type of cancer affecting white blood cells in the bone marrow."
        }
       ],
-      "url": "https://finance.yahoo.com/healthcare/articles/haleon-lse-hln-won-fda-042031936.html",
+      "url": "https://finance.yahoo.com/healthcare/articles/gilead-sciences-gild-behind-fresh-060604768.html",
       "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/727bb87a0fc6bc29552922380ee3e9f5.jpg",
-      "published": "2026-12-25",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/e05ce36b3fb1d030a708a3c357de9802.jpg",
+      "published": "2026-12-26",
       "related": [
-       "HLN"
+       "GILD"
       ],
       "link_verified": true,
-      "symbol": "HLN.L",
+      "symbol": "GILD",
       "growth": {
-       "w1": 2.27,
-       "y1": -1.91,
-       "y5": null,
+       "w1": 5.67,
+       "y1": 29.97,
+       "y5": 125.34,
        "as_of": "2026-12-24"
       },
       "facts": {
-       "name": "Haleon plc",
-       "currency": "GBp",
-       "price": 365.2,
-       "market_cap": 31894519808,
-       "country": "United Kingdom",
-       "industry": "Drug Manufacturers - Specialty & Generic",
-       "website": "https://www.haleon.com",
-       "logo": "https://www.google.com/s2/favicons?domain=haleon.com&sz=128",
-       "exchange": "LSE",
+       "name": "Gilead Sciences, Inc.",
+       "currency": "USD",
+       "price": 163.33,
+       "market_cap": 202584506368,
+       "country": "United States",
+       "industry": "Drug Manufacturers - General",
+       "website": "https://www.gilead.com",
+       "logo": "https://www.google.com/s2/favicons?domain=gilead.com&sz=128",
+       "exchange": "NasdaqGS",
        "partial": false,
        "consensus": {
         "rating": "Buy",
-        "mean": 2.22,
-        "analysts": 17,
-        "target_mean": 378.0,
-        "upside": 3.5,
+        "mean": 1.69,
+        "analysts": 26,
+        "target_mean": 178.5,
+        "upside": 9.3,
         "breakdown": {
-         "buy": 9,
-         "hold": 8,
-         "sell": 1
+         "buy": 22,
+         "hold": 7,
+         "sell": 0
         }
        },
-       "ratings_ticker": "HLN",
+       "ratings_ticker": "GILD",
        "ratings": [
         {
-         "firm": "Barclays",
+         "firm": "UBS",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-31",
+         "target": 195.0
+        },
+        {
+         "firm": "JP Morgan",
          "grade": "Overweight",
          "rating": "buy",
-         "action": "up",
-         "date": "2026-01-23",
-         "target": null
+         "action": "main",
+         "date": "2026-10-30",
+         "target": 190.0
+        },
+        {
+         "firm": "Citigroup",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-30",
+         "target": 188.0
         }
        ]
       }
      },
      {
-      "headline": "AbbVie Resubmits Biologics License Application for TrenibotE to the FDA",
+      "headline": "AbbVie Licenses Experimental Obesity Drug Candidate from Raynovent Biotech",
       "company": "AbbVie Inc.",
       "ticker": "ABBV",
       "country": "United States",
-      "profile": "AbbVie is a major US-based biopharmaceutical company focused on developing advanced therapies for immunology, oncology, and aesthetics.",
-      "why_it_matters": "Successful clearance of next-generation aesthetic neurotoxins is essential for supporting AbbVie's long-term growth in the high-margin medical aesthetics market.",
+      "profile": "AbbVie Inc. is a leading global biopharmaceutical company based in the United States focused on immunology and oncology.",
+      "why_it_matters": "The deal highlights intense competition among pharmaceutical companies to secure next-generation weight-loss therapies. It expands AbbVie's early-stage metabolic pipeline.",
       "what_happened": {
-       "strategy": "AbbVie aimed to revive its aesthetics product pipeline following prior regulatory setbacks in its botulinum toxin portfolio.",
-       "event": "AbbVie resubmitted its Biologics License Application for trenibotulinumtoxinE to the FDA, targeting moderate to severe glabellar lines after an April 2026 Complete Response Letter.",
-       "why": "The resubmission responds directly to the regulatory agency's prior feedback and requests regarding the aesthetic treatment candidate."
+       "strategy": "Enter the expanding metabolic disease market by licensing promising experimental weight-loss drug candidates.",
+       "event": "AbbVie signed a deal with Guangdong Raynovent Biotech to license RAY1225, an experimental obesity drug candidate.",
+       "why": "AbbVie seeks to establish a competitive pipeline in obesity treatments to rival market leaders."
       },
       "jargon": [
        {
-        "term": "Biologics License Application",
-        "plain": "An official submission to the health regulator requesting permission to introduce a biologic drug into interstate commerce."
-       },
-       {
-        "term": "glabellar lines",
-        "plain": "Vertical frown lines that appear between the eyebrows."
-       },
-       {
-        "term": "Complete Response Letter",
-        "plain": "An official communication from the health regulator stating that an application cannot be approved in its current form."
+        "term": "obesity",
+        "plain": "A medical condition involving excessive body fat that increases health risks."
        }
       ],
-      "url": "https://finance.yahoo.com/healthcare/articles/abbvie-abbv-could-6-undervalued-220936643.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/8bb05c0ff7538d04db7665c8b8ba3b25.jpg",
+      "url": "https://finance.yahoo.com/healthcare/articles/vktx-gpcr-mbx-stocks-drop-204450851.html",
+      "source": "Stocktwits",
+      "image": "https://media.zenfs.com/en/stocktwits_383/0ea1a18cb2a2034f315973e820861d56.jpg_up.jpg",
       "published": "2026-12-24",
       "related": [
-       "ABBV"
+       "ABBV",
+       "VKTX",
+       "GPCR",
+       "MBX"
       ],
       "link_verified": true,
       "symbol": "ABBV",
@@ -2364,9 +2285,72 @@
         }
        ]
       }
+     },
+     {
+      "headline": "Haleon Gains FDA Approvals for Two New OTC Advil Formulations",
+      "company": "Haleon plc",
+      "ticker": "HLN.L",
+      "country": "United Kingdom",
+      "profile": "Haleon plc is a major consumer healthcare company headquartered in the United Kingdom.",
+      "why_it_matters": "These approvals enhance Haleon's brand leadership in the competitive over-the-counter pain care market. They are expected to support steady organic revenue growth.",
+      "what_happened": {
+       "strategy": "Innovate core pain relief brands with extended-release and liquid formulations to strengthen retail market share.",
+       "event": "Haleon received U.S. FDA approval for two new over-the-counter products: Advil 12hr Extended Release and Advil Liquid.",
+       "why": "The company developed new formulations to offer consumers longer pain relief duration and alternative liquid administration."
+      },
+      "jargon": [],
+      "url": "https://finance.yahoo.com/healthcare/articles/haleon-lse-hln-won-fda-042031936.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/727bb87a0fc6bc29552922380ee3e9f5.jpg",
+      "published": "2026-12-25",
+      "related": [
+       "HLN"
+      ],
+      "link_verified": true,
+      "symbol": "HLN.L",
+      "growth": {
+       "w1": 2.27,
+       "y1": -1.91,
+       "y5": null,
+       "as_of": "2026-12-24"
+      },
+      "facts": {
+       "name": "Haleon plc",
+       "currency": "GBp",
+       "price": 365.2,
+       "market_cap": 31894519808,
+       "country": "United Kingdom",
+       "industry": "Drug Manufacturers - Specialty & Generic",
+       "website": "https://www.haleon.com",
+       "logo": "https://www.google.com/s2/favicons?domain=haleon.com&sz=128",
+       "exchange": "LSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 2.22,
+        "analysts": 17,
+        "target_mean": 378.0,
+        "upside": 3.5,
+        "breakdown": {
+         "buy": 9,
+         "hold": 8,
+         "sell": 1
+        }
+       },
+       "ratings_ticker": "HLN",
+       "ratings": [
+        {
+         "firm": "Barclays",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "up",
+         "date": "2026-01-23",
+         "target": null
+        }
+       ]
+      }
      }
-    ],
-    "stale": true
+    ]
    },
    "XLI": {
     "name": "Industrials",
@@ -4112,5 +4096,6 @@
    "gemini-3.8-flash-tts",
    "gemini-3.8-flash-lite-tts"
   ]
- }
+ },
+ "catchup_at": "2026-12-27T11:04:41Z"
 }
