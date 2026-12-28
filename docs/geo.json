@@ -96,14 +96,8 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Favorable China trade and oil market outlooks lifted Wall Street futures pre-bell.",
-    "links": [
-     {
-      "title": "China Trade, Oil Outlooks Lift Wall Street Pre-Bell; Asia, Europe Up",
-      "url": "https://finance.yahoo.com/markets/articles/china-trade-oil-outlooks-lift-111330713.html",
-      "publisher": "MT Newswires"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -167,17 +161,17 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "President Trump reportedly ruled out a veto on Congress's AI chip bill, triggering warnings of economic chaos and impacting semiconductor trade.",
+    "line": "US stock futures and semiconductor shares fell after Trump allowed legislation curbing advanced AI chip exports to China to become law.",
     "links": [
      {
-      "title": "Trump Reportedly Rules Out a Veto on the China Chip Bill. SK Hynix’s China Fabs Just Lost Their Way Out",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-reportedly-rules-veto-china-175022414.html",
-      "publisher": "TIKR"
+      "title": "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html",
+      "publisher": "Stocktwits"
      },
      {
-      "title": "Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warning of Economic “Chaos.”",
-      "url": "https://finance.yahoo.com/technology/ai/articles/trump-won-t-veto-congress-150655889.html",
-      "publisher": "24/7 Wall St."
+      "title": "U.S. stock futures dip as Trump lets China AI chip bill become law",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-dip-trump-001202155.html",
+      "publisher": "Investing.com"
      }
     ]
    }
@@ -244,14 +238,8 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Mexico is seeking to prevent Taiwan server exports from artificially inflating the U.S. trade surplus.",
-    "links": [
-     {
-      "title": "Market Chatter: Mexico Seeks to Keep Taiwan Server Exports From Inflating US Trade Surplus",
-      "url": "https://finance.yahoo.com/economy/policy/articles/market-chatter-mexico-seeks-keep-184610542.html",
-      "publisher": "MT Newswires"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -316,14 +304,8 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Rising tariff risks put U.S. auto parts stocks with Canadian trade exposure under scrutiny.",
-    "links": [
-     {
-      "title": "3 U.S. Auto Parts Stocks With Low Canada Exposure As Tariff Risks Rise",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-u-auto-parts-stocks-160631625.html",
-      "publisher": "Simply Wall St."
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -387,7 +369,7 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Japan's Marubeni signed a 20-year U.S. LNG supply agreement to diversify energy imports away from Hormuz risks.",
+    "line": "Japan's Marubeni signed a 20-year US LNG supply contract to diversify energy sources amid geopolitical risks around the Strait of Hormuz.",
     "links": [
      {
       "title": "Japan's Marubeni signs 20-year US LNG deal as Hormuz risks spur diversification",
@@ -459,19 +441,8 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "Taiwan Semiconductor (TSMC) posted monster monthly sales, reinforcing growth expectations for major U.S. tech clients like Nvidia and Apple.",
-    "links": [
-     {
-      "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
-      "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-tsmc-makes-chips-203502458.html",
-      "publisher": "Motley Fool"
-     },
-     {
-      "title": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsmc-just-180502033.html",
-      "publisher": "Motley Fool"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -533,14 +504,8 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "U.S. tobacco giant Altria and Japan Tobacco ran out of time to acquire Britain's Imperial Brands.",
-    "links": [
-     {
-      "title": "Japan Tobacco and Altria run out of time to win Britain's Imperial Brands",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/japan-tobacco-altria-run-time-212120378.html",
-      "publisher": "IntelliNews"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -673,7 +638,7 @@
    },
    "profile_as_of": "2026-12-21T11:59:06Z",
    "week": {
-    "line": "U.S. oil stocks rallied while crude prices fell after President Trump stated there was no immediate plan to attack Iran.",
+    "line": "Oil prices retreated after Trump announced no immediate plan to attack Iran, alongside an eight-month high in Saudi crude exports.",
     "links": [
      {
       "title": "Brent Declines After Trump Says ‘No Immediate Plan’ To Attack Iran, Saudi Crude Exports Hit Eight-Month High, Oil Stocks Rally In 2026",
@@ -772,17 +737,17 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "Federal Reserve minutes provided inflation insights as the 10-year Treasury yield topped 5%, putting US bank stocks in focus.",
+   "line": "The 10-year US Treasury yield topped 5%, approaching its highest year-end level since 2001 and raising pressure on equity markets.",
    "links": [
+    {
+     "title": "Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone Warns",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slide-could-drag-stocks-032852587.html",
+     "publisher": "Stocktwits"
+    },
     {
      "title": "3 US Bank Stocks In Focus As 10 Year Treasury Yield Tops 5%",
      "url": "https://finance.yahoo.com/markets/stocks/articles/3-us-bank-stocks-focus-070727940.html",
      "publisher": "Simply Wall St."
-    },
-    {
-     "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-     "url": "https://finance.yahoo.com/economy/policy/articles/federal-minutes-dominate-holiday-shortened-211821136.html",
-     "publisher": "Associated Press"
     }
    ]
   }
@@ -799,16 +764,13 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-21T11:59:06Z",
- "week_updated_at": "2026-12-27T11:15:03Z",
- "generated_at": "2026-12-27T11:15:03Z",
+ "week_updated_at": "2026-12-28T05:10:30Z",
+ "generated_at": "2026-12-28T05:10:30Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.6-flash": 1
+   "gemini-3.8-flash": 1
   },
-  "errors": {
-   "gemini-3.8-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-   "gemini-3.7-flash": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-  }
+  "errors": {}
  },
  "raw": {
   "trade": {
