@@ -3,8 +3,9 @@
  "debug": {
   "census": {
    "key": "set",
-   "2026-11": "exports 204 '' | imports 204 ''",
-   "2026-10": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"2074689660709\",\"2026-10\"], [\"0003\",\"EUROPEAN UNION\",\"387961066801\",\"2026-10\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"47482156'",
+   "2026-11": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
+   "2026-10": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
+   "2026-09": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"1847530728674\",\"2026-09\"], [\"0003\",\"EUROPEAN UNION\",\"344184157103\",\"2026-09\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"41980632'",
    "rows": "249 export rows / 249 names"
   },
   "tic": {
@@ -38,45 +39,36 @@
   {
    "code": "eu",
    "name": "European Union",
-   "score": 88.6,
+   "score": 88.7,
    "numbers": {
-    "us_exports_b": 388.0,
-    "us_imports_b": 474.8,
-    "trade_b": 862.8,
-    "balance_b": -86.9,
+    "us_exports_b": 344.2,
+    "us_imports_b": 419.8,
+    "trade_b": 764.0,
+    "balance_b": -75.6,
     "treasuries_b": 1694.9,
     "gdp_b": 21325.0
    },
    "rank": 1,
    "profile": {
-    "self_view": "The European Union views itself as a values-driven global regulatory superpower and leader in the green transition, seeking strategic autonomy while managing external geopolitical security risks.",
+    "self_view": "Europe sees itself as a global regulatory standard-setter and green energy leader striving to boost economic scale and competitiveness amid geopolitical fragmentation.",
     "strengths": [
-     "Massive single market with high purchasing power and sophisticated consumer demand.",
-     "Global regulatory power setting international benchmarks in technology, data, and climate standards.",
-     "Rapidly expanding renewable energy fleet driving decarbonization and long-term energy independence.",
-     "Advanced manufacturing, aerospace, and biopharmaceutical sectors with extensive global export footprint."
+     "- Highly skilled workforce and robust educational infrastructure",
+     "- Advanced industrial base with strong positions in green tech and cybersecurity",
+     "- Massive single market with high consumer purchasing power",
+     "- Deep integration into global trade networks and supply chains"
     ],
     "weaknesses": [
-     "Lagging technological and AI commercialization prompting talent and capital migration abroad.",
-     "Fragmented capital markets and regulatory burdens stifling entrepreneurial scalability and corporate growth.",
-     "Geopolitical exposure to neighboring conflicts and reliance on transatlantic defense guarantees.",
-     "Sluggish economic productivity compounded by population aging and structural energy cost pressures."
+     "- Fragmented capital markets and corporate structures limiting scale",
+     "- Persistent energy cost disadvantages relative to the US and Asia",
+     "- Sluggish productivity growth and demographic aging",
+     "- Regulatory burdens that can stifle domestic technology adoption"
     ],
     "relation": "Ally",
-    "lever": "Major Treasury holdings and consumer trade",
+    "lever": "Regulatory and antitrust oversight of multinationals",
     "impacts": [
      {
-      "title": "Treasury Reallocation Shifting US Bond Yields",
-      "detail": "Adjustments in European demand for its $1.7T US Treasury holdings directly affect American sovereign yields, borrowing rates, and dollar financing conditions.",
-      "direction": "mixed",
-      "sectors": [
-       "XLF",
-       "XLRE"
-      ]
-     },
-     {
-      "title": "Digital Regulation Constraining Tech Monopolies",
-      "detail": "Stringent European AI and platform regulations increase compliance burdens and potential antitrust fines for US tech leaders, squeezing international profit margins.",
+      "title": "Regulatory and Antitrust Pressure on Tech",
+      "detail": "European antitrust and data privacy enforcement heavily impacts US mega-cap technology revenues, altering operating models and compliance costs for major platform companies.",
       "direction": "negative",
       "sectors": [
        "XLK",
@@ -84,94 +76,110 @@
       ]
      },
      {
-      "title": "Industrial Trade Fostering Healthcare and Capital Goods",
-      "detail": "Steady European demand for US aerospace, medical technology, and biopharmaceuticals provides durable cross-border revenue for American high-value manufacturers.",
+      "title": "Transatlantic Industrial and Green Transition Trade",
+      "detail": "European demand for US energy exports, aviation, and clean tech infrastructure shapes industrial order books and capital expenditures for US manufacturing and energy firms.",
       "direction": "positive",
       "sectors": [
        "XLI",
-       "XLV"
+       "XLE"
+      ]
+     },
+     {
+      "title": "Macroeconomic and Currency Spillover Effects",
+      "detail": "European Central Bank monetary policy shifts influence EUR/USD exchange rates, altering currency translation earnings and profit margins for multinational US exporters.",
+      "direction": "mixed",
+      "sectors": [
+       "XLF",
+       "XLP",
+       "XLY"
       ]
      }
     ]
    },
-   "profile_as_of": "2026-12-21T11:59:06Z",
+   "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "EUR/USD forecasts remained in focus as European Central Bank pause talk continued to influence currency markets.",
+    "links": [
+     {
+      "title": "EUR/USD Weekly Forecast: ECB Pause Talk Hits Different as 1.0668 Comes Into Focus",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/eur-usd-weekly-forecast-ecb-090541762.html",
+      "publisher": "FX Empire"
+     }
+    ]
    }
   },
   {
    "code": "cn",
    "name": "China",
-   "score": 59.7,
+   "score": 59.5,
    "numbers": {
-    "us_exports_b": 95.7,
-    "us_imports_b": 247.8,
-    "trade_b": 343.5,
-    "balance_b": -152.1,
+    "us_exports_b": 83.5,
+    "us_imports_b": 215.0,
+    "trade_b": 298.5,
+    "balance_b": -131.5,
     "treasuries_b": 558.7,
     "gdp_b": 19498.0
    },
    "rank": 2,
    "profile": {
-    "self_view": "China views itself as an ascendant civilizational power and the world's essential manufacturing engine, rightfully pursuing high-tech self-reliance and leading a multipolar global order.",
+    "self_view": "China views itself as an ascendant global power and indispensable industrial engine, championing the Global South while navigating domestic property restructuring.",
     "strengths": [
-     "Unrivaled industrial scale and deeply integrated end-to-end global supply chain capabilities.",
-     "State-directed capital deployment accelerating global leadership in green technologies and electric vehicles.",
-     "Vast domestic market driving rapid scaling of domestic commercial and digital platforms.",
-     "Expanding global trade influence through critical infrastructure and bilateral Global South partnerships."
+     "- Unmatched manufacturing capacity and complete industrial supply chains",
+     "- Rapid scaling capabilities in electric vehicles, solar, and advanced hardware",
+     "- Substantial holdings of US government debt and foreign exchange reserves",
+     "- Expanding economic and diplomatic influence across developing nations"
     ],
     "weaknesses": [
-     "Intensifying Western export controls restricting domestic access to advanced semiconductor hardware.",
-     "Prolonged domestic property downturn and cautious consumer sentiment depressing broader growth.",
-     "Accelerating demographic aging shrinking the labor pool and increasing long-term fiscal liabilities.",
-     "Vulnerability to rising foreign tariffs and ongoing import reliance on critical energy."
+     "- Ongoing domestic real estate debt distress and weak domestic consumption",
+     "- Advanced technology export curbs imposed by Western nations",
+     "- Rapidly aging demographic profile constraining long-term workforce growth",
+     "- Overcapacity issues leading to deflationary pressures in industrial goods"
     ],
-    "relation": "Rival",
-    "lever": "Dominant manufacturing scale and critical materials",
+    "relation": "Competitor",
+    "lever": "Dominance over critical mineral and tech supply chains",
     "impacts": [
      {
-      "title": "Tech Decoupling and Hardware Supply Disruptions",
-      "detail": "US export curbs and Chinese counter-restrictions on critical minerals disrupt technology supply chains, raising input costs and accelerating capital expenditure on reshoring.",
+      "title": "Technology and Semiconductor Export Restrictions",
+      "detail": "US export controls on advanced chips and bilateral trade tensions create compliance costs and supply chain disruptions for major US semiconductor and hardware providers.",
       "direction": "negative",
       "sectors": [
        "XLK",
+       "XLI"
+      ]
+     },
+     {
+      "title": "Supply Chain Diversification and Reshoring Pressures",
+      "detail": "Shifting manufacturing away from China drives capital expenditures toward North American facilities, boosting industrial equipment and logistics demand.",
+      "direction": "positive",
+      "sectors": [
+       "XLI",
        "XLB"
       ]
      },
      {
-      "title": "Energy Trade and Demand Swings",
-      "detail": "Growing Chinese reliance on US ethane and gas sustains American energy export revenues, though broader Chinese economic slowdowns risk depressing global commodity prices.",
+      "title": "Global Commodity Demand and Pricing Influence",
+      "detail": "Fluctuations in Chinese industrial demand directly sway global raw material and energy prices, impacting input costs for US manufacturing and materials sectors.",
       "direction": "mixed",
       "sectors": [
-       "XLE",
-       "XLB"
-      ]
-     },
-     {
-      "title": "Treasury Runoff Influencing Sovereign Borrowing Costs",
-      "detail": "Continued reallocation away from China's $559B US Treasury reserve base removes a key sovereign buyer, placing persistent upward pressure on US long-term yields.",
-      "direction": "negative",
-      "sectors": [
-       "XLF",
-       "XLRE"
+       "XLB",
+       "XLE"
       ]
      }
     ]
    },
-   "profile_as_of": "2026-12-21T11:59:06Z",
+   "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "US stock futures and semiconductor shares fell after Trump allowed legislation curbing advanced AI chip exports to China to become law.",
+    "line": "US equities fell due to China chip export curbs, US strikes on Cuba, and rising US-China geopolitical tensions.",
     "links": [
      {
-      "title": "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html",
-      "publisher": "Stocktwits"
+      "title": "Update: US Equities Fall on China Chip Export Curbs, Cuba Strike",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equities-fall-china-chip-215645713.html",
+      "publisher": "MT Newswires"
      },
      {
-      "title": "U.S. stock futures dip as Trump lets China AI chip bill become law",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-dip-trump-001202155.html",
-      "publisher": "Investing.com"
+      "title": "Stocks Settle Lower on US-China Tensions and US Strike on Cuba",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-settle-lower-us-china-213422297.html",
+      "publisher": "Barchart"
      }
     ]
    }
@@ -181,131 +189,145 @@
    "name": "Mexico",
    "score": 53.9,
    "numbers": {
-    "us_exports_b": 334.2,
-    "us_imports_b": 548.6,
-    "trade_b": 882.9,
-    "balance_b": -214.4,
+    "us_exports_b": 297.6,
+    "us_imports_b": 481.6,
+    "trade_b": 779.2,
+    "balance_b": -184.0,
     "treasuries_b": null,
     "gdp_b": 1835.0
    },
    "rank": 3,
    "profile": {
-    "self_view": "Mexico views itself as North America's indispensable manufacturing platform and strategic trade partner, maintaining economic sovereignty while leveraging regional integration for domestic social and industrial advancement.",
+    "self_view": "Mexico views itself as the premier nearshoring partner for North America, leveraging geographic proximity to capture global manufacturing investment.",
     "strengths": [
-     "Direct geographic proximity and preferential tariff access to the vast US market.",
-     "Competitive skilled manufacturing labor force anchoring key automotive and electronics output.",
-     "Primary destination for nearshoring capital relocating away from geopolitical friction in Asia.",
-     "Prudent monetary management by Banxico maintaining exchange rate credibility and macroeconomic stability."
+     "- Strategic geographic proximity to the world's largest consumer market",
+     "- Growing manufacturing base and robust integration via the USMCA framework",
+     "- Competitive labor costs and expanding technical manufacturing expertise",
+     "- Rapidly growing industrial real estate and logistics infrastructure"
     ],
     "weaknesses": [
-     "Severe economic dependence on US industrial cycle and consumer spending fluctuations.",
-     "Infrastructure deficits in industrial water, logistics networks, and electrical power generation.",
-     "Persistent domestic security threats and organized crime raising commercial operating expenses.",
-     "Vulnerability to cross-border tariff disputes and upcoming USMCA renegotiation uncertainties."
+     "- Security challenges and institutional friction affecting investment certainty",
+     "- Infrastructure bottlenecks at key border crossing points",
+     "- Reliance on US economic growth and export demand",
+     "- Regulatory uncertainty surrounding domestic energy and secondary trade rules"
     ],
     "relation": "Partner",
-    "lever": "Indispensable nearshoring and integrated manufacturing suppl",
+    "lever": "Primary land corridor for US supply chains",
     "impacts": [
      {
-      "title": "Nearshoring Expansion Lowering US Production Costs",
-      "detail": "Expanding Mexican production capacity offers US corporations cheaper, resilient supply chains closer to home, mitigating Asia-related transport risks and margin pressures.",
+      "title": "Nearshoring and Industrial Real Estate Expansion",
+      "detail": "Relocation of manufacturing capacity to Mexico increases cross-border freight volumes and industrial construction, directly benefiting US logistics and capital goods firms.",
       "direction": "positive",
+      "sectors": [
+       "XLI",
+       "XLRE"
+      ]
+     },
+     {
+      "title": "Automotive and Consumer Goods Supply Integration",
+      "detail": "Deep cross-border supply chains for autos and electronics expose US manufacturers to localized wage inflation, regulatory shifts, and trade policy adjustments.",
+      "direction": "mixed",
+      "sectors": [
+       "XLY",
+       "XLI"
+      ]
+     },
+     {
+      "title": "Cross-Border Healthcare and Medical Device Growth",
+      "detail": "Expansion of medical device manufacturing in Mexico lowers production costs for healthcare companies supplying the US domestic medical market.",
+      "direction": "positive",
+      "sectors": [
+       "XLV"
+      ]
+     }
+    ]
+   },
+   "profile_as_of": "2026-12-29T05:16:53Z",
+   "week": {
+    "line": "US lawmakers and analysts highlighted supply chain shifts and trade policy issues including Mexico secondhand clothing rules.",
+    "links": [
+     {
+      "title": "Wisconsin 3PL’s Mexico revenue surges 837% on manufacturing boom",
+      "url": "https://finance.yahoo.com/economy/articles/wisconsin-3pl-mexico-revenue-surges-190051680.html",
+      "publisher": "FreightWaves"
+     },
+     {
+      "title": "US urged to tackle Mexico secondhand clothing rules in 2027 USMCA review",
+      "url": "https://finance.yahoo.com/news/us-urged-tackle-mexico-secondhand-112508305.html",
+      "publisher": "Just Style"
+     }
+    ]
+   }
+  },
+  {
+   "code": "ca",
+   "name": "Canada",
+   "score": 49.7,
+   "numbers": {
+    "us_exports_b": 264.0,
+    "us_imports_b": 304.6,
+    "trade_b": 568.6,
+    "balance_b": -40.5,
+    "treasuries_b": 429.9,
+    "gdp_b": 2321.0
+   },
+   "rank": 4,
+   "profile": {
+    "self_view": "Canada views itself as a stable, resource-rich middle power navigating trade dependencies and fiscal challenges while anchoring North American prosperity.",
+    "strengths": [
+     "Vast reserves of critical minerals, energy, and timber",
+     "Deep economic and structural integration with the United States",
+     "Highly educated workforce and strong institutional framework",
+     "Robust banking sector with deep capital markets"
+    ],
+    "weaknesses": [
+     "High exposure to US trade policy shifts and tariffs",
+     "Persistent productivity growth lagging behind the United States",
+     "Rising public debt levels and fiscal deficit pressures",
+     "Housing affordability crisis straining consumer purchasing power"
+    ],
+    "relation": "Ally",
+    "lever": "Integrated North American manufacturing and energy supply",
+    "impacts": [
+     {
+      "title": "Cross-border supply chain and automotive integration",
+      "detail": "Tariff risks and trade policy changes directly impact US automakers and industrial suppliers relying on seamless component flows across the northern border.",
+      "direction": "negative",
       "sectors": [
        "XLI",
        "XLY"
       ]
      },
      {
-      "title": "Cross-Border Trade Friction and Tariff Shocks",
-      "detail": "Imposition of bilateral trade barriers across the $883B trade corridor threatens to raise consumer prices and disrupt integrated North American automotive manufacturing.",
-      "direction": "negative",
+      "title": "North American energy security and pricing",
+      "detail": "Canadian oil and natural gas exports dictate regional energy costs for US refiners and consumers, influencing overall domestic inflation trends.",
+      "direction": "mixed",
       "sectors": [
-       "XLY",
-       "XLI",
-       "XLP"
+       "XLE",
+       "XLI"
       ]
      },
      {
-      "title": "Rising Mexican Demand for US Energy",
-      "detail": "Mexican industrial growth drives heavy imports of US natural gas and refined fuels, providing reliable demand and boosting profits for American pipeline operators.",
+      "title": "Financial sector and cross-border M&A activity",
+      "detail": "Interconnected banking systems and corporate acquisitions by Canadian firms in US retail and healthcare drive capital flows and market valuations.",
       "direction": "positive",
       "sectors": [
-       "XLE",
-       "XLU"
+       "XLF",
+       "XLV"
       ]
      }
     ]
    },
-   "profile_as_of": "2026-12-21T11:59:06Z",
+   "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
-   }
-  },
-  {
-   "code": "ca",
-   "name": "Canada",
-   "score": 49.3,
-   "numbers": {
-    "us_exports_b": 294.2,
-    "us_imports_b": 339.6,
-    "trade_b": 633.8,
-    "balance_b": -45.4,
-    "treasuries_b": 429.9,
-    "gdp_b": 2321.0
-   },
-   "rank": 4,
-   "profile": {
-    "self_view": "Canada views itself as an indispensable, resource-rich G7 democracy and essential North American security partner balancing sovereign economic resilience with vital US cross-border integration.",
-    "strengths": [
-     "Abundant natural resources including oil, natural gas, uranium, and critical minerals.",
-     "Highly integrated, tariff-advantaged continental manufacturing networks under trade pacts.",
-     "Stable financial system, robust rule of law, and highly educated workforce.",
-     "Expanding defense industrial investments and clean energy innovation capabilities."
-    ],
-    "weaknesses": [
-     "Extreme economic exposure to US trade policy shifts and tariff threats.",
-     "Persistent productivity lag and underinvestment compared to other major advanced economies.",
-     "Infrastructure bottlenecks hampering resource export diversification outside North America.",
-     "Elevated domestic consumer debt and housing affordability pressures."
-    ],
-    "relation": "Ally",
-    "lever": "Critical energy and industrial supply chains",
-    "impacts": [
+    "line": "Tariff risks prompted investor focus on US auto parts stocks with low exposure to Canada.",
+    "links": [
      {
-      "title": "North American supply chain integration",
-      "detail": "Frictionless border commerce supports US automotive and industrial manufacturing, keeping US production costs competitive while cross-border disruptions or tariff changes directly impact operational margins.",
-      "direction": "mixed",
-      "sectors": [
-       "XLI",
-       "XLY",
-       "XLB"
-      ]
-     },
-     {
-      "title": "Energy security and critical mineral flows",
-      "detail": "As the largest foreign supplier of crude oil and critical minerals, Canada stabilizes US refinery inputs and electrification supply chains, reducing vulnerability to overseas commodity supply shocks.",
-      "direction": "positive",
-      "sectors": [
-       "XLE",
-       "XLB",
-       "XLU"
-      ]
-     },
-     {
-      "title": "Cross-border financial and asset spillovers",
-      "detail": "Substantial Canadian holdings of US Treasuries and integrated banking networks mean shifts in Canadian institutional capital allocations or credit cycles directly transmit into US liquidity conditions.",
-      "direction": "mixed",
-      "sectors": [
-       "XLF"
-      ]
+      "title": "3 U.S. Auto Parts Stocks With Low Canada Exposure As Tariff Risks Rise",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-u-auto-parts-stocks-160631625.html",
+      "publisher": "Simply Wall St."
      }
     ]
-   },
-   "profile_as_of": "2026-12-21T11:59:06Z",
-   "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
    }
   },
   {
@@ -313,187 +335,52 @@
    "name": "Japan",
    "score": 44.3,
    "numbers": {
-    "us_exports_b": 84.9,
-    "us_imports_b": 122.0,
-    "trade_b": 206.9,
-    "balance_b": -37.0,
+    "us_exports_b": 74.9,
+    "us_imports_b": 108.7,
+    "trade_b": 183.6,
+    "balance_b": -33.8,
     "treasuries_b": 1094.0,
     "gdp_b": 4435.0
    },
    "rank": 5,
    "profile": {
-    "self_view": "Japan views itself as an indispensable democratic anchor in the Indo-Pacific, revitalizing domestic economic dynamism and security capabilities while navigating acute regional geopolitical volatility.",
+    "self_view": "Japan sees itself as an advanced technological leader and diplomatic anchor in Asia, striving to revitalize its economy amid demographic decline and monetary shifts.",
     "strengths": [
-     "Global leadership in advanced manufacturing, robotics, and semiconductor equipment.",
-     "Massive overseas net foreign asset position and dominant creditor status.",
-     "Deep, stable democratic alliance anchoring Indo-Pacific maritime security.",
-     "Robust corporate balance sheets driving corporate governance reforms and shareholder value."
+     "World-class advanced manufacturing and automotive engineering",
+     "Massive overseas net asset position and foreign reserves",
+     "Stable democratic institutions and strong security alliance with Washington",
+     "Leadership in medical innovation and robotics"
     ],
     "weaknesses": [
-     "Severe demographic decline creating structural domestic labor and consumption shortages.",
-     "Heavy reliance on imported fossil fuels and critical raw materials.",
-     "World-record public debt limiting fiscal maneuverability amid rising interest rates.",
-     "Regional vulnerability to acute geopolitical flashpoints around Taiwan and Korean Peninsula."
+     "Severe demographic headwinds and rapidly aging population",
+     "High national debt-to-GDP ratio constraining fiscal maneuverability",
+     "Vulnerability to imported energy and food price shocks",
+     "Persistent downward pressure on the yen testing monetary policy"
     ],
     "relation": "Ally",
-    "lever": "Largest foreign US Treasury holder",
+    "lever": "Massive holdings of US Treasuries and capital exports",
     "impacts": [
      {
-      "title": "US Treasury yields and capital flows",
-      "detail": "Bank of Japan rate increases and domestic yield normalization could prompt Japanese institutional investors to repatriate capital from US Treasuries, driving up US borrowing costs and market volatility.",
-      "direction": "mixed",
-      "sectors": [
-       "XLF",
-       "XLRE",
-       "XLU"
-      ]
-     },
-     {
-      "title": "High-tech and semiconductor supply chain alliance",
-      "detail": "Joint investments in advanced fabrication, chip equipment, and robotics reinforce US technological capabilities and bolster manufacturing resilience against broader Asian regional supply disruptions.",
-      "direction": "positive",
-      "sectors": [
-       "XLK",
-       "XLI"
-      ]
-     },
-     {
-      "title": "Expanded defense procurement and joint production",
-      "detail": "Japan's expanding defense budgets and security strategy generate substantial multi-year contracts for US aerospace and defense contractors while strengthening collective Indo-Pacific deterrence.",
-      "direction": "positive",
-      "sectors": [
-       "XLI"
-      ]
-     }
-    ]
-   },
-   "profile_as_of": "2026-12-21T11:59:06Z",
-   "week": {
-    "line": "Japan's Marubeni signed a 20-year US LNG supply contract to diversify energy sources amid geopolitical risks around the Strait of Hormuz.",
-    "links": [
-     {
-      "title": "Japan's Marubeni signs 20-year US LNG deal as Hormuz risks spur diversification",
-      "url": "https://finance.yahoo.com/energy/articles/japans-marubeni-signs-20-us-002124207.html",
-      "publisher": "IntelliNews"
-     }
-    ]
-   }
-  },
-  {
-   "code": "tw",
-   "name": "Taiwan",
-   "score": 42.7,
-   "numbers": {
-    "us_exports_b": 50.4,
-    "us_imports_b": 248.4,
-    "trade_b": 298.9,
-    "balance_b": -198.0,
-    "treasuries_b": 293.4,
-    "gdp_b": 860.0
-   },
-   "rank": 6,
-   "profile": {
-    "self_view": "Taiwan views itself as a vibrant, resilient democratic powerhouse and the irreplaceable foundry of the global technology economy standing firm against constant authoritarian coercion.",
-    "strengths": [
-     "Overwhelming global dominance in leading-edge semiconductor foundries and packaging.",
-     "Highly efficient, world-class technology clusters and specialized engineering talent.",
-     "Strong foreign exchange reserves providing robust macroeconomic stability and currency buffer.",
-     "Pivotal strategic position along critical East Asian maritime trade corridors."
-    ],
-    "weaknesses": [
-     "Existential vulnerability to Chinese military blockade, invasion, or hybrid coercion.",
-     "Acute dependence on imported energy, food, and basic industrial inputs.",
-     "Concentrated economic reliance on a single sector: semiconductor manufacturing.",
-     "Diplomatic isolation limiting formal bilateral trade agreements and multilateral engagement."
-    ],
-    "relation": "Partner",
-    "lever": "Dominance in advanced semiconductor manufacturing",
-    "impacts": [
-     {
-      "title": "Global technology supply chain disruption risk",
-      "detail": "Any military escalation, blockade, or severe disruption around Taiwan would halt leading-edge semiconductor supplies, triggering catastrophic halts across US technology, automotive, and industrial manufacturing sectors.",
+      "title": "US Treasury market liquidity and global yields",
+      "detail": "As the largest foreign holder of US debt, shifts in Bank of Japan interest rate policy can trigger repatriation of capital, influencing US bond yields and borrowing costs.",
       "direction": "negative",
       "sectors": [
-       "XLK",
-       "XLI",
-       "XLY"
+       "XLF",
+       "XLRE"
       ]
      },
      {
-      "title": "Onshoring of advanced semiconductor fabrication",
-      "detail": "Massive Taiwanese foundry investments in US fabs diversify chip sourcing, protecting US tech leadership against geopolitical shocks despite substantial domestic capital expenditure and operational challenges.",
-      "direction": "positive",
-      "sectors": [
-       "XLK",
-       "XLI"
-      ]
-     },
-     {
-      "title": "Widening US technology trade deficit",
-      "detail": "Surging US artificial intelligence demand dramatically boosts imports of high-value Taiwanese chips and servers, expanding the bilateral trade deficit and potentially reigniting trade policy scrutiny.",
+      "title": "Automotive and industrial export competitiveness",
+      "detail": "Fluctuations in the USD/JPY exchange rate alter profit margins for major Japanese exporters, shifting competitive dynamics against US industrial giants.",
       "direction": "mixed",
       "sectors": [
-       "XLK",
-       "XLI"
-      ]
-     }
-    ]
-   },
-   "profile_as_of": "2026-12-21T11:59:06Z",
-   "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
-   }
-  },
-  {
-   "code": "gb",
-   "name": "United Kingdom",
-   "score": 34.1,
-   "numbers": {
-    "us_exports_b": 94.4,
-    "us_imports_b": 55.9,
-    "trade_b": 150.3,
-    "balance_b": 38.5,
-    "treasuries_b": 944.9,
-    "gdp_b": 4009.0
-   },
-   "rank": 7,
-   "profile": {
-    "self_view": "The United Kingdom views itself as an agile global financial capital, top-tier research and defense power, and essential transatlantic bridge with unique diplomatic reach.",
-    "strengths": [
-     "World-class financial, legal, and professional services hub centered in London.",
-     "Top-tier universities driving global innovation in artificial intelligence and life sciences.",
-     "Powerful military and intelligence capabilities embedded tightly with US defense architecture.",
-     "Close linguistic, legal, and regulatory alignment with major American capital markets."
-    ],
-    "weaknesses": [
-     "Chronic post-Brexit trade frictions and structural productivity growth stagnation.",
-     "Persistent domestic inflation pressures complicating Bank of England monetary policy.",
-     "Elevated public debt burden constraining discretionary fiscal and infrastructure spending.",
-     "High vulnerability to global food, energy, and supply chain shocks."
-    ],
-    "relation": "Ally",
-    "lever": "Global financial hub and transatlantic capital",
-    "impacts": [
-     {
-      "title": "Transatlantic capital flows and debt pricing",
-      "detail": "With nearly a trillion dollars in US Treasuries, UK institutional allocation shifts and Bank of England rate divergence directly influence transatlantic liquidity, debt yields, and dollar valuation.",
-      "direction": "mixed",
-      "sectors": [
-       "XLF"
-      ]
-     },
-     {
-      "title": "Defense industrial collaboration and procurement",
-      "detail": "Deep military alliance and intelligence integration drive sustained joint procurement and shared research, directly supporting US defense primes and aerospace supply chains across NATO theaters.",
-      "direction": "positive",
-      "sectors": [
+       "XLY",
        "XLI"
       ]
      },
      {
-      "title": "Biotechnology and artificial intelligence commercialization",
-      "detail": "Strong UK academic research combined with US venture capital accelerates biopharma pipeline development and frontier AI deployment, benefiting US life sciences and enterprise technology firms.",
+      "title": "Technology and pharmaceutical supply chain stability",
+      "detail": "Japanese investments in rare earth extraction and pharmaceutical R&D provide essential inputs that support US healthcare and tech manufacturing sectors.",
       "direction": "positive",
       "sectors": [
        "XLV",
@@ -502,7 +389,152 @@
      }
     ]
    },
-   "profile_as_of": "2026-12-21T11:59:06Z",
+   "profile_as_of": "2026-12-29T05:16:53Z",
+   "week": {
+    "line": "Safe-haven demand boosted the US dollar while the Japanese yen neared intervention thresholds following strikes on Cuba.",
+    "links": [
+     {
+      "title": "Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-yen-nears-intervention-044254438.html",
+      "publisher": "Investing.com"
+     },
+     {
+      "title": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-stands-strong-strikes-cuba-010313791.html",
+      "publisher": "Reuters"
+     }
+    ]
+   }
+  },
+  {
+   "code": "tw",
+   "name": "Taiwan",
+   "score": 42.5,
+   "numbers": {
+    "us_exports_b": 44.2,
+    "us_imports_b": 215.3,
+    "trade_b": 259.5,
+    "balance_b": -171.1,
+    "treasuries_b": 293.4,
+    "gdp_b": 860.0
+   },
+   "rank": 6,
+   "profile": {
+    "self_view": "Taiwan views itself as an indispensable democratic hub of global technology and a critical guardian of the advanced semiconductor supply chain.",
+    "strengths": [
+     "Unmatched technological dominance in advanced semiconductor foundry capacity",
+     "Highly skilled engineering talent pool and agile manufacturing clusters",
+     "Essential role in global artificial intelligence and high-performance computing",
+     "Robust export-driven economic model with strong currency reserves"
+    ],
+    "weaknesses": [
+     "Heightened geopolitical tensions and cross-strait security risks",
+     "Heavy reliance on imported energy and raw materials",
+     "Concentration risk centered primarily around a single dominant chipmaker",
+     "Vulnerability to global electronics demand cycles and trade restrictions"
+    ],
+    "relation": "Partner",
+    "lever": "Monopoly grip on advanced semiconductor manufacturing",
+    "impacts": [
+     {
+      "title": "Advanced semiconductor supply for US tech giants",
+      "detail": "Any disruption or pricing shift in Taiwan's chip foundries directly impacts production schedules and profit margins for US mega-cap technology and hardware companies.",
+      "direction": "negative",
+      "sectors": [
+       "XLK",
+       "XLY"
+      ]
+     },
+     {
+      "title": "Artificial intelligence hardware infrastructure rollout",
+      "detail": "TSMC capacity allocations dictate the pace of hardware deployment for US artificial intelligence leaders, directly influencing market valuations in the tech sector.",
+      "direction": "positive",
+      "sectors": [
+       "XLK",
+       "XLC"
+      ]
+     },
+     {
+      "title": "Geopolitical risk premium on US equities",
+      "detail": "Cross-strait security headlines and US export control policies create sudden market volatility, affecting investor sentiment across broader growth portfolios.",
+      "direction": "negative",
+      "sectors": [
+       "XLF",
+       "XLK"
+      ]
+     }
+    ]
+   },
+   "profile_as_of": "2026-12-29T05:16:53Z",
+   "week": {
+    "line": "TSMC reportedly weighed up to a 10% hike in advanced chip prices amid ongoing US-Taiwan semiconductor supply focus.",
+    "links": [
+     {
+      "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
+      "url": "https://finance.yahoo.com/technology/articles/tsmc-reportedly-eyes-10-hike-035220874.html",
+      "publisher": "Stocktwits"
+     }
+    ]
+   }
+  },
+  {
+   "code": "gb",
+   "name": "United Kingdom",
+   "score": 34.1,
+   "numbers": {
+    "us_exports_b": 84.4,
+    "us_imports_b": 49.8,
+    "trade_b": 134.1,
+    "balance_b": 34.6,
+    "treasuries_b": 944.9,
+    "gdp_b": 4009.0
+   },
+   "rank": 7,
+   "profile": {
+    "self_view": "The United Kingdom sees itself as a global diplomatic and financial hub leveraging historical alliances and legal frameworks to project influence post-Brexit.",
+    "strengths": [
+     "London's preeminence as a global financial and legal services center",
+     "World-class universities driving life sciences and scientific research",
+     "Deep diplomatic and intelligence ties with the United States",
+     "Strong corporate governance and deep capital markets"
+    ],
+    "weaknesses": [
+     "High national debt servicing costs relative to other G7 peers",
+     "Sluggish post-Brexit productivity growth and trade friction with Europe",
+     "Persistent inflationary pressures and constrained fiscal headroom",
+     "Infrastructure bottlenecks constraining economic expansion"
+    ],
+    "relation": "Ally",
+    "lever": "Global financial center and intelligence-sharing partnership",
+    "impacts": [
+     {
+      "title": "Transatlantic financial services and capital flows",
+      "detail": "London-based banking and insurance operations heavily influence US financial liquidity, cross-border M&A advisory, and institutional investment flows.",
+      "direction": "positive",
+      "sectors": [
+       "XLF"
+      ]
+     },
+     {
+      "title": "Global debt market sentiment via G7 fiscal trends",
+      "detail": "High UK debt servicing costs contribute to broader sovereign debt vigilance among international investors, indirectly impacting US Treasury yields.",
+      "direction": "negative",
+      "sectors": [
+       "XLF",
+       "XLRE"
+      ]
+     },
+     {
+      "title": "Pharmaceutical and healthcare R&D collaboration",
+      "detail": "Joint ventures between UK and US life sciences firms drive medical breakthroughs, supporting revenues for major American healthcare and biotech equities.",
+      "direction": "positive",
+      "sectors": [
+       "XLV"
+      ]
+     }
+    ]
+   },
+   "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
     "line": "Quiet week for US-relevant news.",
     "links": []
@@ -513,111 +545,44 @@
    "name": "India",
    "score": 24.7,
    "numbers": {
-    "us_exports_b": 44.2,
-    "us_imports_b": 86.8,
-    "trade_b": 131.0,
-    "balance_b": -42.6,
+    "us_exports_b": 39.3,
+    "us_imports_b": 76.9,
+    "trade_b": 116.1,
+    "balance_b": -37.6,
     "treasuries_b": 222.6,
     "gdp_b": 3909.0
    },
    "rank": 8,
    "profile": {
-    "self_view": "India sees itself as an indispensable emerging superpower, bridging the Global South and advanced economies while driving independent economic growth.",
+    "self_view": "India sees itself as an indispensable, rising global economic powerhouse and a champion of the Global South, bridging technology and manufacturing supply chains.",
     "strengths": [
-     "Massive, young, and digitally savvy domestic workforce driving innovation.",
-     "Rapidly expanding digital infrastructure and booming AI model training sector.",
-     "Resilient macroeconomic growth supported by diverse global trade ties.",
-     "Emerging alternative global manufacturing hub for multinational corporations."
+     "Massive and young labor force driving robust domestic and export growth",
+     "Rapidly expanding digital infrastructure and burgeoning technology hubs",
+     "Strategic non-alignment enabling versatile international partnerships",
+     "Expanding manufacturing capabilities and infrastructure investment"
     ],
     "weaknesses": [
-     "Vulnerability to global energy price fluctuations and crude supply shifts.",
-     "Persistent regional disparities and uneven distribution of wealth creation.",
-     "Complex regulatory environments that can occasionally stall foreign investments.",
-     "Vulnerability to broader Asian financial market sentiment and capital outflows."
+     "Persistent economic inequality and underemployment among youth",
+     "High reliance on external energy imports and commodity price volatility",
+     "Complex bureaucratic hurdles and regulatory friction for foreign investors",
+     "Infrastructure bottlenecks constraining rapid industrial scaling"
     ],
     "relation": "Partner",
-    "lever": "Growing technology and manufacturing outsourcing hub",
+    "lever": "Critical demographic scale and manufacturing alternatives",
     "impacts": [
      {
-      "title": "IT and Corporate Services Outsourcing",
-      "detail": "Continued transition of American backend tech, customer service, and corporate operations to Indian firms lowers operational costs for US companies while raising structural domestic labor allocation debates.",
-      "direction": "mixed",
-      "sectors": [
-       "XLK",
-       "XLF",
-       "XLI"
-      ]
-     },
-     {
-      "title": "Supply Chain Diversification and Manufacturing",
-      "detail": "Expanded trade agreements and industrial investments shift manufacturing capacity out of China into India, offering US firms alternative supply chains to mitigate geopolitical risks.",
+      "title": "Global Supply Chain Diversification",
+      "detail": "As multinational firms shift manufacturing away from China, India offers an alternative production hub, potentially lowering long-term goods costs for US consumers and impacting industrial margins.",
       "direction": "positive",
       "sectors": [
        "XLI",
-       "XLY",
-       "XLB"
-      ]
-     },
-     {
-      "title": "Global Energy Demand and Pricing",
-      "detail": "India's aggressive pursuit of flexible crude oil contracts impacts global energy benchmarks, indirectly influencing fuel costs and inflation rates within the United States.",
-      "direction": "negative",
-      "sectors": [
-       "XLE",
-       "XLU"
-      ]
-     }
-    ]
-   },
-   "profile_as_of": "2026-12-21T11:59:06Z",
-   "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
-   }
-  },
-  {
-   "code": "sa",
-   "name": "Saudi Arabia",
-   "score": 23.9,
-   "numbers": {
-    "us_exports_b": 14.0,
-    "us_imports_b": 8.1,
-    "trade_b": 22.1,
-    "balance_b": 5.9,
-    "treasuries_b": 122.0,
-    "gdp_b": 1274.0
-   },
-   "rank": 9,
-   "profile": {
-    "self_view": "Saudi Arabia views itself as the anchor of regional stability and economic transformation, successfully diversifying its economy through Vision 2030.",
-    "strengths": [
-     "Vast sovereign wealth fund driving aggressive domestic and global investments.",
-     "Leading global position in crude oil production and petrochemical supply chains.",
-     "Rapidly developing technology, logistics, and entertainment infrastructure sectors.",
-     "Strategic geographic hub connecting Asian, European, and African trade routes."
-    ],
-    "weaknesses": [
-     "Geopolitical security risks impacting foreign direct investment inflows.",
-     "Heavy reliance on oil revenues despite ongoing diversification efforts.",
-     "Vulnerability to regional conflicts and attacks on critical infrastructure.",
-     "Execution risks surrounding massive capital-intensive Vision 2030 megaprojects."
-    ],
-    "relation": "Partner",
-    "lever": "Global crude oil production capacity and supply",
-    "impacts": [
-     {
-      "title": "Global Energy Supply and Inflation",
-      "detail": "OPEC production policy decisions and regional security threats directly influence international crude prices, driving energy inflation and input costs across US transport and industrial sectors.",
-      "direction": "negative",
-      "sectors": [
-       "XLE",
-       "XLI",
+       "XLB",
        "XLY"
       ]
      },
      {
-      "title": "Advanced Tech and AI Hardware Export",
-      "detail": "High-level bilateral negotiations regarding US semiconductor exports to Saudi entities shape revenue streams for American chipmakers while raising strategic security oversight.",
+      "title": "Technology and R&D Integration",
+      "detail": "Expansion of US technology hubs and quantum computing initiatives in India deepens cross-border tech integration, creating software engineering efficiencies but raising intellectual property monitoring concerns.",
       "direction": "mixed",
       "sectors": [
        "XLK",
@@ -625,20 +590,94 @@
       ]
      },
      {
-      "title": "Sovereign Wealth Investment Flows",
-      "detail": "Deployment of Saudi PIF capital into US entertainment, gaming, and infrastructure assets injects liquidity into domestic capital markets and supports target asset valuations.",
-      "direction": "positive",
+      "title": "Bilateral Trade Friction and Tariff Resets",
+      "detail": "Potential shifts in US trade policy and tariff adjustments on Indian export stocks could create headwinds for import-dependent US retail sectors and bilateral commercial relations.",
+      "direction": "negative",
       "sectors": [
-       "XLC",
-       "XLF",
-       "XLY"
+       "XLY",
+       "XLI"
       ]
      }
     ]
    },
-   "profile_as_of": "2026-12-21T11:59:06Z",
+   "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Oil prices retreated after Trump announced no immediate plan to attack Iran, alongside an eight-month high in Saudi crude exports.",
+    "line": "India export stocks and logistics firms prepared for potential adjustments following a prospective US tariff reset.",
+    "links": [
+     {
+      "title": "India Export Stocks Poised For A U.S. Tariff Reset",
+      "url": "https://finance.yahoo.com/economy/policy/articles/india-export-stocks-poised-u-001211071.html",
+      "publisher": "Simply Wall St."
+     },
+     {
+      "title": "3 India Logistics Stocks Riding The Trade Deal Shift",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-india-logistics-stocks-riding-140743716.html",
+      "publisher": "Simply Wall St."
+     }
+    ]
+   }
+  },
+  {
+   "code": "sa",
+   "name": "Saudi Arabia",
+   "score": 23.9,
+   "numbers": {
+    "us_exports_b": 12.5,
+    "us_imports_b": 7.2,
+    "trade_b": 19.7,
+    "balance_b": 5.2,
+    "treasuries_b": 122.0,
+    "gdp_b": 1274.0
+   },
+   "rank": 9,
+   "profile": {
+    "self_view": "Saudi Arabia views itself as the anchor of regional stability and an ambitious economic transformer pivoting toward a diversified, post-oil future through Vision 2030.",
+    "strengths": [
+     "Massive sovereign wealth funds driving domestic transformation and global investments",
+     "Dominant position in global oil markets and low hydrocarbon extraction costs",
+     "Strategic geographic location connecting three continents",
+     "Aggressive modernization of entertainment, tourism, and financial sectors"
+    ],
+    "weaknesses": [
+     "Continued heavy dependence on oil revenues despite diversification efforts",
+     "Geopolitical vulnerability to regional conflicts and Middle East instability",
+     "Requirement to attract sustained foreign direct investment for megaprojects",
+     "Youth employment demands matching rapid economic restructuring"
+    ],
+    "relation": "Partner",
+    "lever": "Global energy supply management and sovereign wealth capital",
+    "impacts": [
+     {
+      "title": "Energy Price Volatility",
+      "detail": "Saudi production decisions directly influence global crude prices, impacting US energy sector profitability, consumer inflation readings, and broader macroeconomic sentiment.",
+      "direction": "mixed",
+      "sectors": [
+       "XLE",
+       "XLI"
+      ]
+     },
+     {
+      "title": "Sovereign Wealth Capital Inflows",
+      "detail": "Saudi deployment of capital into US wealth management, asset management partnerships, and technology sectors provides liquidity and boosts valuations for domestic financial firms.",
+      "direction": "positive",
+      "sectors": [
+       "XLF",
+       "XLK"
+      ]
+     },
+     {
+      "title": "Defense and Aerospace Partnerships",
+      "detail": "Bilateral security agreements and substantial defense procurement maintain strong revenue streams for major US aerospace and defense contractors.",
+      "direction": "positive",
+      "sectors": [
+       "XLI"
+      ]
+     }
+    ]
+   },
+   "profile_as_of": "2026-12-29T05:16:53Z",
+   "week": {
+    "line": "Brent crude oil prices declined after statements regarding Iran, while Saudi crude exports reached an eight-month high.",
     "links": [
      {
       "title": "Brent Declines After Trump Says ‘No Immediate Plan’ To Attack Iran, Saudi Crude Exports Hit Eight-Month High, Oil Stocks Rally In 2026",
@@ -654,66 +693,74 @@
    "score": 19.4,
    "numbers": {
     "us_exports_b": 0.5,
-    "us_imports_b": 2.8,
-    "trade_b": 3.3,
-    "balance_b": -2.3,
+    "us_imports_b": 2.4,
+    "trade_b": 2.9,
+    "balance_b": -2.0,
     "treasuries_b": null,
     "gdp_b": 2561.0
    },
    "rank": 10,
    "profile": {
-    "self_view": "Russia views itself as a sovereign Eurasian civilization successfully withstanding Western sanctions while forging alternative global economic alliances.",
+    "self_view": "Russia views itself as a sovereign, resurgent Eurasian power successfully resisting Western hegemony and forging a multipolar world order alongside Asian partners.",
     "strengths": [
-     "Abundant natural resources, including critical energy and industrial commodities.",
-     "Resilient domestic industrial capacity adapted to wartime economic demands.",
-     "Strong financial buffers and active circumvention of international trade restrictions.",
-     "Strategic geopolitical positioning across Eastern Europe and Central Asia."
+     "Vast reserves of critical raw materials, oil, gas, and agricultural products",
+     "Resilient state-directed economy capable of adapting to severe sanctions",
+     "Deep strategic and economic alignment with China and non-Western nations",
+     "Advanced military-industrial complex and strategic nuclear deterrent"
     ],
     "weaknesses": [
-     "Severe technological isolation resulting from sweeping Western sanctions packages.",
-     "High domestic interest rates and rising corporate debt vulnerabilities.",
-     "Demographic pressures and tight domestic labor markets limiting long-term growth.",
-     "Complete exclusion from Western capital markets and US Treasury holdings."
+     "Severe technological isolation due to sweeping international sanctions and export controls",
+     "Narrowing domestic capital markets and declining foreign investment options",
+     "Demographic decline and heavy reliance on commodity-driven export revenues",
+     "Logistical strains and infrastructure bottlenecks reorienting trade exclusively eastward"
     ],
     "relation": "Rival",
     "lever": "Commodity exports and geopolitical disruption potential",
     "impacts": [
      {
-      "title": "Commodity Market Volatility",
-      "detail": "Continued trade restrictions and logistics shifts force global commodity redirection, creating episodic price spikes in global raw material markets that flow into US producer input costs.",
+      "title": "Global Commodity Price Disruptions",
+      "detail": "Geopolitical tensions and Western sanctions involving Russian energy and raw materials can trigger supply shocks, elevating input costs for US manufacturers and chemical producers.",
       "direction": "negative",
       "sectors": [
-       "XLB",
        "XLE",
+       "XLB",
        "XLI"
       ]
      },
      {
-      "title": "Cybersecurity and Financial Compliance Costs",
-      "detail": "Heightened state-sponsored cyber threats and complex secondary sanctions enforcement compel US financial institutions and defense contractors to permanently increase security expenditures.",
+      "title": "Defense Spending and Aerospace Demand",
+      "detail": "Sustained geopolitical friction with Russia reinforces long-term US defense budgets, directly benefiting major defense contractors through elevated backlog orders and component demand.",
+      "direction": "positive",
+      "sectors": [
+       "XLI"
+      ]
+     },
+     {
+      "title": "Macroeconomic Policy and Inflation Pressures",
+      "detail": "Persistent geopolitical instability tied to Eastern Europe influences US monetary policy debates, interest rate trajectories, and investor risk sentiment across broader equity markets.",
       "direction": "negative",
       "sectors": [
-       "XLK",
        "XLF",
-       "XLI"
-      ]
-     },
-     {
-      "title": "Global Geopolitical Risk Premium",
-      "detail": "Protracted confrontation between Russia and Western allies sustains a structural geopolitical risk premium in global markets, affecting investor sentiment and cross-border capital allocation.",
-      "direction": "mixed",
-      "sectors": [
-       "XLF",
-       "XLI",
-       "XLE"
+       "XLY"
       ]
      }
     ]
    },
-   "profile_as_of": "2026-12-21T11:59:06Z",
+   "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Defense stocks including Lockheed Martin and RTX rose following US geopolitical actions and strikes on Cuba.",
+    "links": [
+     {
+      "title": "Lockheed Martin and RTX Rise After US Strikes on Cuba",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-rtx-rise-us-120551039.html",
+      "publisher": "GuruFocus.com"
+     },
+     {
+      "title": "Lockheed Martin Stock Leads Defense Picks As Geopolitical Risk Returns",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-stock-leads-defense-170750793.html",
+      "publisher": "Simply Wall St."
+     }
+    ]
    }
   }
  ],
@@ -721,39 +768,39 @@
   "code": "us",
   "name": "United States",
   "profile": {
-   "self_view": "As the world's leading economic, technological, and military power, the United States remains the central driver of global innovation and financial stability while navigating domestic political transitions and fiscal debt challenges.",
+   "self_view": "The United States remains the world's indispensable economic and financial anchor, though it navigates domestic political friction, monetary policy debates, and structural fiscal challenges.",
    "strengths": [
-    "US dollar primacy underpinning unparalleled access to global liquidity and debt financing.",
-    "World-leading technology ecosystem pioneering cutting-edge advances in artificial intelligence and computing.",
-    "Vast domestic market powered by resilient consumer spending and dynamic labor flexibility.",
-    "High degree of domestic energy production insulating the economy from overseas supply."
+    "- World's deepest and most liquid capital markets",
+    "- Unrivaled leadership in global technology and artificial intelligence",
+    "- Dynamic, innovative entrepreneurial ecosystem and deep labor markets",
+    "- Dominance of the US dollar as the primary global reserve currency"
    ],
    "weaknesses": [
-    "Escalating sovereign debt levels and widening fiscal deficits threatening future budgetary flexibility.",
-    "Persistent inflationary pressures compounded by new tariff policies and corporate price hikes.",
-    "Deepening domestic political polarization impairing long-term regulatory certainty and structural policy.",
-    "Exposure to foreign geopolitical conflicts that threaten international stability and maritime trade."
+    "- Expanding national debt and persistent federal budget deficits",
+    "- Heightened political polarization impacting regulatory and fiscal predictability",
+    "- Structural labor shortages and rising costs for high-earning households",
+    "- Vulnerability to domestic monetary policy clashes and inflation pressures"
    ]
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "The 10-year US Treasury yield topped 5%, approaching its highest year-end level since 2001 and raising pressure on equity markets.",
+   "line": "President Trump labeled the Federal Reserve the country's most dangerous enemy and demanded lower interest rates.",
    "links": [
     {
-     "title": "Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone Warns",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slide-could-drag-stocks-032852587.html",
-     "publisher": "Stocktwits"
+     "title": "President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With",
+     "url": "https://finance.yahoo.com/economy/policy/articles/president-donald-trump-just-labeled-183141563.html",
+     "publisher": "Motley Fool"
     },
     {
-     "title": "3 US Bank Stocks In Focus As 10 Year Treasury Yield Tops 5%",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/3-us-bank-stocks-focus-070727940.html",
-     "publisher": "Simply Wall St."
+     "title": "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy'",
+     "url": "https://finance.yahoo.com/economy/policy/article/trump-calls-federal-reserve-the-uss-biggest-most-dangerous-enemy-162624565.html",
+     "publisher": "Yahoo Finance"
     }
    ]
   }
  },
  "data_as_of": {
-  "trade": "Jan-Oct 2026",
+  "trade": "Jan-Sep 2026",
   "treasuries": "2026-10",
   "gdp": "World Bank 2025 (Taiwan approx.)"
  },
@@ -763,58 +810,60 @@
   "gdp": 15,
   "strategic": 30
  },
- "profiles_updated_at": "2026-12-21T11:59:06Z",
- "week_updated_at": "2026-12-28T05:10:30Z",
- "generated_at": "2026-12-28T05:10:30Z",
+ "profiles_updated_at": "2026-12-29T05:16:53Z",
+ "week_updated_at": "2026-12-29T05:16:53Z",
+ "generated_at": "2026-12-29T05:16:53Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.8-flash": 1
+   "gemini-3.5-flash-lite": 4
   },
-  "errors": {}
+  "errors": {
+   "gemini-3.8-flash": "no answer within 150s"
+  }
  },
  "raw": {
   "trade": {
-   "as_of": "Jan-Oct 2026",
+   "as_of": "Jan-Sep 2026",
    "values": {
     "cn": {
-     "exports": 95729866699.0,
-     "imports": 247790812322.0
+     "exports": 83516774979.0,
+     "imports": 215008592978.0
     },
     "ca": {
-     "exports": 294188674108.0,
-     "imports": 339610650410.0
+     "exports": 264039032991.0,
+     "imports": 304564918147.0
     },
     "mx": {
-     "exports": 334222964305.0,
-     "imports": 548630223619.0
+     "exports": 297567268136.0,
+     "imports": 481586248393.0
     },
     "eu": {
-     "exports": 387961066801.0,
-     "imports": 474821562677.0
+     "exports": 344184157103.0,
+     "imports": 419806320158.0
     },
     "jp": {
-     "exports": 84931918557.0,
-     "imports": 121967587214.0
+     "exports": 74902499049.0,
+     "imports": 108702924816.0
     },
     "tw": {
-     "exports": 50420298990.0,
-     "imports": 248435881429.0
+     "exports": 44211452672.0,
+     "imports": 215331976377.0
     },
     "gb": {
-     "exports": 94430538341.0,
-     "imports": 55908678672.0
+     "exports": 84375394244.0,
+     "imports": 49769823240.0
     },
     "in": {
-     "exports": 44242405754.0,
-     "imports": 86798689403.0
+     "exports": 39259323232.0,
+     "imports": 76883878625.0
     },
     "sa": {
-     "exports": 13969675390.0,
-     "imports": 8106513159.0
+     "exports": 12458670594.0,
+     "imports": 7234437118.0
     },
     "ru": {
-     "exports": 504620026.0,
-     "imports": 2771590197.0
+     "exports": 450734237.0,
+     "imports": 2411693555.0
     }
    }
   },
