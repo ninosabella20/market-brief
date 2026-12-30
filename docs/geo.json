@@ -3,9 +3,8 @@
  "debug": {
   "census": {
    "key": "set",
-   "2026-11": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
-   "2026-10": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
-   "2026-09": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"1847530728674\",\"2026-09\"], [\"0003\",\"EUROPEAN UNION\",\"344184157103\",\"2026-09\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"41980632'",
+   "2026-11": "exports 204 '' | imports 204 ''",
+   "2026-10": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"2074689660709\",\"2026-10\"], [\"0003\",\"EUROPEAN UNION\",\"387961066801\",\"2026-10\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"47482156'",
    "rows": "249 export rows / 249 names"
   },
   "tic": {
@@ -39,12 +38,12 @@
   {
    "code": "eu",
    "name": "European Union",
-   "score": 88.7,
+   "score": 88.6,
    "numbers": {
-    "us_exports_b": 344.2,
-    "us_imports_b": 419.8,
-    "trade_b": 764.0,
-    "balance_b": -75.6,
+    "us_exports_b": 388.0,
+    "us_imports_b": 474.8,
+    "trade_b": 862.8,
+    "balance_b": -86.9,
     "treasuries_b": 1694.9,
     "gdp_b": 21325.0
    },
@@ -98,12 +97,12 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "EUR/USD forecasts remained in focus as European Central Bank pause talk continued to influence currency markets.",
+    "line": "US and European stocks remained little changed following recent military strikes involving Cuba.",
     "links": [
      {
-      "title": "EUR/USD Weekly Forecast: ECB Pause Talk Hits Different as 1.0668 Comes Into Focus",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/eur-usd-weekly-forecast-ecb-090541762.html",
-      "publisher": "FX Empire"
+      "title": "Stocks little changed in US, Europe a day after Cuba strike",
+      "url": "https://finance.yahoo.com/markets/articles/asia-shares-gain-hopes-cuba-004821572.html",
+      "publisher": "Reuters"
      }
     ]
    }
@@ -111,12 +110,12 @@
   {
    "code": "cn",
    "name": "China",
-   "score": 59.5,
+   "score": 59.7,
    "numbers": {
-    "us_exports_b": 83.5,
-    "us_imports_b": 215.0,
-    "trade_b": 298.5,
-    "balance_b": -131.5,
+    "us_exports_b": 95.7,
+    "us_imports_b": 247.8,
+    "trade_b": 343.5,
+    "balance_b": -152.1,
     "treasuries_b": 558.7,
     "gdp_b": 19498.0
    },
@@ -169,17 +168,17 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "US equities fell due to China chip export curbs, US strikes on Cuba, and rising US-China geopolitical tensions.",
+    "line": "Trump's potential China chip bans and export curbs raised concerns for semiconductor stocks like Nvidia and AMD.",
     "links": [
      {
-      "title": "Update: US Equities Fall on China Chip Export Curbs, Cuba Strike",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equities-fall-china-chip-215645713.html",
-      "publisher": "MT Newswires"
+      "title": "Trump: “Almost All Chips Are Made in China (Taiwan!).” Here’s the Downside Scenario for TSMC and Nvidia",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-almost-chips-made-china-214840152.html",
+      "publisher": "TIKR"
      },
      {
-      "title": "Stocks Settle Lower on US-China Tensions and US Strike on Cuba",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-settle-lower-us-china-213422297.html",
-      "publisher": "Barchart"
+      "title": "Export Curbs To China Change The Bull Case For AMD Stock?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/export-curbs-china-change-bull-160714125.html",
+      "publisher": "Simply Wall St."
      }
     ]
    }
@@ -189,10 +188,10 @@
    "name": "Mexico",
    "score": 53.9,
    "numbers": {
-    "us_exports_b": 297.6,
-    "us_imports_b": 481.6,
-    "trade_b": 779.2,
-    "balance_b": -184.0,
+    "us_exports_b": 334.2,
+    "us_imports_b": 548.6,
+    "trade_b": 882.9,
+    "balance_b": -214.4,
     "treasuries_b": null,
     "gdp_b": 1835.0
    },
@@ -244,17 +243,17 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "US lawmakers and analysts highlighted supply chain shifts and trade policy issues including Mexico secondhand clothing rules.",
+    "line": "US strikes and tensions involving Cuba impacted trade routes and drew a joint statement from Mexico, Brazil, and Canada.",
     "links": [
      {
-      "title": "Wisconsin 3PL’s Mexico revenue surges 837% on manufacturing boom",
-      "url": "https://finance.yahoo.com/economy/articles/wisconsin-3pl-mexico-revenue-surges-190051680.html",
-      "publisher": "FreightWaves"
+      "title": "Embraer Stock And Mexico REITs In Focus As Cuba Tensions Hit Trade Routes",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/embraer-stock-mexico-reits-focus-042159191.html",
+      "publisher": "Simply Wall St."
      },
      {
-      "title": "US urged to tackle Mexico secondhand clothing rules in 2027 USMCA review",
-      "url": "https://finance.yahoo.com/news/us-urged-tackle-mexico-secondhand-112508305.html",
-      "publisher": "Just Style"
+      "title": "Canada Issues Joint Statement With Brazil, Mexico Calling for Restraint, Respect for Cuba's Sovereignty After US Strikes",
+      "url": "https://finance.yahoo.com/economy/policy/articles/canada-issues-joint-statement-brazil-111928473.html",
+      "publisher": "MT Newswires"
      }
     ]
    }
@@ -262,12 +261,12 @@
   {
    "code": "ca",
    "name": "Canada",
-   "score": 49.7,
+   "score": 49.3,
    "numbers": {
-    "us_exports_b": 264.0,
-    "us_imports_b": 304.6,
-    "trade_b": 568.6,
-    "balance_b": -40.5,
+    "us_exports_b": 294.2,
+    "us_imports_b": 339.6,
+    "trade_b": 633.8,
+    "balance_b": -45.4,
     "treasuries_b": 429.9,
     "gdp_b": 2321.0
    },
@@ -320,12 +319,12 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Tariff risks prompted investor focus on US auto parts stocks with low exposure to Canada.",
+    "line": "Canada futures slipped with 5% yields as broader economic and market factors weighed on sentiment.",
     "links": [
      {
-      "title": "3 U.S. Auto Parts Stocks With Low Canada Exposure As Tariff Risks Rise",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-u-auto-parts-stocks-160631625.html",
-      "publisher": "Simply Wall St."
+      "title": "Canada futures slip as stocks reopen after holiday; 5% yields, Cuba strikes weigh",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/canada-futures-slip-stocks-reopen-130341046.html",
+      "publisher": "Investing.com"
      }
     ]
    }
@@ -335,10 +334,10 @@
    "name": "Japan",
    "score": 44.3,
    "numbers": {
-    "us_exports_b": 74.9,
-    "us_imports_b": 108.7,
-    "trade_b": 183.6,
-    "balance_b": -33.8,
+    "us_exports_b": 84.9,
+    "us_imports_b": 122.0,
+    "trade_b": 206.9,
+    "balance_b": -37.0,
     "treasuries_b": 1094.0,
     "gdp_b": 4435.0
    },
@@ -391,17 +390,12 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Safe-haven demand boosted the US dollar while the Japanese yen neared intervention thresholds following strikes on Cuba.",
+    "line": "The Japanese yen neared intervention levels as the US dollar headed toward a decade-best year.",
     "links": [
      {
-      "title": "Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-yen-nears-intervention-044254438.html",
+      "title": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/asian-fx-yen-nears-intervention-050020072.html",
       "publisher": "Investing.com"
-     },
-     {
-      "title": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-stands-strong-strikes-cuba-010313791.html",
-      "publisher": "Reuters"
      }
     ]
    }
@@ -409,12 +403,12 @@
   {
    "code": "tw",
    "name": "Taiwan",
-   "score": 42.5,
+   "score": 42.7,
    "numbers": {
-    "us_exports_b": 44.2,
-    "us_imports_b": 215.3,
-    "trade_b": 259.5,
-    "balance_b": -171.1,
+    "us_exports_b": 50.4,
+    "us_imports_b": 248.4,
+    "trade_b": 298.9,
+    "balance_b": -198.0,
     "treasuries_b": 293.4,
     "gdp_b": 860.0
    },
@@ -467,12 +461,17 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "TSMC reportedly weighed up to a 10% hike in advanced chip prices amid ongoing US-Taiwan semiconductor supply focus.",
+    "line": "Washington's chip curbs and trade tensions weighed on tech stocks, with Nvidia facing heightened scrutiny and competition.",
     "links": [
      {
-      "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
-      "url": "https://finance.yahoo.com/technology/articles/tsmc-reportedly-eyes-10-hike-035220874.html",
-      "publisher": "Stocktwits"
+      "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+      "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
+      "publisher": "Investing.com"
+     },
+     {
+      "title": "Opinion: “Nvidia Is the US Economy.” Then Washington’s Chip Curbs Hit Every Portfolio",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-nvidia-us-economy-then-180640467.html",
+      "publisher": "TIKR"
      }
     ]
    }
@@ -482,10 +481,10 @@
    "name": "United Kingdom",
    "score": 34.1,
    "numbers": {
-    "us_exports_b": 84.4,
-    "us_imports_b": 49.8,
-    "trade_b": 134.1,
-    "balance_b": 34.6,
+    "us_exports_b": 94.4,
+    "us_imports_b": 55.9,
+    "trade_b": 150.3,
+    "balance_b": 38.5,
     "treasuries_b": 944.9,
     "gdp_b": 4009.0
    },
@@ -545,10 +544,10 @@
    "name": "India",
    "score": 24.7,
    "numbers": {
-    "us_exports_b": 39.3,
-    "us_imports_b": 76.9,
-    "trade_b": 116.1,
-    "balance_b": -37.6,
+    "us_exports_b": 44.2,
+    "us_imports_b": 86.8,
+    "trade_b": 131.0,
+    "balance_b": -42.6,
     "treasuries_b": 222.6,
     "gdp_b": 3909.0
    },
@@ -602,17 +601,12 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "India export stocks and logistics firms prepared for potential adjustments following a prospective US tariff reset.",
+    "line": "Boeing gained a boost as Trump thanked Air India for its major aircraft purchase.",
     "links": [
      {
-      "title": "India Export Stocks Poised For A U.S. Tariff Reset",
-      "url": "https://finance.yahoo.com/economy/policy/articles/india-export-stocks-poised-u-001211071.html",
-      "publisher": "Simply Wall St."
-     },
-     {
-      "title": "3 India Logistics Stocks Riding The Trade Deal Shift",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-india-logistics-stocks-riding-140743716.html",
-      "publisher": "Simply Wall St."
+      "title": "Trump Thanks Air India “for Buying Boeing.” Is the 787 Finally Turning Boeing Around?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-thanks-air-india-buying-225817993.html",
+      "publisher": "TIKR"
      }
     ]
    }
@@ -622,10 +616,10 @@
    "name": "Saudi Arabia",
    "score": 23.9,
    "numbers": {
-    "us_exports_b": 12.5,
-    "us_imports_b": 7.2,
-    "trade_b": 19.7,
-    "balance_b": 5.2,
+    "us_exports_b": 14.0,
+    "us_imports_b": 8.1,
+    "trade_b": 22.1,
+    "balance_b": 5.9,
     "treasuries_b": 122.0,
     "gdp_b": 1274.0
    },
@@ -677,12 +671,12 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Brent crude oil prices declined after statements regarding Iran, while Saudi crude exports reached an eight-month high.",
+    "line": "Citigroup secured a Saudi banking license, expanding its footprint in the region.",
     "links": [
      {
-      "title": "Brent Declines After Trump Says ‘No Immediate Plan’ To Attack Iran, Saudi Crude Exports Hit Eight-Month High, Oil Stocks Rally In 2026",
-      "url": "https://finance.yahoo.com/energy/articles/brent-declines-trump-says-no-061042444.html",
-      "publisher": "Stocktwits"
+      "title": "What Does Citigroup (C) Winning A Saudi Banking License Mean For Growth?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/does-citigroup-c-winning-saudi-090817110.html",
+      "publisher": "Simply Wall St."
      }
     ]
    }
@@ -693,9 +687,9 @@
    "score": 19.4,
    "numbers": {
     "us_exports_b": 0.5,
-    "us_imports_b": 2.4,
-    "trade_b": 2.9,
-    "balance_b": -2.0,
+    "us_imports_b": 2.8,
+    "trade_b": 3.3,
+    "balance_b": -2.3,
     "treasuries_b": null,
     "gdp_b": 2561.0
    },
@@ -748,19 +742,8 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Defense stocks including Lockheed Martin and RTX rose following US geopolitical actions and strikes on Cuba.",
-    "links": [
-     {
-      "title": "Lockheed Martin and RTX Rise After US Strikes on Cuba",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-rtx-rise-us-120551039.html",
-      "publisher": "GuruFocus.com"
-     },
-     {
-      "title": "Lockheed Martin Stock Leads Defense Picks As Geopolitical Risk Returns",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-stock-leads-defense-170750793.html",
-      "publisher": "Simply Wall St."
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   }
  ],
@@ -784,23 +767,23 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "President Trump labeled the Federal Reserve the country's most dangerous enemy and demanded lower interest rates.",
+   "line": "US equity indexes fell amid thin trading volumes and higher Treasury yields driven by inflation risks.",
    "links": [
     {
-     "title": "President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With",
-     "url": "https://finance.yahoo.com/economy/policy/articles/president-donald-trump-just-labeled-183141563.html",
-     "publisher": "Motley Fool"
+     "title": "Update: US Equity Indexes Fall as Chipmakers Soft Amid Thin Trading Volumes, Higher Treasury Yields",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-chipmakers-214833391.html",
+     "publisher": "MT Newswires"
     },
     {
-     "title": "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy'",
-     "url": "https://finance.yahoo.com/economy/policy/article/trump-calls-federal-reserve-the-uss-biggest-most-dangerous-enemy-162624565.html",
-     "publisher": "Yahoo Finance"
+     "title": "Update: US Equity Indexes Fall Amid Thin Trading Volumes, Higher Treasury Yields",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-amid-170038085.html",
+     "publisher": "MT Newswires"
     }
    ]
   }
  },
  "data_as_of": {
-  "trade": "Jan-Sep 2026",
+  "trade": "Jan-Oct 2026",
   "treasuries": "2026-10",
   "gdp": "World Bank 2025 (Taiwan approx.)"
  },
@@ -811,11 +794,11 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-29T05:16:53Z",
- "week_updated_at": "2026-12-29T05:16:53Z",
- "generated_at": "2026-12-29T05:16:53Z",
+ "week_updated_at": "2026-12-30T05:24:39Z",
+ "generated_at": "2026-12-30T05:24:39Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.5-flash-lite": 4
+   "gemini-3.5-flash-lite": 1
   },
   "errors": {
    "gemini-3.8-flash": "no answer within 150s"
@@ -823,47 +806,47 @@
  },
  "raw": {
   "trade": {
-   "as_of": "Jan-Sep 2026",
+   "as_of": "Jan-Oct 2026",
    "values": {
     "cn": {
-     "exports": 83516774979.0,
-     "imports": 215008592978.0
+     "exports": 95729866699.0,
+     "imports": 247790812322.0
     },
     "ca": {
-     "exports": 264039032991.0,
-     "imports": 304564918147.0
+     "exports": 294188674108.0,
+     "imports": 339610650410.0
     },
     "mx": {
-     "exports": 297567268136.0,
-     "imports": 481586248393.0
+     "exports": 334222964305.0,
+     "imports": 548630223619.0
     },
     "eu": {
-     "exports": 344184157103.0,
-     "imports": 419806320158.0
+     "exports": 387961066801.0,
+     "imports": 474821562677.0
     },
     "jp": {
-     "exports": 74902499049.0,
-     "imports": 108702924816.0
+     "exports": 84931918557.0,
+     "imports": 121967587214.0
     },
     "tw": {
-     "exports": 44211452672.0,
-     "imports": 215331976377.0
+     "exports": 50420298990.0,
+     "imports": 248435881429.0
     },
     "gb": {
-     "exports": 84375394244.0,
-     "imports": 49769823240.0
+     "exports": 94430538341.0,
+     "imports": 55908678672.0
     },
     "in": {
-     "exports": 39259323232.0,
-     "imports": 76883878625.0
+     "exports": 44242405754.0,
+     "imports": 86798689403.0
     },
     "sa": {
-     "exports": 12458670594.0,
-     "imports": 7234437118.0
+     "exports": 13969675390.0,
+     "imports": 8106513159.0
     },
     "ru": {
-     "exports": 450734237.0,
-     "imports": 2411693555.0
+     "exports": 504620026.0,
+     "imports": 2771590197.0
     }
    }
   },
