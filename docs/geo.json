@@ -97,8 +97,13 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "US and European stocks remained little changed following recent military strikes involving Cuba.",
+    "line": "US stocks remained little changed following a US strike on Cuba, while oil prices and Fed minutes capped Wall Street pre-bell trading.",
     "links": [
+     {
+      "title": "Oil Prices, Fed Minutes Cap Wall Street Pre-Bell; Asia, Europe Up",
+      "url": "https://finance.yahoo.com/economy/policy/articles/oil-prices-fed-minutes-cap-111510919.html",
+      "publisher": "MT Newswires"
+     },
      {
       "title": "Stocks little changed in US, Europe a day after Cuba strike",
       "url": "https://finance.yahoo.com/markets/articles/asia-shares-gain-hopes-cuba-004821572.html",
@@ -168,17 +173,12 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Trump's potential China chip bans and export curbs raised concerns for semiconductor stocks like Nvidia and AMD.",
+    "line": "China remains reliant on foreign chipmaking equipment as looming US curbs threaten to further restrict semiconductor access.",
     "links": [
      {
-      "title": "Trump: “Almost All Chips Are Made in China (Taiwan!).” Here’s the Downside Scenario for TSMC and Nvidia",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-almost-chips-made-china-214840152.html",
-      "publisher": "TIKR"
-     },
-     {
-      "title": "Export Curbs To China Change The Bull Case For AMD Stock?",
-      "url": "https://finance.yahoo.com/technology/ai/articles/export-curbs-china-change-bull-160714125.html",
-      "publisher": "Simply Wall St."
+      "title": "Exclusive-China reliant on foreign chipmaking gear as US curbs loom, records show",
+      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-china-reliant-foreign-chipmaking-021446059.html",
+      "publisher": "Reuters"
      }
     ]
    }
@@ -243,12 +243,12 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "US strikes and tensions involving Cuba impacted trade routes and drew a joint statement from Mexico, Brazil, and Canada.",
+    "line": "Mexico pushed to revive oil shipments to Cuba despite threats from Donald Trump following US strikes.",
     "links": [
      {
-      "title": "Embraer Stock And Mexico REITs In Focus As Cuba Tensions Hit Trade Routes",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/embraer-stock-mexico-reits-focus-042159191.html",
-      "publisher": "Simply Wall St."
+      "title": "Mexico Pushes to Revive Cuba Oil Shipments Despite Trump Threat",
+      "url": "https://finance.yahoo.com/energy/articles/mexico-pushes-revive-cuba-oil-192222307.html",
+      "publisher": "Bloomberg"
      },
      {
       "title": "Canada Issues Joint Statement With Brazil, Mexico Calling for Restraint, Respect for Cuba's Sovereignty After US Strikes",
@@ -319,12 +319,12 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Canada futures slipped with 5% yields as broader economic and market factors weighed on sentiment.",
+    "line": "The US dollar strengthened against the Canadian loonie on expectations of interest rate hikes.",
     "links": [
      {
-      "title": "Canada futures slip as stocks reopen after holiday; 5% yields, Cuba strikes weigh",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/canada-futures-slip-stocks-reopen-130341046.html",
-      "publisher": "Investing.com"
+      "title": "US Dollar Nudges Higher Against Canada's Loonie on Rate Hike Expectations",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-nudges-higher-against-182446896.html",
+      "publisher": "MT Newswires"
      }
     ]
    }
@@ -390,12 +390,12 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "The Japanese yen neared intervention levels as the US dollar headed toward a decade-best year.",
+    "line": "The US dollar hovered near a 22-month high ahead of the release of Federal Reserve minutes.",
     "links": [
      {
-      "title": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/asian-fx-yen-nears-intervention-050020072.html",
-      "publisher": "Investing.com"
+      "title": "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-near-22-month-high-053729001.html",
+      "publisher": "Reuters"
      }
     ]
    }
@@ -461,16 +461,11 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Washington's chip curbs and trade tensions weighed on tech stocks, with Nvidia facing heightened scrutiny and competition.",
+    "line": "Proposed legislation halting advanced microchip exports to China threatens US chipmaker Nvidia, prompting warnings to model China revenue at zero.",
     "links": [
      {
-      "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
-      "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
-      "publisher": "Investing.com"
-     },
-     {
-      "title": "Opinion: “Nvidia Is the US Economy.” Then Washington’s Chip Curbs Hit Every Portfolio",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-nvidia-us-economy-then-180640467.html",
+      "title": "The China Bill “Stops Almost Any Export of Any Advanced Microchip.” Nvidia Holders Should Model China at Zero",
+      "url": "https://finance.yahoo.com/technology/ai/articles/china-bill-stops-almost-export-182435075.html",
       "publisher": "TIKR"
      }
     ]
@@ -601,12 +596,17 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Boeing gained a boost as Trump thanked Air India for its major aircraft purchase.",
+    "line": "India joined Donald Trump's Venezuelan oil initiative, while Indian refiners returned to the US dollar market.",
     "links": [
      {
-      "title": "Trump Thanks Air India “for Buying Boeing.” Is the 787 Finally Turning Boeing Around?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-thanks-air-india-buying-225817993.html",
-      "publisher": "TIKR"
+      "title": "India's rupee loses its oil shield as top refiners return to the dollar market",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/indias-rupee-loses-oil-shield-015127219.html",
+      "publisher": "IntelliNews"
+     },
+     {
+      "title": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
+      "url": "https://finance.yahoo.com/energy/articles/why-india-just-joined-trump-230000641.html",
+      "publisher": "Oilprice.com"
      }
     ]
    }
@@ -671,12 +671,17 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Citigroup secured a Saudi banking license, expanding its footprint in the region.",
+    "line": "Saudi Prince Alwaleed sold Citigroup shares as part of a $2 billion global stock divestment, while Citigroup secured a Saudi banking license.",
     "links": [
      {
-      "title": "What Does Citigroup (C) Winning A Saudi Banking License Mean For Growth?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/does-citigroup-c-winning-saudi-090817110.html",
-      "publisher": "Simply Wall St."
+      "title": "The Saudi Prince Who Got Rich on Citi Is Selling Citi Stock",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/saudi-prince-got-rich-citi-154241826.html",
+      "publisher": "24/7 Wall St."
+     },
+     {
+      "title": "Saudi Prince Alwaleed Sells $2 Billion in Global Stocks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/saudi-prince-alwaleed-sells-2-184414789.html",
+      "publisher": "GuruFocus.com"
      }
     ]
    }
@@ -742,8 +747,14 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "US stocks and Bitcoin reacted to Donald Trump's signals regarding potential peace in Ukraine.",
+    "links": [
+     {
+      "title": "How Stocks and Bitcoin Reacted to Trump’s Ukraine Peace Signal",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-bitcoin-reacted-trump-ukraine-170108269.html",
+      "publisher": "BeInCrypto"
+     }
+    ]
    }
   }
  ],
@@ -767,17 +778,17 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "US equity indexes fell amid thin trading volumes and higher Treasury yields driven by inflation risks.",
+   "line": "The 10-year Treasury yield surpassed 5%, reaching a rare milestone as Morgan Stanley warned stock investors amid expectations of additional Federal Reserve rate hikes.",
    "links": [
     {
-     "title": "Update: US Equity Indexes Fall as Chipmakers Soft Amid Thin Trading Volumes, Higher Treasury Yields",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-chipmakers-214833391.html",
-     "publisher": "MT Newswires"
+     "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/10-treasury-yield-above-5-181739881.html",
+     "publisher": "24/7 Wall St."
     },
     {
-     "title": "Update: US Equity Indexes Fall Amid Thin Trading Volumes, Higher Treasury Yields",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-amid-170038085.html",
-     "publisher": "MT Newswires"
+     "title": "10-year Treasury yield hits rare year-end milestone",
+     "url": "https://finance.yahoo.com/markets/currencies/articles/10-treasury-yield-hits-rare-170000059.html",
+     "publisher": "TheStreet"
     }
    ]
   }
@@ -794,15 +805,13 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-29T05:16:53Z",
- "week_updated_at": "2026-12-30T05:24:39Z",
- "generated_at": "2026-12-30T05:24:39Z",
+ "week_updated_at": "2026-12-31T05:19:14Z",
+ "generated_at": "2026-12-31T05:19:14Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.5-flash-lite": 1
+   "gemini-3.8-flash": 1
   },
-  "errors": {
-   "gemini-3.8-flash": "no answer within 150s"
-  }
+  "errors": {}
  },
  "raw": {
   "trade": {
