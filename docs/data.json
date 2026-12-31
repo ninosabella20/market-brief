@@ -1,8 +1,6 @@
 {
  "generated_at": "2026-12-31T05:01:30Z",
- "notices": [
-  "Stories not refreshed for: Utilities, Real Estate (showing previous stories where available)."
- ],
+ "notices": [],
  "model": "gemini-3.5-flash-lite",
  "market": {
   "rows": [
@@ -191,7 +189,7 @@
   }
  },
  "stories": {
-  "updated_at": "2026-12-31T05:18:06Z",
+  "updated_at": "2026-12-31T12:12:38Z",
   "sectors": {
    "XLK": {
     "name": "Information Technology",
@@ -3595,569 +3593,123 @@
    },
    "XLU": {
     "name": "Utilities",
-    "updated_at": "2026-12-30T05:12:32Z",
+    "updated_at": "2026-12-31T12:12:18Z",
     "items": [
      {
-      "headline": "Ameren Announces $38.1 Billion Five-Year Capital Expenditure Plan",
-      "company": "Ameren Corporation",
-      "ticker": "AEE",
+      "headline": "Xcel Energy Signs 20-Year AI Data Center Power Contract",
+      "company": "Xcel Energy",
+      "ticker": "XEL",
       "country": "United States",
-      "profile": "Ameren is a public utility holding company based in St. Louis that serves 2.4 million electric and 900,000 natural gas customers in Missouri and Illinois.",
-      "why_it_matters": "This massive spending plan highlights the capital-intensive nature of the energy transition and raises questions about how the company will finance projects that exceed its own market capitalization.",
+      "profile": "Xcel Energy is a major U.S. electric and natural gas utility company headquartered in Minnesota, serving millions of customers across several Midwestern and Western states.",
+      "why_it_matters": "This deal underscores how large-scale artificial intelligence expansion is directly driving multi-billion-dollar infrastructure investments and long-term power contracts across the regulated utility sector.",
       "what_happened": {
-       "strategy": "Focus on providing steady growth and dependable dividends through regulated utility operations in the Midwest.",
-       "event": "The company announced a $38.1 billion capital expenditure plan for plants and power lines spanning from 2027 through 2031.",
-       "why": "The investment is necessary to modernize infrastructure, though the spend exceeds the company's current $30 billion market value."
+       "strategy": "Meeting surging regional electricity demand driven by technology infrastructure expansion.",
+       "event": "Entered a 20-year electric service agreement with a hyperscaler to supply power to an AI data center, alongside an $8 billion investment.",
+       "why": "Rapidly growing computing infrastructure needs dedicated, long-term power generation arrangements to secure reliable electricity supply."
       },
       "jargon": [
        {
-        "term": "capital expenditure",
-        "plain": "Money spent by a company to buy, maintain, or improve fixed assets like buildings, power plants, and equipment."
+        "term": "hyperscaler",
+        "plain": "A massive cloud computing or technology company that operates giant data centers."
        },
        {
-        "term": "market value",
-        "plain": "The total dollar value of all a company's outstanding shares of stock."
+        "term": "regulated utility",
+        "plain": "An energy company whose rates and operations are overseen by government authorities to ensure fair pricing and reliable service."
        }
       ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/much-number-worry-ameren-stock-130019091.html",
-      "source": "Trefis",
-      "image": "https://media.zenfs.com/en/trefis_142/1a12c2264df9a27edac776e107f06a0c.jpg",
-      "published": "2026-12-29",
+      "url": "https://finance.yahoo.com/energy/articles/xcel-energy-signs-ai-data-113739150.html",
+      "source": "Reuters",
+      "image": "https://media.zenfs.com/en/reuters.com/30e0563c8224d6903ecee3e3458d88a6.jpg_up.jpg",
+      "published": "2026-12-31",
       "related": [
-       "AEE",
-       "AMZN",
        "XEL"
       ],
       "link_verified": true,
-      "symbol": "AEE",
+      "symbol": "XEL",
       "growth": {
-       "w1": 1.35,
-       "y1": 9.0,
-       "y5": 22.91,
-       "as_of": "2026-12-29"
+       "w1": -0.71,
+       "y1": 6.27,
+       "y5": 15.55,
+       "as_of": "2026-12-30"
       },
       "facts": {
-       "name": "Ameren Corporation",
+       "name": "Xcel Energy Inc.",
        "currency": "USD",
-       "price": 109.28,
-       "market_cap": 30263730176,
+       "price": 78.84,
+       "market_cap": 50605379584,
        "country": "United States",
        "industry": "Utilities - Regulated Electric",
-       "website": "https://www.amereninvestors.com",
-       "logo": "https://www.google.com/s2/favicons?domain=amereninvestors.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 1.84,
-        "analysts": 18,
-        "target_mean": 119.98,
-        "upside": 9.8,
-        "breakdown": {
-         "buy": 12,
-         "hold": 7,
-         "sell": 0
-        }
-       },
-       "ratings_ticker": "AEE",
-       "ratings": [
-        {
-         "firm": "Mizuho",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-09",
-         "target": 123.0
-        },
-        {
-         "firm": "TD Cowen",
-         "grade": "Hold",
-         "rating": "hold",
-         "action": "init",
-         "date": "2026-10-22",
-         "target": 114.0
-        },
-        {
-         "firm": "Morgan Stanley",
-         "grade": "Equal-Weight",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-21",
-         "target": 109.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Constellation Energy Profit Rises 43% Despite Stock Price Decline",
-      "company": "Constellation Energy Corporation",
-      "ticker": "CEG",
-      "country": "United States",
-      "profile": "Constellation Energy is the largest producer of carbon-free energy in the United States and a leading supplier of energy products and services.",
-      "why_it_matters": "This divergence indicates that even strong earnings may not support utility stocks if valuations have already priced in aggressive growth scenarios related to data centers.",
-      "what_happened": {
-       "strategy": "Leveraging its nuclear fleet to capitalize on the high power demand from data centers and artificial intelligence infrastructure.",
-       "event": "The company reported a 43% increase in profit, yet the stock price continued to slide during the same period.",
-       "why": "The decline suggests that the AI power trade may have been overextended, with investors taking profits despite strong fundamental earnings growth."
-      },
-      "jargon": [
-       {
-        "term": "AI power trade",
-        "plain": "An investment strategy betting on companies that provide the massive amounts of electricity needed to run artificial intelligence data centers."
-       }
-      ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-stock-fell-while-124043533.html",
-      "source": "Trefis",
-      "image": "https://media.zenfs.com/en/trefis_142/c03395d6fa955e81551979ba5584de65.jpg",
-      "published": "2026-12-29",
-      "related": [
-       "CEG",
-       "DUK",
-       "EXC"
-      ],
-      "link_verified": true,
-      "symbol": "CEG",
-      "growth": {
-       "w1": -0.35,
-       "y1": -22.19,
-       "y5": null,
-       "as_of": "2026-12-29"
-      },
-      "facts": {
-       "name": "Constellation Energy Corporation",
-       "currency": "USD",
-       "price": 278.82,
-       "market_cap": 98035490816,
-       "country": "United States",
-       "industry": "Utilities - Independent Power Producers",
-       "website": "https://www.constellationenergy.com",
-       "logo": "https://www.google.com/s2/favicons?domain=constellationenergy.com&sz=128",
+       "website": "https://my.xcelenergy.com",
+       "logo": "https://www.google.com/s2/favicons?domain=my.xcelenergy.com&sz=128",
        "exchange": "NasdaqGS",
        "partial": false,
        "consensus": {
-        "rating": "Buy",
-        "mean": 1.77,
-        "analysts": 24,
-        "target_mean": 334.45,
-        "upside": 20.0,
+        "rating": null,
+        "mean": null,
+        "analysts": 20,
+        "target_mean": 90.9,
+        "upside": 15.3,
         "breakdown": {
          "buy": 19,
-         "hold": 7,
+         "hold": 2,
          "sell": 0
         }
        },
-       "ratings_ticker": "CEG",
+       "ratings_ticker": "XEL",
        "ratings": [
         {
-         "firm": "Morgan Stanley",
+         "firm": "Keybanc",
          "grade": "Overweight",
          "rating": "buy",
          "action": "main",
-         "date": "2026-10-30",
-         "target": 391.0
+         "date": "2026-12-09",
+         "target": 88.0
         },
-        {
-         "firm": "CIBC",
-         "grade": "Outperformer",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-28",
-         "target": 343.0
-        },
-        {
-         "firm": "Wells Fargo",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-28",
-         "target": 352.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Dominion Energy Revenue Surges 22% in Strategic Growth Pivot",
-      "company": "Dominion Energy, Inc.",
-      "ticker": "D",
-      "country": "United States",
-      "profile": "Dominion Energy is a major U.S. power and energy company headquartered in Richmond, Virginia, serving millions of customers across several states.",
-      "why_it_matters": "Investors must determine if this revenue surge is a sustainable trend or a temporary spike as the company rebrands itself as a growth-focused utility.",
-      "what_happened": {
-       "strategy": "Transitioning from a traditional steady-payout utility into a more aggressive growth-oriented energy provider.",
-       "event": "Revenue grew approximately 22% over the twelve months ending September 2026, a significant acceleration from historical norms.",
-       "why": "The growth is driven by a strategic shift and increased demand, though the company has only maintained this pace for one year."
-      },
-      "jargon": [
-       {
-        "term": "Revenue",
-        "plain": "The total amount of money a company receives from its business activities before any expenses are subtracted."
-       }
-      ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dominion-energy-stock-now-growth-154916842.html",
-      "source": "Trefis",
-      "image": "https://media.zenfs.com/en/trefis_142/fe267c56bd9c97f2d1612d43624d6e62.jpg",
-      "published": "2026-12-29",
-      "related": [
-       "D",
-       "DUK",
-       "NEE"
-      ],
-      "link_verified": true,
-      "symbol": "D",
-      "growth": {
-       "w1": 1.34,
-       "y1": 13.2,
-       "y5": -14.47,
-       "as_of": "2026-12-29"
-      },
-      "facts": {
-       "name": "Dominion Energy, Inc.",
-       "currency": "USD",
-       "price": 67.07,
-       "market_cap": 58992496640,
-       "country": "United States",
-       "industry": "Utilities - Regulated Electric",
-       "website": "https://www.dominionenergy.com",
-       "logo": "https://www.google.com/s2/favicons?domain=dominionenergy.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 2.5,
-        "analysts": 12,
-        "target_mean": 70.92,
-        "upside": 5.7,
-        "breakdown": {
-         "buy": 5,
-         "hold": 11,
-         "sell": 0
-        }
-       },
-       "ratings_ticker": "D",
-       "ratings": [
         {
          "firm": "Evercore ISI Group",
-         "grade": "In-Line",
-         "rating": "hold",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-16",
+         "target": 101.0
+        },
+        {
+         "firm": "Barclays",
+         "grade": "Overweight",
+         "rating": "buy",
          "action": "main",
          "date": "2026-11-02",
-         "target": 68.0
-        },
-        {
-         "firm": "Mizuho",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-20",
-         "target": 67.0
-        },
-        {
-         "firm": "Barclays",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-19",
-         "target": 65.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Duke Energy Florida to Implement Lower Customer Rates in 2027",
-      "company": "Duke Energy Corporation",
-      "ticker": "DUK",
-      "country": "United States",
-      "profile": "Duke Energy is one of the largest energy holding companies in the U.S., serving millions of customers across the Southeast and Midwest.",
-      "why_it_matters": "Rate changes are primary drivers of utility revenue; a reduction in Florida, a high-growth region, directly impacts the company's top-line outlook for 2027.",
-      "what_happened": {
-       "strategy": "Managing regulated utility rates to balance infrastructure investment with customer affordability in key growth markets.",
-       "event": "Duke Energy Florida announced it will implement lower rates for its customers starting in 2027.",
-       "why": "The rate reduction follows regulatory adjustments or cost-saving measures that allow the utility to pass savings back to the consumer base."
-      },
-      "jargon": [
-       {
-        "term": "regulated utility",
-        "plain": "A company that has a monopoly in a region but must have its prices and operations approved by a government body."
-       }
-      ],
-      "url": "https://finance.yahoo.com/energy/articles/brings-lower-rates-duke-energy-150200602.html",
-      "source": "PR Newswire",
-      "image": "https://media.zenfs.com/en/prnewswire.com/dba3f595477d183fc5958a612e7df0e3.jpg",
-      "published": "2026-12-29",
-      "related": [
-       "DUK"
-      ],
-      "link_verified": true,
-      "symbol": "DUK",
-      "growth": {
-       "w1": 1.6,
-       "y1": 9.69,
-       "y5": 23.05,
-       "as_of": "2026-12-29"
-      },
-      "facts": {
-       "name": "Duke Energy Corporation",
-       "currency": "USD",
-       "price": 128.91,
-       "market_cap": 100512194560,
-       "country": "United States",
-       "industry": "Utilities - Regulated Electric",
-       "website": "https://www.duke-energy.com",
-       "logo": "https://www.google.com/s2/favicons?domain=duke-energy.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 2.17,
-        "analysts": 19,
-        "target_mean": 135.5,
-        "upside": 5.1,
-        "breakdown": {
-         "buy": 10,
-         "hold": 13,
-         "sell": 0
-        }
-       },
-       "ratings_ticker": "DUK",
-       "ratings": [
-        {
-         "firm": "HSBC",
-         "grade": "Hold",
-         "rating": "hold",
-         "action": "init",
-         "date": "2026-10-22",
-         "target": 123.0
-        },
-        {
-         "firm": "Morgan Stanley",
-         "grade": "Equal-Weight",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-21",
-         "target": 128.0
-        },
-        {
-         "firm": "JP Morgan",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-13",
-         "target": 130.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Con Edison Faces Regulatory Setback Despite Record Stock Performance",
-      "company": "Consolidated Edison, Inc.",
-      "ticker": "ED",
-      "country": "United States",
-      "profile": "Consolidated Edison, known as ConEd, is one of the nation's largest investor-owned energy companies, primarily serving New York City and Westchester.",
-      "why_it_matters": "The refusal serves as a reminder of the regulatory risks inherent in the sector, especially when stock prices assume optimistic outcomes from government agencies.",
-      "what_happened": {
-       "strategy": "Maintaining a defensive profile with reliable dividends while navigating the complex regulatory environment of New York.",
-       "event": "Regulators recently refused a specific request from the company, even as the stock reached its best performance levels since 2014.",
-       "why": "Regulatory friction often arises when utilities seek higher returns or cost recoveries that commissions deem burdensome for ratepayers."
-      },
-      "jargon": [
-       {
-        "term": "Regulators",
-        "plain": "Government officials or agencies that create and enforce rules for how businesses in a specific industry must operate."
-       },
-       {
-        "term": "ratepayers",
-        "plain": "Customers who pay for services provided by a utility company, such as electricity or gas."
-       }
-      ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/con-edison-stock-having-best-190236231.html",
-      "source": "24/7 Wall St.",
-      "image": "https://media.zenfs.com/en/24_7_wall_st__718/7fe42fc4a50af2f5c9c21898955d1436.jpg",
-      "published": "2026-12-28",
-      "related": [
-       "CEG",
-       "ED",
-       "NRG"
-      ],
-      "link_verified": true,
-      "symbol": "ED",
-      "growth": {
-       "w1": 1.79,
-       "y1": 18.42,
-       "y5": 38.52,
-       "as_of": "2026-12-29"
-      },
-      "facts": {
-       "name": "Consolidated Edison, Inc.",
-       "currency": "USD",
-       "price": 117.88,
-       "market_cap": 43755167744,
-       "country": "United States",
-       "industry": "Utilities - Regulated Electric",
-       "website": "https://www.conedison.com",
-       "logo": "https://www.google.com/s2/favicons?domain=conedison.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Hold",
-        "mean": 3.21,
-        "analysts": 17,
-        "target_mean": 114.32,
-        "upside": -3.0,
-        "breakdown": {
-         "buy": 3,
-         "hold": 9,
-         "sell": 7
-        }
-       },
-       "ratings_ticker": "ED",
-       "ratings": [
-        {
-         "firm": "Barclays",
-         "grade": "Underweight",
-         "rating": "sell",
-         "action": "main",
-         "date": "2026-11-06",
-         "target": 108.0
-        },
-        {
-         "firm": "Wells Fargo",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-06",
-         "target": 134.0
-        },
-        {
-         "firm": "HSBC",
-         "grade": "Hold",
-         "rating": "hold",
-         "action": "init",
-         "date": "2026-10-22",
-         "target": 104.0
+         "target": 94.0
         }
        ]
       }
      }
-    ],
-    "stale": true
+    ]
    },
    "XLRE": {
     "name": "Real Estate",
-    "updated_at": "2026-12-30T05:18:50Z",
+    "updated_at": "2026-12-31T12:12:33Z",
     "items": [
-     {
-      "headline": "Crown Castle Pursues $3.5 Billion Claim Against Dish Wireless",
-      "company": "Crown Castle Inc.",
-      "ticker": "CCI",
-      "country": "United States",
-      "profile": "Crown Castle Inc. is a major US real estate investment trust that owns and operates cell towers and communication infrastructure across the United States.",
-      "why_it_matters": "This massive dispute highlights the counterparty credit risks facing tower REITs when telecom tenants face financial pressure or restructuring, impacting future cash flow stability.",
-      "what_happened": {
-       "strategy": "Crown Castle sought to recover substantial lease and infrastructure fees owed by its tenant, Dish Wireless, through legal and commercial claims.",
-       "event": "Crown Castle is pressing a claim above $3.5 billion against Dish Wireless, lagging peers American Tower and SBA Communications who settled for $525 million and $88 million.",
-       "why": "Tenant defaults and restructuring led infrastructure providers to pursue outstanding debts and enforce lease obligations through legal action."
-      },
-      "jargon": [
-       {
-        "term": "real estate investment trust",
-        "plain": "A company that owns and usually operates income-producing real estate, allowing everyday investors to buy shares in property portfolios."
-       },
-       {
-        "term": "lease",
-        "plain": "A legal contract where a property owner allows a tenant to use space in exchange for regular payments."
-       }
-      ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/american-tower-took-525-million-072931161.html",
-      "source": "TIKR",
-      "image": "https://media.zenfs.com/en/tikr_258/b763621faedd763a41c4c9086f8bd03a",
-      "published": "2026-12-26",
-      "related": [
-       "CCI",
-       "AMT",
-       "SPCX",
-       "SBAC",
-       "ECHO"
-      ],
-      "link_verified": true,
-      "symbol": "CCI",
-      "growth": {
-       "w1": 0.68,
-       "y1": 2.62,
-       "y5": -56.11,
-       "as_of": "2026-12-29"
-      },
-      "facts": {
-       "name": "Crown Castle Inc.",
-       "currency": "USD",
-       "price": 90.98,
-       "market_cap": 38710280192,
-       "country": "United States",
-       "industry": "REIT - Specialty",
-       "website": "https://www.crowncastle.com",
-       "logo": "https://www.google.com/s2/favicons?domain=crowncastle.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 2.17,
-        "analysts": 22,
-        "target_mean": 94.84,
-        "upside": 4.2,
-        "breakdown": {
-         "buy": 12,
-         "hold": 10,
-         "sell": 1
-        }
-       },
-       "ratings_ticker": "CCI",
-       "ratings": [
-        {
-         "firm": "BMO Capital",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-22",
-         "target": 91.0
-        },
-        {
-         "firm": "TD Cowen",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-22",
-         "target": 98.0
-        },
-        {
-         "firm": "Barclays",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-09-30",
-         "target": 86.0
-        }
-       ]
-      }
-     },
      {
       "headline": "CBRE Investment Management Co-CEO Adam Gallistel Departs",
       "company": "CBRE Group, Inc.",
       "ticker": "CBRE",
       "country": "United States",
-      "profile": "CBRE Group is the world's largest commercial real estate services and investment firm, operating globally from its headquarters in the United States.",
-      "why_it_matters": "Leadership turnover at top institutional real estate investment managers can introduce strategic uncertainty and affect capital deployment decisions.",
+      "profile": "CBRE Group is the world's largest commercial real estate services and investment firm, headquartered in the United States.",
+      "why_it_matters": "Executive departures at the top of major investment management arms can signal shifts in strategic direction or leadership continuity, drawing close attention from institutional investors monitoring capital allocation and portfolio performance in commercial real estate.",
       "what_happened": {
-       "strategy": "CBRE Investment Management aimed to leverage top-tier executive talent recruited from sovereign wealth funds to drive its global investment strategies.",
+       "strategy": "The firm aimed to leverage executive talent from sovereign wealth funds to drive global real estate investment and management growth.",
        "event": "Adam Gallistel, co-CEO and chief investment officer at CBRE Investment Management, is leaving the firm at the end of the year after less than two years.",
-       "why": "Unspecified executive departures often follow strategic realignments or personal career transitions in major asset management firms."
+       "why": "Gallistel chose to exit the role less than two years after joining the firm from GIC."
       },
       "jargon": [
        {
         "term": "chief investment officer",
-        "plain": "The top executive responsible for managing a company's investments and investment strategy."
+        "plain": "The top executive in charge of a company's investment strategy, asset allocation, and portfolio management."
        },
        {
-        "term": "asset management",
-        "plain": "Professional management of investments and property on behalf of clients to grow their wealth."
+        "term": "institutional investors",
+        "plain": "Large organizations like pension funds and insurance companies that pool money to invest in securities and property."
        }
       ],
       "url": "https://finance.yahoo.com/real-estate/articles/cbre-im-co-ceo-gallistel-190000704.html",
@@ -4170,16 +3722,16 @@
       "link_verified": true,
       "symbol": "CBRE",
       "growth": {
-       "w1": 2.29,
-       "y1": -14.99,
-       "y5": 28.53,
-       "as_of": "2026-12-29"
+       "w1": -0.33,
+       "y1": -15.93,
+       "y5": 26.53,
+       "as_of": "2026-12-30"
       },
       "facts": {
        "name": "CBRE Group, Inc.",
        "currency": "USD",
-       "price": 139.56,
-       "market_cap": 40220667904,
+       "price": 137.3,
+       "market_cap": 39569346560,
        "country": "United States",
        "industry": "Real Estate Services",
        "website": "https://www.cbre.com",
@@ -4191,7 +3743,7 @@
         "mean": null,
         "analysts": 12,
         "target_mean": 170.75,
-        "upside": 22.3,
+        "upside": 24.4,
         "breakdown": {
          "buy": 12,
          "hold": 1,
@@ -4200,6 +3752,14 @@
        },
        "ratings_ticker": "CBRE",
        "ratings": [
+        {
+         "firm": "Barclays",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-16",
+         "target": 161.0
+        },
         {
          "firm": "Evercore ISI Group",
          "grade": "Outperform",
@@ -4215,38 +3775,121 @@
          "action": "main",
          "date": "2026-10-09",
          "target": 164.0
-        },
-        {
-         "firm": "Barclays",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-08-17",
-         "target": 183.0
         }
        ]
       }
      },
      {
-      "headline": "Sterling Bay Acquires Southgate Market in Chicago from BlackRock for $63M",
-      "company": "BlackRock, Inc.",
-      "ticker": "BLK",
+      "headline": "AI Data Center REITs Face Headwinds from Interest Rate Pressures",
+      "company": "Equinix, Inc.",
+      "ticker": "EQIX",
       "country": "United States",
-      "profile": "BlackRock is the world's largest asset management corporation, investing across global equity, fixed income, real estate, and alternative markets.",
-      "why_it_matters": "Commercial real estate pricing benchmarks set by transactions like this provide crucial valuation signals for urban retail properties amid changing interest rate expectations.",
+      "profile": "Equinix is a major global digital infrastructure and data center real estate investment trust headquartered in the United States.",
+      "why_it_matters": "Rising interest rates directly increase debt-servicing costs for capital-intensive real estate sectors like data centers, pressuring equity valuations and dividend return expectations for investors.",
       "what_happened": {
-       "strategy": "BlackRock sought to divest mature retail real estate assets as part of its year-end portfolio rebalancing and asset disposition initiatives.",
-       "event": "BlackRock sold The Southgate Center shopping hub at 1101 South Canal in Chicago to Sterling Bay for $63 million in a year-end transaction.",
-       "why": "Attractive year-end transaction windows and liquidity needs prompted institutional owners to sell mature urban retail properties."
+       "strategy": "Equinix expanded heavily into digital infrastructure to capture surging artificial intelligence demand funded by digital capital spending.",
+       "event": "Equinix and other AI data center operators faced heightened market pressure as shifting Federal Reserve rate paths raised borrowing costs.",
+       "why": "A tougher rate path signaled by policymakers increased financing costs for capital-intensive data center investments."
       },
       "jargon": [
        {
-        "term": "asset management corporation",
-        "plain": "A large firm that manages money and investments for institutions and individuals."
+        "term": "real estate investment trust",
+        "plain": "A company that owns and operates income-producing real estate and lets investors buy shares in those properties."
        },
        {
-        "term": "portfolio rebalancing",
-        "plain": "Adjusting the mix of investments held in a portfolio to maintain a desired level of risk or strategy."
+        "term": "digital infrastructure",
+        "plain": "The physical hardware, data centers, and networks that support internet and computing services."
+       }
+      ],
+      "url": "https://finance.yahoo.com/markets/stocks/articles/equinix-stock-other-ai-data-050931163.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/58f27e3ba265a1d2cf01dc883f85b2c7.jpg",
+      "published": "2026-12-28",
+      "related": [
+       "DLR",
+       "EQIX",
+       "ANET"
+      ],
+      "link_verified": true,
+      "symbol": "EQIX",
+      "growth": {
+       "w1": 0.27,
+       "y1": 38.34,
+       "y5": 25.94,
+       "as_of": "2026-12-30"
+      },
+      "facts": {
+       "name": "Equinix, Inc.",
+       "currency": "USD",
+       "price": 1064.84,
+       "market_cap": 105406717952,
+       "country": "United States",
+       "industry": "REIT - Specialty",
+       "website": "https://www.equinix.com",
+       "logo": "https://www.google.com/s2/favicons?domain=equinix.com&sz=128",
+       "exchange": "NasdaqGS",
+       "partial": false,
+       "consensus": {
+        "rating": null,
+        "mean": null,
+        "analysts": 32,
+        "target_mean": 1230.44,
+        "upside": 15.6,
+        "breakdown": {
+         "buy": 29,
+         "hold": 4,
+         "sell": 0
+        }
+       },
+       "ratings_ticker": "EQIX",
+       "ratings": [
+        {
+         "firm": "TD Cowen",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-12-08",
+         "target": 1117.0
+        },
+        {
+         "firm": "JP Morgan",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-29",
+         "target": 1350.0
+        },
+        {
+         "firm": "Citigroup",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-10-29",
+         "target": 1320.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Sterling Bay Acquires Chicago's Southgate Market from BlackRock for $63M",
+      "company": "BlackRock, Inc.",
+      "ticker": "BLK",
+      "country": "United States",
+      "profile": "BlackRock is the world's largest asset management corporation, investing across global asset classes, headquartered in the United States.",
+      "why_it_matters": "Large retail property transactions provide critical market pricing benchmarks for commercial real estate valuations and liquidity at year-end.",
+      "what_happened": {
+       "strategy": "BlackRock sought to monetize and conclude investments in long-held commercial properties as year-end transactions wrapped up.",
+       "event": "BlackRock sold The Southgate Center shopping hub in Chicago's South Loop to Sterling Bay for $63 million.",
+       "why": "The retail center traded hands as part of year-end deal-making after being held since its development 20 years ago."
+      },
+      "jargon": [
+       {
+        "term": "asset management",
+        "plain": "Professionally managing investments and property portfolios on behalf of institutional and individual clients."
+       },
+       {
+        "term": "commercial real estate",
+        "plain": "Property used strictly for business or income-producing purposes, such as retail centers, offices, and warehouses."
        }
       ],
       "url": "https://finance.yahoo.com/real-estate/articles/sterling-bay-buys-southgate-market-194500159.html",
@@ -4260,16 +3903,16 @@
       "link_verified": true,
       "symbol": "BLK",
       "growth": {
-       "w1": 1.82,
-       "y1": 4.64,
-       "y5": 25.2,
-       "as_of": "2026-12-29"
+       "w1": -0.69,
+       "y1": 3.57,
+       "y5": 22.78,
+       "as_of": "2026-12-30"
       },
       "facts": {
        "name": "BlackRock, Inc.",
        "currency": "USD",
-       "price": 1138.94,
-       "market_cap": 175879012352,
+       "price": 1121.94,
+       "market_cap": 173253804032,
        "country": "United States",
        "industry": "Asset Management",
        "website": "https://www.blackrock.com",
@@ -4281,7 +3924,7 @@
         "mean": 1.37,
         "analysts": 18,
         "target_mean": 1372.78,
-        "upside": 20.5,
+        "upside": 22.4,
         "breakdown": {
          "buy": 18,
          "hold": 1,
@@ -4290,6 +3933,14 @@
        },
        "ratings_ticker": "BLK",
        "ratings": [
+        {
+         "firm": "Mizuho",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "init",
+         "date": "2026-11-17",
+         "target": 1450.0
+        },
         {
          "firm": "Evercore ISI Group",
          "grade": "Outperform",
@@ -4305,20 +3956,11 @@
          "action": "up",
          "date": "2026-10-20",
          "target": 1405.0
-        },
-        {
-         "firm": "BMO Capital",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-19",
-         "target": 1350.0
         }
        ]
       }
      }
-    ],
-    "stale": true
+    ]
    }
   }
  },
@@ -4372,5 +4014,6 @@
    "gemini-3.8-flash-tts",
    "gemini-3.8-flash-lite-tts"
   ]
- }
+ },
+ "catchup_at": "2026-12-31T12:09:38Z"
 }

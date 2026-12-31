@@ -97,17 +97,17 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "US stocks remained little changed following a US strike on Cuba, while oil prices and Fed minutes capped Wall Street pre-bell trading.",
+    "line": "Fresh Middle East strikes and rising energy prices pressured Wall Street pre-bell as European markets reacted to ongoing supply concerns.",
     "links": [
+     {
+      "title": "Europe gas jumps on fresh Iran strike reports, capping 130% annual surge",
+      "url": "https://finance.yahoo.com/energy/articles/europe-gas-jumps-fresh-iran-102447431.html",
+      "publisher": "Investing.com"
+     },
      {
       "title": "Oil Prices, Fed Minutes Cap Wall Street Pre-Bell; Asia, Europe Up",
       "url": "https://finance.yahoo.com/economy/policy/articles/oil-prices-fed-minutes-cap-111510919.html",
       "publisher": "MT Newswires"
-     },
-     {
-      "title": "Stocks little changed in US, Europe a day after Cuba strike",
-      "url": "https://finance.yahoo.com/markets/articles/asia-shares-gain-hopes-cuba-004821572.html",
-      "publisher": "Reuters"
      }
     ]
    }
@@ -173,12 +173,17 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "China remains reliant on foreign chipmaking equipment as looming US curbs threaten to further restrict semiconductor access.",
+    "line": "US export controls and advanced microchip curbs pose fresh threats to China's tech industry and companies like Micron and ASML.",
     "links": [
      {
-      "title": "Exclusive-China reliant on foreign chipmaking gear as US curbs loom, records show",
-      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-china-reliant-foreign-chipmaking-021446059.html",
-      "publisher": "Reuters"
+      "title": "Market Chatter: China's Chip Industry Faces Equipment and Servicing Risks From US Curbs",
+      "url": "https://finance.yahoo.com/technology/articles/market-chatter-china-apos-chip-094543590.html",
+      "publisher": "MT Newswires"
+     },
+     {
+      "title": "ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asml-dips-us-advances-export-094117666.html",
+      "publisher": "Stocktwits"
      }
     ]
    }
@@ -243,17 +248,17 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Mexico pushed to revive oil shipments to Cuba despite threats from Donald Trump following US strikes.",
+    "line": "Geopolitical tensions surrounding Cuba and US strikes hit trade routes, putting Mexico REITs and regional logistics in focus.",
     "links": [
      {
-      "title": "Mexico Pushes to Revive Cuba Oil Shipments Despite Trump Threat",
-      "url": "https://finance.yahoo.com/energy/articles/mexico-pushes-revive-cuba-oil-192222307.html",
-      "publisher": "Bloomberg"
+      "title": "Embraer Stock And Mexico REITs In Focus As Cuba Tensions Hit Trade Routes",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/embraer-stock-mexico-reits-focus-042159191.html",
+      "publisher": "Simply Wall St."
      },
      {
-      "title": "Canada Issues Joint Statement With Brazil, Mexico Calling for Restraint, Respect for Cuba's Sovereignty After US Strikes",
-      "url": "https://finance.yahoo.com/economy/policy/articles/canada-issues-joint-statement-brazil-111928473.html",
-      "publisher": "MT Newswires"
+      "title": "Wisconsin 3PL’s Mexico revenue surges 837% on manufacturing boom",
+      "url": "https://finance.yahoo.com/economy/articles/wisconsin-3pl-mexico-revenue-surges-190051680.html",
+      "publisher": "FreightWaves"
      }
     ]
    }
@@ -319,7 +324,7 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "The US dollar strengthened against the Canadian loonie on expectations of interest rate hikes.",
+    "line": "The US dollar nudged higher against the Canadian loonie amid growing interest rate hike expectations.",
     "links": [
      {
       "title": "US Dollar Nudges Higher Against Canada's Loonie on Rate Hike Expectations",
@@ -390,7 +395,7 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "The US dollar hovered near a 22-month high ahead of the release of Federal Reserve minutes.",
+    "line": "A stronger US dollar hovered near a 22-month high ahead of the Federal Reserve minutes.",
     "links": [
      {
       "title": "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms",
@@ -461,8 +466,13 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Proposed legislation halting advanced microchip exports to China threatens US chipmaker Nvidia, prompting warnings to model China revenue at zero.",
+    "line": "Taiwan Semiconductor announced an $80 billion capex, while new US China bills and export curbs heavily impacted major tech and chip stocks like Nvidia and TSMC.",
     "links": [
+     {
+      "title": "What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Capex And Higher Chip Prices?",
+      "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-signaling-200730492.html",
+      "publisher": "Simply Wall St."
+     },
      {
       "title": "The China Bill “Stops Almost Any Export of Any Advanced Microchip.” Nvidia Holders Should Model China at Zero",
       "url": "https://finance.yahoo.com/technology/ai/articles/china-bill-stops-almost-export-182435075.html",
@@ -596,19 +606,8 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "India joined Donald Trump's Venezuelan oil initiative, while Indian refiners returned to the US dollar market.",
-    "links": [
-     {
-      "title": "India's rupee loses its oil shield as top refiners return to the dollar market",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/indias-rupee-loses-oil-shield-015127219.html",
-      "publisher": "IntelliNews"
-     },
-     {
-      "title": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
-      "url": "https://finance.yahoo.com/energy/articles/why-india-just-joined-trump-230000641.html",
-      "publisher": "Oilprice.com"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -671,12 +670,12 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Saudi Prince Alwaleed sold Citigroup shares as part of a $2 billion global stock divestment, while Citigroup secured a Saudi banking license.",
+    "line": "Saudi Prince Alwaleed sold $2 billion in global stocks, including Citigroup shares, while Lucid faced escalating financial losses.",
     "links": [
      {
-      "title": "The Saudi Prince Who Got Rich on Citi Is Selling Citi Stock",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/saudi-prince-got-rich-citi-154241826.html",
-      "publisher": "24/7 Wall St."
+      "title": "Saudi Arabia's Patience With Lucid May Be Wearing Thin as EV Maker Battles $1.1 Billion Loss",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/saudi-arabias-patience-lucid-may-105932402.html",
+      "publisher": "GuruFocus.com"
      },
      {
       "title": "Saudi Prince Alwaleed Sells $2 Billion in Global Stocks",
@@ -747,14 +746,8 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "US stocks and Bitcoin reacted to Donald Trump's signals regarding potential peace in Ukraine.",
-    "links": [
-     {
-      "title": "How Stocks and Bitcoin Reacted to Trump’s Ukraine Peace Signal",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-bitcoin-reacted-trump-ukraine-170108269.html",
-      "publisher": "BeInCrypto"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   }
  ],
@@ -778,17 +771,17 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "The 10-year Treasury yield surpassed 5%, reaching a rare milestone as Morgan Stanley warned stock investors amid expectations of additional Federal Reserve rate hikes.",
+   "line": "New US import tariffs on refined copper and geopolitical tensions pushed oil and copper prices higher, putting pressure on Wall Street pre-bell.",
    "links": [
     {
-     "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/10-treasury-yield-above-5-181739881.html",
-     "publisher": "24/7 Wall St."
+     "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
+     "url": "https://finance.yahoo.com/markets/articles/stocks-dip-dollar-stands-tall-031513327.html",
+     "publisher": "Reuters"
     },
     {
-     "title": "10-year Treasury yield hits rare year-end milestone",
-     "url": "https://finance.yahoo.com/markets/currencies/articles/10-treasury-yield-hits-rare-170000059.html",
-     "publisher": "TheStreet"
+     "title": "Reaction to US imposing import tariffs on refined copper",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/reaction-us-imposing-import-tariffs-060401802.html",
+     "publisher": "Reuters"
     }
    ]
   }
@@ -805,13 +798,15 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-29T05:16:53Z",
- "week_updated_at": "2026-12-31T05:19:14Z",
- "generated_at": "2026-12-31T05:19:14Z",
+ "week_updated_at": "2026-12-31T12:18:40Z",
+ "generated_at": "2026-12-31T12:18:40Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.8-flash": 1
+   "gemini-3.5-flash-lite": 1
   },
-  "errors": {}
+  "errors": {
+   "gemini-3.8-flash": "no answer within 150s"
+  }
  },
  "raw": {
   "trade": {
