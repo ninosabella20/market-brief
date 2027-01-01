@@ -3,6 +3,7 @@
  "debug": {
   "census": {
    "key": "set",
+   "2026-12": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
    "2026-11": "exports 204 '' | imports 204 ''",
    "2026-10": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"2074689660709\",\"2026-10\"], [\"0003\",\"EUROPEAN UNION\",\"387961066801\",\"2026-10\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"47482156'",
    "rows": "249 export rows / 249 names"
@@ -97,19 +98,8 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Fresh Middle East strikes and rising energy prices pressured Wall Street pre-bell as European markets reacted to ongoing supply concerns.",
-    "links": [
-     {
-      "title": "Europe gas jumps on fresh Iran strike reports, capping 130% annual surge",
-      "url": "https://finance.yahoo.com/energy/articles/europe-gas-jumps-fresh-iran-102447431.html",
-      "publisher": "Investing.com"
-     },
-     {
-      "title": "Oil Prices, Fed Minutes Cap Wall Street Pre-Bell; Asia, Europe Up",
-      "url": "https://finance.yahoo.com/economy/policy/articles/oil-prices-fed-minutes-cap-111510919.html",
-      "publisher": "MT Newswires"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -173,17 +163,17 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "US export controls and advanced microchip curbs pose fresh threats to China's tech industry and companies like Micron and ASML.",
+    "line": "US equity markets dropped amid trade tensions as Trump signed a 15-year ban on Chinese vehicles and Beijing placed General Motors on notice.",
     "links": [
      {
-      "title": "Market Chatter: China's Chip Industry Faces Equipment and Servicing Risks From US Curbs",
-      "url": "https://finance.yahoo.com/technology/articles/market-chatter-china-apos-chip-094543590.html",
-      "publisher": "MT Newswires"
+      "title": "Trump signs 15-year US ban on Chinese cars as Beijing puts GM on notice",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-15-us-ban-035124996.html",
+      "publisher": "IntelliNews"
      },
      {
-      "title": "ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/asml-dips-us-advances-export-094117666.html",
-      "publisher": "Stocktwits"
+      "title": "US Equity Markets End Lower Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-211152322.html",
+      "publisher": "MT Newswires"
      }
     ]
    }
@@ -248,19 +238,8 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Geopolitical tensions surrounding Cuba and US strikes hit trade routes, putting Mexico REITs and regional logistics in focus.",
-    "links": [
-     {
-      "title": "Embraer Stock And Mexico REITs In Focus As Cuba Tensions Hit Trade Routes",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/embraer-stock-mexico-reits-focus-042159191.html",
-      "publisher": "Simply Wall St."
-     },
-     {
-      "title": "Wisconsin 3PL’s Mexico revenue surges 837% on manufacturing boom",
-      "url": "https://finance.yahoo.com/economy/articles/wisconsin-3pl-mexico-revenue-surges-190051680.html",
-      "publisher": "FreightWaves"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -324,12 +303,17 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "The US dollar nudged higher against the Canadian loonie amid growing interest rate hike expectations.",
+    "line": "Trump imposed 35% tariffs on Canadian auto imports, drawing criticism from industry and Democrats as Americans brace for higher vehicle costs.",
     "links": [
      {
-      "title": "US Dollar Nudges Higher Against Canada's Loonie on Rate Hike Expectations",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-nudges-higher-against-182446896.html",
-      "publisher": "MT Newswires"
+      "title": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike",
+      "url": "https://finance.yahoo.com/economy/policy/articles/wrong-direction-industry-democrats-slam-020926019.html",
+      "publisher": "Detroit Free Press"
+     },
+     {
+      "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-hits-canada-35-auto-220843635.html",
+      "publisher": "CNN Business"
      }
     ]
    }
@@ -395,14 +379,8 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "A stronger US dollar hovered near a 22-month high ahead of the Federal Reserve minutes.",
-    "links": [
-     {
-      "title": "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-near-22-month-high-053729001.html",
-      "publisher": "Reuters"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -466,19 +444,8 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Taiwan Semiconductor announced an $80 billion capex, while new US China bills and export curbs heavily impacted major tech and chip stocks like Nvidia and TSMC.",
-    "links": [
-     {
-      "title": "What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Capex And Higher Chip Prices?",
-      "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-signaling-200730492.html",
-      "publisher": "Simply Wall St."
-     },
-     {
-      "title": "The China Bill “Stops Almost Any Export of Any Advanced Microchip.” Nvidia Holders Should Model China at Zero",
-      "url": "https://finance.yahoo.com/technology/ai/articles/china-bill-stops-almost-export-182435075.html",
-      "publisher": "TIKR"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -670,19 +637,8 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Saudi Prince Alwaleed sold $2 billion in global stocks, including Citigroup shares, while Lucid faced escalating financial losses.",
-    "links": [
-     {
-      "title": "Saudi Arabia's Patience With Lucid May Be Wearing Thin as EV Maker Battles $1.1 Billion Loss",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/saudi-arabias-patience-lucid-may-105932402.html",
-      "publisher": "GuruFocus.com"
-     },
-     {
-      "title": "Saudi Prince Alwaleed Sells $2 Billion in Global Stocks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/saudi-prince-alwaleed-sells-2-184414789.html",
-      "publisher": "GuruFocus.com"
-     }
-    ]
+    "line": "Quiet week for US-relevant news.",
+    "links": []
    }
   },
   {
@@ -771,17 +727,17 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "New US import tariffs on refined copper and geopolitical tensions pushed oil and copper prices higher, putting pressure on Wall Street pre-bell.",
+   "line": "Trump raised tariffs on Canadian autos and parts to 35% and imposed new copper tariffs, driving copper toward its best day in history.",
    "links": [
     {
-     "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
-     "url": "https://finance.yahoo.com/markets/articles/stocks-dip-dollar-stands-tall-031513327.html",
-     "publisher": "Reuters"
+     "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
+     "url": "https://finance.yahoo.com/economy/policy/articles/us-says-tariffs-canadian-vehicles-222222006.html",
+     "publisher": "AFP"
     },
     {
-     "title": "Reaction to US imposing import tariffs on refined copper",
-     "url": "https://finance.yahoo.com/markets/commodities/articles/reaction-us-imposing-import-tariffs-060401802.html",
-     "publisher": "Reuters"
+     "title": "Copper Price Alert: Copper Is on Track for Its Best Day in History as Trump Levies New Tariffs",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/copper-price-alert-copper-track-194719732.html",
+     "publisher": "Barchart"
     }
    ]
   }
@@ -798,15 +754,13 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-29T05:16:53Z",
- "week_updated_at": "2026-12-31T12:18:40Z",
- "generated_at": "2026-12-31T12:18:40Z",
+ "week_updated_at": "2027-01-01T05:11:37Z",
+ "generated_at": "2027-01-01T05:11:37Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.5-flash-lite": 1
+   "gemini-3.8-flash": 1
   },
-  "errors": {
-   "gemini-3.8-flash": "no answer within 150s"
-  }
+  "errors": {}
  },
  "raw": {
   "trade": {
