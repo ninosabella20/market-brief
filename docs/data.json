@@ -1,8 +1,6 @@
 {
  "generated_at": "2027-01-01T05:01:29Z",
- "notices": [
-  "Stories not refreshed for: Materials, Consumer Staples (showing previous stories where available)."
- ],
+ "notices": [],
  "model": "gemini-3.5-flash-lite",
  "market": {
   "rows": [
@@ -191,7 +189,7 @@
   }
  },
  "stories": {
-  "updated_at": "2027-01-01T05:08:04Z",
+  "updated_at": "2027-01-01T12:44:01Z",
   "sectors": {
    "XLK": {
     "name": "Information Technology",
@@ -1546,137 +1544,51 @@
    },
    "XLP": {
     "name": "Consumer Staples",
-    "updated_at": "2026-12-31T05:16:56Z",
+    "updated_at": "2027-01-01T12:42:35Z",
     "items": [
      {
-      "headline": "Altria Announces Dividend Increase and Proposed Joint Bid for Imperial Brands' International Business",
-      "company": "Altria Group, Inc.",
-      "ticker": "MO",
-      "country": "United States",
-      "profile": "Altria Group is a major American tobacco, cigarette, and related products manufacturer based in the United States.",
-      "why_it_matters": "This move highlights how domestic tobacco leaders are aggressively seeking international diversification and utilizing capital returns to maintain investor interest amid shifting regulatory landscapes.",
-      "what_happened": {
-       "strategy": "Altria aimed to expand its footprint beyond the US market and reward long-term income investors with reliable capital returns.",
-       "event": "Altria implemented a 4.7% dividend increase and proposed a joint bid with Japan Tobacco for Imperial Brands' international business.",
-       "why": "Management pursued international expansion and enhanced shareholder payouts to boost investor confidence and offset domestic volume pressures."
-      },
-      "jargon": [
-       {
-        "term": "dividend increase",
-        "plain": "A raise in the regular cash payments a company gives to its shareholders out of its profits."
-       },
-       {
-        "term": "joint bid",
-        "plain": "An offer made together by two or more companies to acquire another business or asset."
-       }
-      ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/altria-group-mo-dividend-raise-070802613.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/49fd35842fa406b4e07362982d488021.jpg",
-      "published": "2026-12-30",
-      "related": [
-       "MO"
-      ],
-      "link_verified": true,
-      "symbol": "MO",
-      "growth": {
-       "w1": 0.56,
-       "y1": 33.74,
-       "y5": 63.51,
-       "as_of": "2026-12-30"
-      },
-      "facts": {
-       "name": "Altria Group, Inc.",
-       "currency": "USD",
-       "price": 77.26,
-       "market_cap": 128517144576,
-       "country": "United States",
-       "industry": "Tobacco",
-       "website": "https://www.altria.com",
-       "logo": "https://www.google.com/s2/favicons?domain=altria.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Hold",
-        "mean": 2.6,
-        "analysts": 7,
-        "target_mean": 75.43,
-        "upside": -2.4,
-        "breakdown": {
-         "buy": 3,
-         "hold": 6,
-         "sell": 1
-        }
-       },
-       "ratings_ticker": "MO",
-       "ratings": [
-        {
-         "firm": "Barclays",
-         "grade": "Underweight",
-         "rating": "sell",
-         "action": "main",
-         "date": "2026-11-02",
-         "target": 60.0
-        },
-        {
-         "firm": "UBS",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-31",
-         "target": 83.0
-        },
-        {
-         "firm": "Citigroup",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-30",
-         "target": 72.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "PepsiCo Targets Hydration and Energy Growth to Offset North American Beverage Volume Declines",
+      "headline": "PepsiCo Board Reportedly Weighs New CEO Under Activist Pressure",
       "company": "PepsiCo, Inc.",
       "ticker": "PEP",
       "country": "United States",
-      "profile": "PepsiCo is a multinational food, snack, and beverage corporation ranking among the world's largest consumer goods companies.",
-      "why_it_matters": "Volume contractions in core beverage categories underscore the broader consumer staples challenge of sluggish domestic demand, forcing major players to spend more on brand innovation and health-oriented categories.",
+      "profile": "PepsiCo, Inc. is a leading global food, snack, and beverage company headquartered in Purchase, New York.",
+      "why_it_matters": "A potential chief executive change driven by activist pressure highlights strategic urgency for major packaged food companies adapting to shifting consumer health trends. Strategic reorientation under new leadership could alter competitive dynamics across the global snack and beverage industry.",
       "what_happened": {
-       "strategy": "PepsiCo sought to reverse declining domestic beverage sales by pivoting toward higher-growth functional segments like hydration and energy.",
-       "event": "North American beverage volumes fell 2%, prompting PepsiCo to boost brand investments and target hydration and energy growth.",
-       "why": "Weak consumer demand in core carbonated soft drinks drove the company to increase marketing and brand spending to revive momentum."
+       "strategy": "PepsiCo aimed to maintain steady beverage and snack growth while defending market share across global retail channels.",
+       "event": "PepsiCo's board is reportedly weighing a new CEO following pressure from activist hedge fund Elliott Management.",
+       "why": "Activist pressure and growth headwinds, including concerns over weight-loss drug impacts, forced the board to consider leadership changes."
       },
       "jargon": [
        {
-        "term": "beverage volumes",
-        "plain": "The physical number of drinks or product units sold by the company."
+        "term": "activist hedge fund",
+        "plain": "An investment fund that buys significant shares in a company to force strategic or management changes."
+       },
+       {
+        "term": "weight-loss drug",
+        "plain": "A medication that suppresses appetite, potentially altering consumer food and beverage purchasing habits."
        }
       ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/pepsico-revive-north-american-beverage-123900275.html",
-      "source": "Zacks",
-      "image": "https://media.zenfs.com/en/zacks.com/b48b770e0c4bf6f58db74b1a8e4c49cc.jpg_up.jpg",
-      "published": "2026-12-30",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/pepsico-cummins-only-pick-one-150921445.html",
+      "source": "TIKR",
+      "image": "https://media.zenfs.com/en/tikr_258/4bacf4115957d5610e15a6ed7f2f16b3",
+      "published": "2026-12-31",
       "related": [
        "PEP",
-       "KO",
-       "MNST"
+       "CMI"
       ],
       "link_verified": true,
       "symbol": "PEP",
       "growth": {
-       "w1": -0.66,
-       "y1": -3.73,
-       "y5": -19.63,
-       "as_of": "2026-12-30"
+       "w1": -1.88,
+       "y1": -2.97,
+       "y5": -19.83,
+       "as_of": "2026-12-31"
       },
       "facts": {
        "name": "PepsiCo, Inc.",
        "currency": "USD",
-       "price": 138.78,
-       "market_cap": 189121216512,
+       "price": 139.26,
+       "market_cap": 189775314944,
        "country": "United States",
        "industry": "Beverages - Non-Alcoholic",
        "website": "https://www.pepsico.com",
@@ -1688,7 +1600,7 @@
         "mean": 2.88,
         "analysts": 22,
         "target_mean": 141.55,
-        "upside": 2.0,
+        "upside": 1.6,
         "breakdown": {
          "buy": 4,
          "hold": 20,
@@ -1725,135 +1637,45 @@
       }
      },
      {
-      "headline": "Procter & Gamble Faces Rising Cost Pressures Impacting Fiscal Year Profitability Estimates",
-      "company": "Procter & Gamble Company",
-      "ticker": "PG",
-      "country": "United States",
-      "profile": "Procter & Gamble is a leading multinational consumer goods giant specializing in personal care, cleaning, and hygiene products.",
-      "why_it_matters": "Even premier defensive consumer staples face significant margin compression when input costs outpace pricing power, making cost control a critical metric for sector investors.",
-      "what_happened": {
-       "strategy": "P&G relied on its strong portfolio of essential everyday goods to deliver steady returns despite shifting economic conditions.",
-       "event": "Management raised its estimate of what higher costs will take from profit in the fiscal year ending June 2027.",
-       "why": "Escalating operational and input costs placed unexpected pressure on corporate profit margins, overshadowing steady demand."
-      },
-      "jargon": [
-       {
-        "term": "fiscal year",
-        "plain": "A one-year period that companies use for calculating financial reports and budgets, which does not always match the calendar year."
-       }
-      ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-gs-rising-costs-bigger-120512953.html",
-      "source": "Trefis",
-      "image": "https://media.zenfs.com/en/trefis_142/c2dd5075972fee20e6f6a82a3d5b6018.jpg",
-      "published": "2026-12-30",
-      "related": [
-       "PG",
-       "^GSPC",
-       "CL",
-       "CHD"
-      ],
-      "link_verified": true,
-      "symbol": "PG",
-      "growth": {
-       "w1": -0.73,
-       "y1": 20.69,
-       "y5": 6.81,
-       "as_of": "2026-12-30"
-      },
-      "facts": {
-       "name": "The Procter & Gamble Company",
-       "currency": "USD",
-       "price": 173.85,
-       "market_cap": 402946588672,
-       "country": "United States",
-       "industry": "Household & Personal Products",
-       "website": "https://www.pginvestor.com",
-       "logo": "https://www.google.com/s2/favicons?domain=pginvestor.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 2.0,
-        "analysts": 23,
-        "target_mean": 181.48,
-        "upside": 4.4,
-        "breakdown": {
-         "buy": 16,
-         "hold": 8,
-         "sell": 1
-        }
-       },
-       "ratings_ticker": "PG",
-       "ratings": [
-        {
-         "firm": "Barclays",
-         "grade": "Equal-Weight",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-26",
-         "target": 165.0
-        },
-        {
-         "firm": "Piper Sandler",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-10-26",
-         "target": 167.0
-        },
-        {
-         "firm": "Freedom Broker",
-         "grade": "Buy",
-         "rating": "buy",
-         "action": "up",
-         "date": "2026-10-23",
-         "target": 176.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Costco Wholesale Trades Near Record Highs Following Tariff Refund Price Cuts",
+      "headline": "Costco Receives $489 Million Government Refund",
       "company": "Costco Wholesale Corporation",
       "ticker": "COST",
       "country": "United States",
-      "profile": "Costco operates a massive chain of membership-only big-box retail warehouse clubs globally, headquartered in the United States.",
-      "why_it_matters": "High valuations for premium discount retailers remind investors to weigh exceptional warehouse membership loyalty against potential margin headwinds from pricing shifts.",
+      "profile": "Costco Wholesale Corporation is a major global warehouse club operator headquartered in Issaquah, Washington.",
+      "why_it_matters": "This multi-hundred-million-dollar cash influx directly enhances Costco's bottom line or flexibility to lower retail prices further. Reinvesting these funds into price cuts strengthens Costco's competitive advantage over competing food and grocery retailers.",
       "what_happened": {
-       "strategy": "Costco continued leaning into low prices and membership value to drive high-volume retail sales and multi-year shareholder returns.",
-       "event": "The stock traded around US$1,056.83 as questions arose regarding whether valuation aligns with earnings power following tariff refund price cuts.",
-       "why": "Substantial multi-year share price gains and operational adjustments prompted investors to re-evaluate the stock's forward earnings multiples."
+       "strategy": "Costco operates a low-margin, high-volume membership warehouse model aimed at delivering minimum pricing to consumers.",
+       "event": "Costco received a $489 million refund payment from the U.S. government.",
+       "why": "The refund resulted from a government payout settlement back to the warehouse retailer."
       },
       "jargon": [
        {
-        "term": "valuation",
-        "plain": "An estimate of how much a company is worth based on its financial performance."
-       },
-       {
-        "term": "tariff refund",
-        "plain": "Money returned by the government on taxes previously paid on imported goods."
+        "term": "low-margin",
+        "plain": "A business model generating a small percentage of profit on each unit sold, relying on high volume."
        }
       ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-stock-may-look-220641552.html",
-      "source": "Simply Wall St.",
-      "image": "https://media.zenfs.com/en/simply_wall_st__316/3d943fc357ba1f4630dcbb50231b28ea.jpg",
-      "published": "2026-12-30",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/costco-got-489-million-refund-120523909.html",
+      "source": "Trefis",
+      "image": "https://media.zenfs.com/en/trefis_142/3892ecf2ffe5b61fcc750f39922fc35e.jpg",
+      "published": "2026-12-31",
       "related": [
-       "COST"
+       "COST",
+       "WMT",
+       "TGT"
       ],
       "link_verified": true,
       "symbol": "COST",
       "growth": {
-       "w1": 0.69,
-       "y1": 21.74,
-       "y5": 86.88,
-       "as_of": "2026-12-30"
+       "w1": -0.04,
+       "y1": 21.92,
+       "y5": 85.2,
+       "as_of": "2026-12-31"
       },
       "facts": {
        "name": "Costco Wholesale Corporation",
        "currency": "USD",
-       "price": 1053.83,
-       "market_cap": 467661553664,
+       "price": 1051.37,
+       "market_cap": 466569887744,
        "country": "United States",
        "industry": "Discount Stores",
        "website": "https://www.costco.com",
@@ -1865,7 +1687,7 @@
         "mean": 2.07,
         "analysts": 36,
         "target_mean": 1119.47,
-        "upside": 6.2,
+        "upside": 6.5,
         "breakdown": {
          "buy": 23,
          "hold": 16,
@@ -1900,9 +1722,268 @@
         }
        ]
       }
+     },
+     {
+      "headline": "Colgate-Palmolive Leverages Prime100 Acquisition to Expand Pet Nutrition Unit",
+      "company": "Colgate-Palmolive Company",
+      "ticker": "CL",
+      "country": "United States",
+      "profile": "Colgate-Palmolive Company is a global consumer products manufacturer based in New York, specializing in oral care, personal products, and pet nutrition.",
+      "why_it_matters": "Expanding into premium pet care provides higher growth and margins than traditional household consumer staples. Capitalizing on specialized acquisitions reinforces Colgate's portfolio diversification against core personal care market saturation.",
+      "what_happened": {
+       "strategy": "Colgate-Palmolive focuses on driving growth in high-margin categories like oral care and premium pet nutrition.",
+       "event": "Colgate-Palmolive is leveraging its acquisition of fresh pet food brand Prime100 to accelerate pet food category growth.",
+       "why": "Strong market demand for premium and fresh pet food options led Colgate to expand its specialized pet nutrition offerings."
+      },
+      "jargon": [
+       {
+        "term": "high-margin",
+        "plain": "A product or category that generates a high percentage of profit relative to its cost."
+       }
+      ],
+      "url": "https://finance.yahoo.com/markets/stocks/articles/colgates-prime100-acquisition-accelerate-pet-111300504.html",
+      "source": "Zacks",
+      "image": "https://media.zenfs.com/en/zacks.com/82f836a6a38c3f356a9c7ca2bcbb26f2.jpg_up.jpg",
+      "published": "2026-12-31",
+      "related": [
+       "CL",
+       "ADM",
+       "CENT",
+       "FRPT"
+      ],
+      "link_verified": true,
+      "symbol": "CL",
+      "growth": {
+       "w1": -2.34,
+       "y1": 19.03,
+       "y5": 10.22,
+       "as_of": "2026-12-31"
+      },
+      "facts": {
+       "name": "Colgate-Palmolive Company",
+       "currency": "USD",
+       "price": 94.06,
+       "market_cap": 74770219008,
+       "country": "United States",
+       "industry": "Household & Personal Products",
+       "website": "https://www.colgatepalmolive.com",
+       "logo": "https://www.google.com/s2/favicons?domain=colgatepalmolive.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 2.0,
+        "analysts": 20,
+        "target_mean": 102.35,
+        "upside": 8.8,
+        "breakdown": {
+         "buy": 14,
+         "hold": 6,
+         "sell": 1
+        }
+       },
+       "ratings_ticker": "CL",
+       "ratings": [
+        {
+         "firm": "Barclays",
+         "grade": "Equal-Weight",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-11-03",
+         "target": 95.0
+        },
+        {
+         "firm": "UBS",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-02",
+         "target": 112.0
+        },
+        {
+         "firm": "Morgan Stanley",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-02",
+         "target": 111.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Walmart Unveils AI Tools to Predict Household Demand and Automate Purchases",
+      "company": "Walmart Inc.",
+      "ticker": "WMT",
+      "country": "United States",
+      "profile": "Walmart Inc. is the world's largest retail store operator by revenue, operating hypermarkets, discount department stores, and grocery stores from Bentonville, Arkansas.",
+      "why_it_matters": "Automating consumer replenishment locks in long-term customer loyalty for staple grocery items before consumers shop elsewhere. Competitors in retail and consumer packaged goods face increased pressure to integrate predictive artificial intelligence into consumer sales channels.",
+      "what_happened": {
+       "strategy": "Walmart strives to digitize customer experiences and automate repeat sales to lock in everyday essential purchases.",
+       "event": "Walmart unveiled AI tools using customer purchase histories to predict shopping needs and auto-replenish routine essentials.",
+       "why": "The company seeks to streamline digital ordering, improve retention, and automate basket creation before shoppers enter stores."
+      },
+      "jargon": [
+       {
+        "term": "AI tools",
+        "plain": "Software programs using artificial intelligence to analyze data, make predictions, and automate task execution."
+       }
+      ],
+      "url": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-doing-ai-predict-180702789.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/9d0b796bece5f4e76f0e4cec18111c63.jpg",
+      "published": "2026-12-31",
+      "related": [
+       "WMT"
+      ],
+      "link_verified": true,
+      "symbol": "WMT",
+      "growth": {
+       "w1": -1.2,
+       "y1": 10.59,
+       "y5": 155.46,
+       "as_of": "2026-12-31"
+      },
+      "facts": {
+       "name": "Walmart Inc.",
+       "currency": "USD",
+       "price": 123.21,
+       "market_cap": 975634694144,
+       "country": "United States",
+       "industry": "Discount Stores",
+       "website": "https://www.stock.walmart.com",
+       "logo": "https://www.google.com/s2/favicons?domain=stock.walmart.com&sz=128",
+       "exchange": "NasdaqGS",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 1.53,
+        "analysts": 42,
+        "target_mean": 136.52,
+        "upside": 10.8,
+        "breakdown": {
+         "buy": 39,
+         "hold": 5,
+         "sell": 1
+        }
+       },
+       "ratings_ticker": "WMT",
+       "ratings": [
+        {
+         "firm": "BTIG",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "reit",
+         "date": "2026-11-12",
+         "target": 140.0
+        },
+        {
+         "firm": "Mizuho",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-10",
+         "target": 135.0
+        },
+        {
+         "firm": "UBS",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-09",
+         "target": 149.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Hershey Expands Innovation Pipeline for 2027 to Counter Cocoa Cost Surges",
+      "company": "The Hershey Company",
+      "ticker": "HSY",
+      "country": "United States",
+      "profile": "The Hershey Company is a prominent North American snack and chocolate manufacturer headquartered in Hershey, Pennsylvania.",
+      "why_it_matters": "Agricultural input cost spikes directly challenge margin stability and pricing power across packaged food manufacturers. Hershey's innovation pivot demonstrates how consumer staple firms attempt to protect volume growth when raw ingredient inflation squeezes profitability.",
+      "what_happened": {
+       "strategy": "Hershey relies on core confectionery brand strength while managing severe raw commodity cost inflation.",
+       "event": "Hershey announced an expanded product innovation pipeline for 2027 to revive sales growth amid cocoa cost pressures.",
+       "why": "Elevated cocoa input costs and cautious consumer spending created sales and pricing pressures requiring fresh product initiatives."
+      },
+      "jargon": [
+       {
+        "term": "input costs",
+        "plain": "The direct expenses a business incurs for raw materials and ingredients to manufacture its products."
+       }
+      ],
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hersheys-innovation-push-revive-sales-122500082.html",
+      "source": "Zacks",
+      "image": "https://media.zenfs.com/en/zacks.com/faac065eb52223542a1d3c704ff2b797.jpg_up.jpg",
+      "published": "2026-12-31",
+      "related": [
+       "HSY",
+       "SJM",
+       "MDLZ"
+      ],
+      "link_verified": true,
+      "symbol": "HSY",
+      "growth": {
+       "w1": 0.94,
+       "y1": -3.08,
+       "y5": -8.83,
+       "as_of": "2026-12-31"
+      },
+      "facts": {
+       "name": "The Hershey Company",
+       "currency": "USD",
+       "price": 176.38,
+       "market_cap": 35448922112,
+       "country": "United States",
+       "industry": "Confectioners",
+       "website": "https://www.thehersheycompany.com",
+       "logo": "https://www.google.com/s2/favicons?domain=thehersheycompany.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Hold",
+        "mean": 2.62,
+        "analysts": 22,
+        "target_mean": 181.59,
+        "upside": 3.0,
+        "breakdown": {
+         "buy": 6,
+         "hold": 17,
+         "sell": 1
+        }
+       },
+       "ratings_ticker": "HSY",
+       "ratings": [
+        {
+         "firm": "Barclays",
+         "grade": "Equal-Weight",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-11-02",
+         "target": 171.0
+        },
+        {
+         "firm": "UBS",
+         "grade": "Neutral",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-31",
+         "target": 175.0
+        },
+        {
+         "firm": "JP Morgan",
+         "grade": "Neutral",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-10-30",
+         "target": 166.0
+        }
+       ]
+      }
      }
-    ],
-    "stale": true
+    ]
    },
    "XLF": {
     "name": "Financials",
@@ -3254,24 +3335,109 @@
    },
    "XLB": {
     "name": "Materials",
-    "updated_at": "2026-12-31T05:10:33Z",
+    "updated_at": "2027-01-01T12:43:48Z",
     "items": [
      {
-      "headline": "Cleveland-Cliffs Shares Surge 36% Following Executive Succession Announcement",
+      "headline": "Nucor Appoints Stephen Laxton as CEO Effective May 2027",
+      "company": "Nucor Corporation",
+      "ticker": "NUE",
+      "country": "United States",
+      "profile": "Nucor Corporation is the largest steel producer in the United States, headquartered in Charlotte, North Carolina.",
+      "why_it_matters": "Executive stability at the largest U.S. steelmaker helps reassure investors during potential sector demand shifts and ongoing capital deployment initiatives.",
+      "what_happened": {
+       "strategy": "Maintain leadership continuity and operational momentum while executing a planned executive succession.",
+       "event": "Nucor appointed Stephen D. Laxton as CEO effective May 1, 2027, with current CEO Leon J. Topalian becoming Executive Chair.",
+       "why": "The planned leadership handover is designed to ensure smooth executive transition while retaining Topalian's strategic guidance."
+      },
+      "jargon": [
+       {
+        "term": "Executive Chair",
+        "plain": "A senior corporate director who leads the board of directors while remaining actively involved in executive management decisions."
+       }
+      ],
+      "url": "https://finance.yahoo.com/markets/stocks/articles/does-nucor-nue-naming-ceo-100713532.html",
+      "source": "Simply Wall St.",
+      "image": "https://media.zenfs.com/en/simply_wall_st__316/7a1a860d6862ea94e5e6c02d4b0b4102.jpg",
+      "published": "2027-01-01",
+      "related": [
+       "NUE"
+      ],
+      "link_verified": true,
+      "symbol": "NUE",
+      "growth": {
+       "w1": -0.65,
+       "y1": 67.97,
+       "y5": 140.01,
+       "as_of": "2026-12-31"
+      },
+      "facts": {
+       "name": "Nucor Corporation",
+       "currency": "USD",
+       "price": 273.97,
+       "market_cap": 61627957248,
+       "country": "United States",
+       "industry": "Steel",
+       "website": "https://nucor.com",
+       "logo": "https://www.google.com/s2/favicons?domain=nucor.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Strong Buy",
+        "mean": 1.47,
+        "analysts": 16,
+        "target_mean": 306.19,
+        "upside": 11.8,
+        "breakdown": {
+         "buy": 16,
+         "hold": 0,
+         "sell": 1
+        }
+       },
+       "ratings_ticker": "NUE",
+       "ratings": [
+        {
+         "firm": "Barclays",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-12",
+         "target": 345.0
+        },
+        {
+         "firm": "Keybanc",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-04",
+         "target": 301.0
+        },
+        {
+         "firm": "Freedom Broker",
+         "grade": "Buy",
+         "rating": "buy",
+         "action": "up",
+         "date": "2026-10-31",
+         "target": 304.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "Cleveland-Cliffs Stock Rallies 36% Amid Executive Succession and Heavy Debt Load",
       "company": "Cleveland-Cliffs Inc.",
       "ticker": "CLF",
       "country": "United States",
-      "profile": "Cleveland-Cliffs is the largest flat-rolled steel producer and iron ore pellet manufacturer in North America, headquartered in Cleveland, Ohio.",
-      "why_it_matters": "Leadership succession combined with heavy leverage presents operational risks, though favorable domestic steel pricing momentum is providing immediate relief to balance sheet concerns.",
+      "profile": "Cleveland-Cliffs Inc. is a leading North American flat-rolled steel producer and iron ore pellet manufacturer headquartered in Cleveland, Ohio.",
+      "why_it_matters": "High leverage makes Cleveland-Cliffs particularly sensitive to steel price swings, while executive payout structures draw close governance scrutiny from institutional investors.",
       "what_happened": {
-       "strategy": "The steelmaker aimed to manage its substantial debt load while completing an executive leadership transition plan.",
-       "event": "The CEO's son stepped into the top leadership role with a $25 million handoff as shares jumped 36% over 10 days.",
-       "why": "The sudden stock rally was driven by broader steel market strength despite the company carrying $7.6 billion in net debt."
+       "strategy": "Execute a planned family executive succession while managing a balance sheet constrained by $7.6 billion in net debt.",
+       "event": "Shares jumped 36% in 10 days as the CEO's son assumed the top role alongside a $25 million handoff package.",
+       "why": "The stock surge was driven by a broader steel market rally despite ongoing investor scrutiny over executive compensation and balance sheet leverage."
       },
       "jargon": [
        {
         "term": "net debt",
-        "plain": "A company's total debt minus its cash and cash equivalents."
+        "plain": "A company's total debt balance minus its total cash and short-term liquid investments."
        }
       ],
       "url": "https://finance.yahoo.com/markets/stocks/articles/cleveland-cliffs-stock-jumped-36-181731457.html",
@@ -3288,16 +3454,16 @@
       "link_verified": true,
       "symbol": "CLF",
       "growth": {
-       "w1": 1.26,
-       "y1": 1.86,
-       "y5": -35.69,
-       "as_of": "2026-12-30"
+       "w1": -3.22,
+       "y1": -0.53,
+       "y5": -39.32,
+       "as_of": "2026-12-31"
       },
       "facts": {
        "name": "Cleveland-Cliffs Inc.",
        "currency": "USD",
-       "price": 13.66,
-       "market_cap": 7794190336,
+       "price": 13.21,
+       "market_cap": 7537427456,
        "country": "United States",
        "industry": "Steel",
        "website": "https://www.clevelandcliffs.com",
@@ -3309,7 +3475,7 @@
         "mean": 2.38,
         "analysts": 10,
         "target_mean": 14.8,
-        "upside": 8.3,
+        "upside": 12.0,
         "breakdown": {
          "buy": 4,
          "hold": 9,
@@ -3346,109 +3512,21 @@
       }
      },
      {
-      "headline": "Air Products Faces $2 Billion Legacy Project Spend amid Cash Flow Strain",
-      "company": "Air Products and Chemicals, Inc.",
-      "ticker": "APD",
-      "country": "United States",
-      "profile": "Air Products and Chemicals is a major global supplier of industrial gases and processing equipment, headquartered in Allentown, Pennsylvania.",
-      "why_it_matters": "High remaining capital expenditures threaten dividend coverage and financial flexibility, raising concern for income-oriented industrial gas investors.",
-      "what_happened": {
-       "strategy": "The industrial gas provider pursued large-scale energy projects while maintaining continuous dividend expansion for income investors.",
-       "event": "The company has over $2 billion left to spend completing legacy energy developments as dividend costs exceed post-investment cash flow.",
-       "why": "Heavy capital commitments on older energy projects combined with dividend obligations have drained leftover operational cash."
-      },
-      "jargon": [
-       {
-        "term": "industrial gases",
-        "plain": "Gases like oxygen, nitrogen, and hydrogen produced for industrial manufacturing and chemical processing."
-       }
-      ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bill-still-facing-air-products-121539666.html",
-      "source": "Trefis",
-      "image": "https://media.zenfs.com/en/trefis_142/c7a59571ab9813ea68bd1e390c96db38.jpg",
-      "published": "2026-12-30",
-      "related": [
-       "APD",
-       "^GSPC",
-       "ECL",
-       "ALB"
-      ],
-      "link_verified": true,
-      "symbol": "APD",
-      "growth": {
-       "w1": 0.04,
-       "y1": 17.99,
-       "y5": -3.39,
-       "as_of": "2026-12-30"
-      },
-      "facts": {
-       "name": "Air Products and Chemicals, Inc.",
-       "currency": "USD",
-       "price": 293.59,
-       "market_cap": 65380786176,
-       "country": "United States",
-       "industry": "Specialty Chemicals",
-       "website": "https://www.airproducts.com",
-       "logo": "https://www.google.com/s2/favicons?domain=airproducts.com&sz=128",
-       "exchange": "NYSE",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 1.88,
-        "analysts": 22,
-        "target_mean": 344.86,
-        "upside": 17.5,
-        "breakdown": {
-         "buy": 16,
-         "hold": 8,
-         "sell": 0
-        }
-       },
-       "ratings_ticker": "APD",
-       "ratings": [
-        {
-         "firm": "Citigroup",
-         "grade": "Neutral",
-         "rating": "hold",
-         "action": "main",
-         "date": "2026-11-09",
-         "target": 335.0
-        },
-        {
-         "firm": "RBC Capital",
-         "grade": "Outperform",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-06",
-         "target": 359.0
-        },
-        {
-         "firm": "Barclays",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-06",
-         "target": 346.0
-        }
-       ]
-      }
-     },
-     {
-      "headline": "Franco-Nevada Production Limited to Stockpile Ore at Closed Cobre Panamá Mine",
+      "headline": "Franco-Nevada Relies on Ore Stockpiles Following Cobre Panamá Closure",
       "company": "Franco-Nevada Corporation",
       "ticker": "FNV",
       "country": "Canada",
-      "profile": "Franco-Nevada is the world's leading gold-focused royalty and streaming company, headquartered in Toronto, Canada.",
-      "why_it_matters": "Unresolved political disputes at Cobre Panamá cap royalty deliveries, emphasizing geopolitical vulnerability for precious metal streaming models.",
+      "profile": "Franco-Nevada Corporation is a leading Toronto-based gold-focused royalty and streaming company managing a diversified portfolio of mining assets.",
+      "why_it_matters": "Reduced production outputs from a core royalty asset limit revenue growth, highlighting geopolitical and regulatory risks for precious metals streaming models.",
       "what_happened": {
-       "strategy": "Franco-Nevada relied on precious metal streaming from Cobre Panamá to generate high-margin cash flow without operating active mines.",
-       "event": "The closed Cobre Panamá mine delivers gold and silver ounces to Franco-Nevada solely from processing remaining stockpiles following failed talks.",
-       "why": "Government disputes in Panama forced the mine to shutter operations, leaving only stockpiled material available for processing."
+       "strategy": "Monetize production royalties from major global mining operations, including the key Cobre Panamá asset.",
+       "event": "Franco-Nevada is receiving gold/copper ounces solely from processed stockpile ore following the prolonged closure of the Cobre Panamá mine.",
+       "why": "Regulatory and government negotiation failures in Panama forced the mine to halt primary extraction operations."
       },
       "jargon": [
        {
-        "term": "streaming",
-        "plain": "An agreement where an investor pays upfront money to buy future metal production at a discounted price."
+        "term": "ore",
+        "plain": "Naturally occurring rock or sediment containing valuable metals or minerals that can be extracted and processed for profit."
        }
       ],
       "url": "https://finance.yahoo.com/markets/stocks/articles/bad-failed-panama-talks-franco-005327530.html",
@@ -3464,16 +3542,16 @@
       "link_verified": true,
       "symbol": "FNV.TO",
       "growth": {
-       "w1": -0.98,
-       "y1": 27.01,
-       "y5": 107.14,
-       "as_of": "2026-12-30"
+       "w1": -0.66,
+       "y1": 28.23,
+       "y5": 108.55,
+       "as_of": "2026-12-31"
       },
       "facts": {
        "name": "Franco-Nevada Corporation",
        "currency": "CAD",
-       "price": 362.1,
-       "market_cap": 69854691328,
+       "price": 364.83,
+       "market_cap": 70381346816,
        "country": "Canada",
        "industry": "Gold",
        "website": "https://www.franco-nevada.com",
@@ -3484,8 +3562,8 @@
         "rating": "Buy",
         "mean": 1.67,
         "analysts": 9,
-        "target_mean": 399.26,
-        "upside": 10.3,
+        "target_mean": 400.62,
+        "upside": 9.8,
         "breakdown": {
          "buy": 12,
          "hold": 3,
@@ -3522,142 +3600,149 @@
       }
      },
      {
-      "headline": "Vulcan Materials Stock Drops as Volume Growth Lags Earnings Beat",
-      "company": "Vulcan Materials Company",
-      "ticker": "VMC",
+      "headline": "PPG Generates $1.2 Billion in Operating Cash Flow to Accelerate Debt Paydown",
+      "company": "PPG Industries, Inc.",
+      "ticker": "PPG",
       "country": "United States",
-      "profile": "Vulcan Materials Company is the largest U.S. producer of construction aggregates, headquartered in Birmingham, Alabama.",
-      "why_it_matters": "Quarterly earnings reliance on pricing gains rather than volume expansion raises questions about persistent underlying demand for heavy building materials.",
+      "profile": "PPG Industries, Inc. is a global supplier of paints, coatings, and specialty materials based in Pittsburgh, Pennsylvania.",
+      "why_it_matters": "Strong cash generation provides a buffer against end-market volatility in industrial coatings and reduces interest expense burdens in high-rate environments.",
       "what_happened": {
-       "strategy": "Vulcan focused on pricing growth to boost profit margins despite mixed broader economic conditions in construction markets.",
-       "event": "Shares fell despite exceeding quarterly earnings estimates as aggregate shipment volume growth lagged underlying market expectations.",
-       "why": "Sluggish volume shipments signaled potential slowdowns across commercial and residential infrastructure construction projects."
+       "strategy": "Focus on pricing discipline, volume growth, and structural cost reduction to optimize cash generation and pay down outstanding corporate debt.",
+       "event": "The company generated $1.2 billion in operating cash flow through September to support faster balance sheet deleveraging.",
+       "why": "Execution of price increases, manufacturing cost cuts, and selective volume growth expanded operating cash flow."
       },
       "jargon": [
        {
-        "term": "aggregates",
-        "plain": "Crushed stone, sand, and gravel used as raw materials in construction and paving."
+        "term": "operating cash flow",
+        "plain": "The net cash generated by a company's normal daily business operations over a specific period."
        }
       ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/vulcan-materials-vmc-declined-despite-163232924.html",
-      "source": "Insider Monkey",
-      "image": "https://media.zenfs.com/en/insidermonkey.com/041922c0ba4fdf95099b81c56134872f.jpg",
-      "published": "2026-12-30",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/strong-cash-flow-accelerate-ppgs-131700820.html",
+      "source": "Zacks",
+      "image": "https://media.zenfs.com/en/zacks.com/3f10397eae45c0ca8ef001ba41f76c6a.jpg_up.jpg",
+      "published": "2026-12-31",
       "related": [
-       "VMC",
-       "^GSPC"
+       "PPG",
+       "SHW",
+       "AXTA"
       ],
       "link_verified": true,
-      "symbol": "VMC",
+      "symbol": "PPG",
       "growth": {
-       "w1": 0.08,
-       "y1": -1.8,
-       "y5": 37.15,
-       "as_of": "2026-12-30"
+       "w1": -2.77,
+       "y1": 11.01,
+       "y5": -34.04,
+       "as_of": "2026-12-31"
       },
       "facts": {
-       "name": "Vulcan Materials Company",
+       "name": "PPG Industries, Inc.",
        "currency": "USD",
-       "price": 283.67,
-       "market_cap": 36407463936,
+       "price": 113.74,
+       "market_cap": 25125165056,
        "country": "United States",
-       "industry": "Building Materials",
-       "website": "https://www.vulcanmaterials.com",
-       "logo": "https://www.google.com/s2/favicons?domain=vulcanmaterials.com&sz=128",
+       "industry": "Specialty Chemicals",
+       "website": "https://www.ppg.com",
+       "logo": "https://www.google.com/s2/favicons?domain=ppg.com&sz=128",
        "exchange": "NYSE",
        "partial": false,
        "consensus": {
         "rating": "Buy",
-        "mean": 1.75,
-        "analysts": 23,
-        "target_mean": 320.57,
-        "upside": 13.0,
+        "mean": 2.04,
+        "analysts": 22,
+        "target_mean": 131.32,
+        "upside": 15.5,
         "breakdown": {
-         "buy": 18,
-         "hold": 4,
-         "sell": 2
+         "buy": 13,
+         "hold": 12,
+         "sell": 0
         }
        },
-       "ratings_ticker": "VMC",
+       "ratings_ticker": "PPG",
        "ratings": [
         {
-         "firm": "Stifel",
-         "grade": "Buy",
+         "firm": "JP Morgan",
+         "grade": "Overweight",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-09",
-         "target": 342.0
+         "date": "2026-10-29",
+         "target": 130.0
         },
         {
-         "firm": "Morgan Stanley",
-         "grade": "Equal-Weight",
+         "firm": "RBC Capital",
+         "grade": "Sector Perform",
          "rating": "hold",
          "action": "main",
-         "date": "2026-11-04",
-         "target": 311.0
+         "date": "2026-10-29",
+         "target": 123.0
         },
         {
          "firm": "Citigroup",
-         "grade": "Buy",
-         "rating": "buy",
+         "grade": "Neutral",
+         "rating": "hold",
          "action": "main",
-         "date": "2026-11-02",
-         "target": 326.0
+         "date": "2026-10-29",
+         "target": 130.0
         }
        ]
       }
      },
      {
-      "headline": "Nucor Chief Executive Sells $4.19 Million in Stock",
-      "company": "Nucor Corporation",
-      "ticker": "NUE",
+      "headline": "Steel Dynamics Expected to Report Double-Digit Q4 EPS Growth",
+      "company": "Steel Dynamics, Inc.",
+      "ticker": "STLD",
       "country": "United States",
-      "profile": "Nucor is North America's largest steel manufacturer and scrap recycler, headquartered in Charlotte, North Carolina.",
-      "why_it_matters": "Significant insider stock liquidations by chief executives can impact market sentiment during sensitive macro periods in the steel cycle.",
+      "profile": "Steel Dynamics, Inc. is one of the largest steel producers and metal recyclers in the United States, headquartered in Fort Wayne, Indiana.",
+      "why_it_matters": "Double-digit earnings expansion underlines the operational resilience of scrap-fed mini-mills compared to traditional integrated steelmakers entering 2027.",
       "what_happened": {
-       "strategy": "Executive management periodically sells equity holdings under pre-scheduled regulatory filings for personal portfolio management.",
-       "event": "Chair and CEO Leon J. Topalian sold 15,246 shares of Nucor common stock worth $4,190,363 on December 23, 2026.",
-       "why": "The stock sale was disclosed in an official Securities and Exchange Commission filing."
+       "strategy": "Operate low-cost electric arc furnace steel mills to capture market share and deliver strong earnings growth across economic cycles.",
+       "event": "Wall Street analysts forecasted strong double-digit year-over-year EPS growth for the company's upcoming Q4 2026 earnings release.",
+       "why": "Solid underlying demand for recycled steel products and disciplined cost controls supported robust profit margins."
       },
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nucor-insider-sold-shares-worth-175736801.html",
-      "source": "MT Newswires",
-      "image": null,
-      "published": "2026-12-28",
+      "jargon": [
+       {
+        "term": "EPS",
+        "plain": "Earnings Per Share, calculated as a company's total net profit divided by its number of outstanding common shares."
+       }
+      ],
+      "url": "https://finance.yahoo.com/markets/stocks/articles/expect-steel-dynamics-q4-2026-133305455.html",
+      "source": "Barchart",
+      "image": "https://media.zenfs.com/en/barchart_com_477/3c91df14630769830e603ae8e0317551.jpg",
+      "published": "2026-12-30",
       "related": [
-       "NUE"
+       "STLD"
       ],
       "link_verified": true,
-      "symbol": "NUE",
+      "symbol": "STLD",
       "growth": {
-       "w1": 1.48,
-       "y1": 68.78,
-       "y5": 144.31,
-       "as_of": "2026-12-30"
+       "w1": -0.22,
+       "y1": 31.17,
+       "y5": 258.08,
+       "as_of": "2026-12-31"
       },
       "facts": {
-       "name": "Nucor Corporation",
+       "name": "Steel Dynamics, Inc.",
        "currency": "USD",
-       "price": 278.15,
-       "market_cap": 62568222720,
+       "price": 222.26,
+       "market_cap": 31609257984,
        "country": "United States",
        "industry": "Steel",
-       "website": "https://nucor.com",
-       "logo": "https://www.google.com/s2/favicons?domain=nucor.com&sz=128",
-       "exchange": "NYSE",
+       "website": "https://www.steeldynamics.com",
+       "logo": "https://www.google.com/s2/favicons?domain=steeldynamics.com&sz=128",
+       "exchange": "NasdaqGS",
        "partial": false,
        "consensus": {
-        "rating": "Strong Buy",
-        "mean": 1.47,
-        "analysts": 16,
-        "target_mean": 306.19,
-        "upside": 10.1,
+        "rating": "Buy",
+        "mean": 2.0,
+        "analysts": 14,
+        "target_mean": 266.82,
+        "upside": 20.0,
         "breakdown": {
-         "buy": 16,
-         "hold": 0,
+         "buy": 9,
+         "hold": 4,
          "sell": 1
         }
        },
-       "ratings_ticker": "NUE",
+       "ratings_ticker": "STLD",
        "ratings": [
         {
          "firm": "Barclays",
@@ -3665,29 +3750,28 @@
          "rating": "buy",
          "action": "main",
          "date": "2026-11-12",
-         "target": 345.0
+         "target": 300.0
         },
         {
          "firm": "Keybanc",
          "grade": "Overweight",
          "rating": "buy",
          "action": "main",
-         "date": "2026-11-04",
-         "target": 301.0
+         "date": "2026-10-23",
+         "target": 265.0
         },
         {
-         "firm": "Freedom Broker",
-         "grade": "Buy",
+         "firm": "Wells Fargo",
+         "grade": "Overweight",
          "rating": "buy",
-         "action": "up",
-         "date": "2026-10-31",
-         "target": 304.0
+         "action": "main",
+         "date": "2026-10-21",
+         "target": 271.0
         }
        ]
       }
      }
-    ],
-    "stale": true
+    ]
    },
    "XLE": {
     "name": "Energy",
@@ -4691,5 +4775,6 @@
    "gemini-3.8-flash-tts",
    "gemini-3.8-flash-lite-tts"
   ]
- }
+ },
+ "catchup_at": "2027-01-01T12:38:37Z"
 }

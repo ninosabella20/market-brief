@@ -3,9 +3,12 @@
  "debug": {
   "census": {
    "key": "set",
-   "2026-12": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
-   "2026-11": "exports 204 '' | imports 204 ''",
-   "2026-10": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"2074689660709\",\"2026-10\"], [\"0003\",\"EUROPEAN UNION\",\"387961066801\",\"2026-10\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"47482156'",
+   "2026-12": "exports 503 'Sorry, the system is currently undergoing maintenance or is busy. Please try again later.' | imports 503 'Sorry, the system is currently undergoing maintenance or is busy. Please try aga'",
+   "2026-11": "exports 204 '' | imports 503 'Sorry, the system is currently undergoing maintenance or is busy. Please try aga'",
+   "2026-10": "exports 503 'Sorry, the system is currently undergoing maintenance or is busy. Please try again later.' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"47482156'",
+   "2026-09": "exports 503 'Sorry, the system is currently undergoing maintenance or is busy. Please try again later.' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"41980632'",
+   "2026-08": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"1639475190589\",\"2026-08\"], [\"0003\",\"EUROPEAN UNION\",\"304877621879\",\"2026-08\"], [\"0' | imports 503 'Sorry, the system is currently undergoing maintenance or is busy. Please try aga'",
+   "2026-07": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"1434726529843\",\"2026-07\"], [\"0003\",\"EUROPEAN UNION\",\"265309247637\",\"2026-07\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"31927587'",
    "rows": "249 export rows / 249 names"
   },
   "tic": {
@@ -39,12 +42,12 @@
   {
    "code": "eu",
    "name": "European Union",
-   "score": 88.6,
+   "score": 89.2,
    "numbers": {
-    "us_exports_b": 388.0,
-    "us_imports_b": 474.8,
-    "trade_b": 862.8,
-    "balance_b": -86.9,
+    "us_exports_b": 265.3,
+    "us_imports_b": 319.3,
+    "trade_b": 584.6,
+    "balance_b": -54.0,
     "treasuries_b": 1694.9,
     "gdp_b": 21325.0
    },
@@ -105,12 +108,12 @@
   {
    "code": "cn",
    "name": "China",
-   "score": 59.7,
+   "score": 59.3,
    "numbers": {
-    "us_exports_b": 95.7,
-    "us_imports_b": 247.8,
-    "trade_b": 343.5,
-    "balance_b": -152.1,
+    "us_exports_b": 65.2,
+    "us_imports_b": 156.4,
+    "trade_b": 221.6,
+    "balance_b": -91.2,
     "treasuries_b": 558.7,
     "gdp_b": 19498.0
    },
@@ -163,7 +166,7 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "US equity markets dropped amid trade tensions as Trump signed a 15-year ban on Chinese vehicles and Beijing placed General Motors on notice.",
+    "line": "Trump signed a 15-year U.S. ban on Chinese cars as trade tensions contributed to lower U.S. equity markets amid rising oil prices.",
     "links": [
      {
       "title": "Trump signs 15-year US ban on Chinese cars as Beijing puts GM on notice",
@@ -183,10 +186,10 @@
    "name": "Mexico",
    "score": 53.9,
    "numbers": {
-    "us_exports_b": 334.2,
-    "us_imports_b": 548.6,
-    "trade_b": 882.9,
-    "balance_b": -214.4,
+    "us_exports_b": 229.8,
+    "us_imports_b": 358.7,
+    "trade_b": 588.5,
+    "balance_b": -128.9,
     "treasuries_b": null,
     "gdp_b": 1835.0
    },
@@ -245,12 +248,12 @@
   {
    "code": "ca",
    "name": "Canada",
-   "score": 49.3,
+   "score": 50.2,
    "numbers": {
-    "us_exports_b": 294.2,
-    "us_imports_b": 339.6,
-    "trade_b": 633.8,
-    "balance_b": -45.4,
+    "us_exports_b": 203.9,
+    "us_imports_b": 233.7,
+    "trade_b": 437.6,
+    "balance_b": -29.8,
     "treasuries_b": 429.9,
     "gdp_b": 2321.0
    },
@@ -303,17 +306,17 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Trump imposed 35% tariffs on Canadian auto imports, drawing criticism from industry and Democrats as Americans brace for higher vehicle costs.",
+    "line": "Trump hiked tariffs on Canadian cars and auto parts to 35%, drawing sharp industry pushback and boosting the U.S. dollar against the loonie.",
     "links": [
      {
-      "title": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike",
-      "url": "https://finance.yahoo.com/economy/policy/articles/wrong-direction-industry-democrats-slam-020926019.html",
-      "publisher": "Detroit Free Press"
+      "title": "Trump hikes tariffs on cars, auto parts from Canada",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-hikes-tariffs-cars-auto-232449837.html",
+      "publisher": "Supply Chain Dive"
      },
      {
-      "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
-      "url": "https://finance.yahoo.com/economy/policy/articles/trump-hits-canada-35-auto-220843635.html",
-      "publisher": "CNN Business"
+      "title": "US Dollar Advances Against Canada's Loonie Amid Higher Rate Hike Expectations",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-advances-against-canada-182452617.html",
+      "publisher": "MT Newswires"
      }
     ]
    }
@@ -321,12 +324,12 @@
   {
    "code": "jp",
    "name": "Japan",
-   "score": 44.3,
+   "score": 44.6,
    "numbers": {
-    "us_exports_b": 84.9,
-    "us_imports_b": 122.0,
-    "trade_b": 206.9,
-    "balance_b": -37.0,
+    "us_exports_b": 58.1,
+    "us_imports_b": 84.5,
+    "trade_b": 142.6,
+    "balance_b": -26.5,
     "treasuries_b": 1094.0,
     "gdp_b": 4435.0
    },
@@ -379,19 +382,25 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "A stronger U.S. dollar hovered near a 22-month high ahead of Fed minutes while the yen firmed.",
+    "links": [
+     {
+      "title": "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-near-22-month-high-053729001.html",
+      "publisher": "Reuters"
+     }
+    ]
    }
   },
   {
    "code": "tw",
    "name": "Taiwan",
-   "score": 42.7,
+   "score": 42.6,
    "numbers": {
-    "us_exports_b": 50.4,
-    "us_imports_b": 248.4,
-    "trade_b": 298.9,
-    "balance_b": -198.0,
+    "us_exports_b": 34.4,
+    "us_imports_b": 162.3,
+    "trade_b": 196.7,
+    "balance_b": -127.8,
     "treasuries_b": 293.4,
     "gdp_b": 860.0
    },
@@ -444,19 +453,30 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Broadcom and Marvell faced up to two-year customer waits for AI chips amid surging demand, while ARK raised its TSMC stake and halved Nvidia.",
+    "links": [
+     {
+      "title": "Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years",
+      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-t-keep-demand-154506116.html",
+      "publisher": "Benzinga Prediction Markets"
+     },
+     {
+      "title": "Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-ark-raises-tsmc-215902193.html",
+      "publisher": "GuruFocus.com"
+     }
+    ]
    }
   },
   {
    "code": "gb",
    "name": "United Kingdom",
-   "score": 34.1,
+   "score": 34.4,
    "numbers": {
-    "us_exports_b": 94.4,
-    "us_imports_b": 55.9,
-    "trade_b": 150.3,
-    "balance_b": 38.5,
+    "us_exports_b": 67.4,
+    "us_imports_b": 38.6,
+    "trade_b": 106.0,
+    "balance_b": 28.8,
     "treasuries_b": 944.9,
     "gdp_b": 4009.0
    },
@@ -514,12 +534,12 @@
   {
    "code": "in",
    "name": "India",
-   "score": 24.7,
+   "score": 24.8,
    "numbers": {
-    "us_exports_b": 44.2,
-    "us_imports_b": 86.8,
-    "trade_b": 131.0,
-    "balance_b": -42.6,
+    "us_exports_b": 30.4,
+    "us_imports_b": 58.9,
+    "trade_b": 89.3,
+    "balance_b": -28.4,
     "treasuries_b": 222.6,
     "gdp_b": 3909.0
    },
@@ -580,12 +600,12 @@
   {
    "code": "sa",
    "name": "Saudi Arabia",
-   "score": 23.9,
+   "score": 24.0,
    "numbers": {
-    "us_exports_b": 14.0,
-    "us_imports_b": 8.1,
-    "trade_b": 22.1,
-    "balance_b": 5.9,
+    "us_exports_b": 10.1,
+    "us_imports_b": 5.8,
+    "trade_b": 15.9,
+    "balance_b": 4.4,
     "treasuries_b": 122.0,
     "gdp_b": 1274.0
    },
@@ -646,10 +666,10 @@
    "name": "Russia",
    "score": 19.4,
    "numbers": {
-    "us_exports_b": 0.5,
-    "us_imports_b": 2.8,
-    "trade_b": 3.3,
-    "balance_b": -2.3,
+    "us_exports_b": 0.3,
+    "us_imports_b": 2.0,
+    "trade_b": 2.3,
+    "balance_b": -1.6,
     "treasuries_b": null,
     "gdp_b": 2561.0
    },
@@ -702,8 +722,19 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "RTX landed a massive defense contract from the U.S. Navy, while Delta Air Lines rose on Ukraine peace hopes.",
+    "links": [
+     {
+      "title": "Delta Air Lines (DAL) Rises On Ukraine Peace Hopes But Is The Valuation Already Priced In",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-rises-100731088.html",
+      "publisher": "Simply Wall St."
+     },
+     {
+      "title": "RTX lands another massive defense contract from the US Navy",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rtx-lands-another-massive-defense-153700182.html",
+      "publisher": "TheStreet"
+     }
+    ]
    }
   }
  ],
@@ -727,7 +758,7 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "Trump raised tariffs on Canadian autos and parts to 35% and imposed new copper tariffs, driving copper toward its best day in history.",
+   "line": "President Trump hiked tariffs on Canadian cars and auto parts to 35%, driving up copper prices and raising costs for American consumers and manufacturers.",
    "links": [
     {
      "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
@@ -743,7 +774,7 @@
   }
  },
  "data_as_of": {
-  "trade": "Jan-Oct 2026",
+  "trade": "Jan-Jul 2026",
   "treasuries": "2026-10",
   "gdp": "World Bank 2025 (Taiwan approx.)"
  },
@@ -754,57 +785,59 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-29T05:16:53Z",
- "week_updated_at": "2027-01-01T05:11:37Z",
- "generated_at": "2027-01-01T05:11:37Z",
+ "week_updated_at": "2027-01-01T12:48:21Z",
+ "generated_at": "2027-01-01T12:48:21Z",
  "gemini": {
   "ok_calls": {
-   "gemini-3.8-flash": 1
+   "gemini-3.5-flash-lite": 1
   },
-  "errors": {}
+  "errors": {
+   "gemini-3.8-flash": "no answer within 150s"
+  }
  },
  "raw": {
   "trade": {
-   "as_of": "Jan-Oct 2026",
+   "as_of": "Jan-Jul 2026",
    "values": {
     "cn": {
-     "exports": 95729866699.0,
-     "imports": 247790812322.0
+     "exports": 65172478536.0,
+     "imports": 156390183294.0
     },
     "ca": {
-     "exports": 294188674108.0,
-     "imports": 339610650410.0
+     "exports": 203886634357.0,
+     "imports": 233665409486.0
     },
     "mx": {
-     "exports": 334222964305.0,
-     "imports": 548630223619.0
+     "exports": 229816800536.0,
+     "imports": 358707000658.0
     },
     "eu": {
-     "exports": 387961066801.0,
-     "imports": 474821562677.0
+     "exports": 265309247637.0,
+     "imports": 319275870299.0
     },
     "jp": {
-     "exports": 84931918557.0,
-     "imports": 121967587214.0
+     "exports": 58067555261.0,
+     "imports": 84523764873.0
     },
     "tw": {
-     "exports": 50420298990.0,
-     "imports": 248435881429.0
+     "exports": 34433824804.0,
+     "imports": 162281879187.0
     },
     "gb": {
-     "exports": 94430538341.0,
-     "imports": 55908678672.0
+     "exports": 67355242597.0,
+     "imports": 38596975507.0
     },
     "in": {
-     "exports": 44242405754.0,
-     "imports": 86798689403.0
+     "exports": 30437949210.0,
+     "imports": 58876340225.0
     },
     "sa": {
-     "exports": 13969675390.0,
-     "imports": 8106513159.0
+     "exports": 10126363620.0,
+     "imports": 5750809701.0
     },
     "ru": {
-     "exports": 504620026.0,
-     "imports": 2771590197.0
+     "exports": 346062215.0,
+     "imports": 1956090761.0
     }
    }
   },
