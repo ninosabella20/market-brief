@@ -1,8 +1,6 @@
 {
  "generated_at": "2027-01-02T05:01:21Z",
- "notices": [
-  "Stories not refreshed for: Materials (showing previous stories where available)."
- ],
+ "notices": [],
  "model": "gemini-3.5-flash-lite",
  "market": {
   "rows": [
@@ -191,7 +189,7 @@
   }
  },
  "stories": {
-  "updated_at": "2027-01-02T05:17:31Z",
+  "updated_at": "2027-01-02T11:22:44Z",
   "sectors": {
    "XLK": {
     "name": "Information Technology",
@@ -2906,24 +2904,24 @@
    },
    "XLB": {
     "name": "Materials",
-    "updated_at": "2027-01-01T12:43:48Z",
+    "updated_at": "2027-01-02T11:22:38Z",
     "items": [
      {
-      "headline": "Nucor Appoints Stephen Laxton as CEO Effective May 2027",
+      "headline": "Nucor Appoints Stephen D. Laxton as Next CEO Effective May 2027",
       "company": "Nucor Corporation",
       "ticker": "NUE",
       "country": "United States",
-      "profile": "Nucor Corporation is the largest steel producer in the United States, headquartered in Charlotte, North Carolina.",
-      "why_it_matters": "Executive stability at the largest U.S. steelmaker helps reassure investors during potential sector demand shifts and ongoing capital deployment initiatives.",
+      "profile": "Nucor Corporation is the largest steel producer in the United States and a major manufacturer of recycled steel products.",
+      "why_it_matters": "Leadership succession at the top U.S. steelmaker comes at a crucial period as trade tariffs reshape North American materials supply chains.",
       "what_happened": {
-       "strategy": "Maintain leadership continuity and operational momentum while executing a planned executive succession.",
-       "event": "Nucor appointed Stephen D. Laxton as CEO effective May 1, 2027, with current CEO Leon J. Topalian becoming Executive Chair.",
-       "why": "The planned leadership handover is designed to ensure smooth executive transition while retaining Topalian's strategic guidance."
+       "strategy": "Nucor executed expansion in higher-margin steel products and decarbonization under established leadership.",
+       "event": "Nucor appointed Stephen D. Laxton as CEO effective May 1, 2027, with current CEO Leon J. Topalian transitioning to Executive Chair.",
+       "why": "The planned handover provides leadership continuity amidst shifting North American steel tariffs."
       },
       "jargon": [
        {
         "term": "Executive Chair",
-        "plain": "A senior corporate director who leads the board of directors while remaining actively involved in executive management decisions."
+        "plain": "A board leader who is also an active employee involved in daily company management."
        }
       ],
       "url": "https://finance.yahoo.com/markets/stocks/articles/does-nucor-nue-naming-ceo-100713532.html",
@@ -2953,8 +2951,8 @@
        "exchange": "NYSE",
        "partial": false,
        "consensus": {
-        "rating": "Strong Buy",
-        "mean": 1.47,
+        "rating": null,
+        "mean": null,
         "analysts": 16,
         "target_mean": 306.19,
         "upside": 11.8,
@@ -2994,21 +2992,21 @@
       }
      },
      {
-      "headline": "Cleveland-Cliffs Stock Rallies 36% Amid Executive Succession and Heavy Debt Load",
+      "headline": "Cleveland-Cliffs Appoints New Top Executive as Stock Rallies 36%",
       "company": "Cleveland-Cliffs Inc.",
       "ticker": "CLF",
       "country": "United States",
-      "profile": "Cleveland-Cliffs Inc. is a leading North American flat-rolled steel producer and iron ore pellet manufacturer headquartered in Cleveland, Ohio.",
-      "why_it_matters": "High leverage makes Cleveland-Cliffs particularly sensitive to steel price swings, while executive payout structures draw close governance scrutiny from institutional investors.",
+      "profile": "Cleveland-Cliffs Inc. is the largest flat-rolled steel producer and iron ore pellet manufacturer in North America.",
+      "why_it_matters": "Management transition and heavy debt loads present operational execution risks for a primary steel supplier to the automotive market.",
       "what_happened": {
-       "strategy": "Execute a planned family executive succession while managing a balance sheet constrained by $7.6 billion in net debt.",
-       "event": "Shares jumped 36% in 10 days as the CEO's son assumed the top role alongside a $25 million handoff package.",
-       "why": "The stock surge was driven by a broader steel market rally despite ongoing investor scrutiny over executive compensation and balance sheet leverage."
+       "strategy": "Cleveland-Cliffs pursued aggressive steelmaking acquisitions, leaving the company with $7.6 billion in net debt.",
+       "event": "The CEO's son took the top executive role with a $25 million handoff as the stock surged 36% in ten days.",
+       "why": "The executive transition coincided with a broad steel sector rally and ongoing balance sheet restructuring."
       },
       "jargon": [
        {
         "term": "net debt",
-        "plain": "A company's total debt balance minus its total cash and short-term liquid investments."
+        "plain": "The total debt of a company minus its cash and easily sellable assets."
        }
       ],
       "url": "https://finance.yahoo.com/markets/stocks/articles/cleveland-cliffs-stock-jumped-36-181731457.html",
@@ -3083,21 +3081,25 @@
       }
      },
      {
-      "headline": "Franco-Nevada Relies on Ore Stockpiles Following Cobre Panamá Closure",
+      "headline": "Panama Prepares Formal Talks on Cobre Panamá Mine Agreement",
       "company": "Franco-Nevada Corporation",
       "ticker": "FNV",
       "country": "Canada",
-      "profile": "Franco-Nevada Corporation is a leading Toronto-based gold-focused royalty and streaming company managing a diversified portfolio of mining assets.",
-      "why_it_matters": "Reduced production outputs from a core royalty asset limit revenue growth, highlighting geopolitical and regulatory risks for precious metals streaming models.",
+      "profile": "Franco-Nevada Corporation is a leading global gold-focused royalty and streaming company based in Canada.",
+      "why_it_matters": "A potential contract resolution for Cobre Panamá is critical for restoring streaming revenues from one of the world's largest copper-gold deposits.",
       "what_happened": {
-       "strategy": "Monetize production royalties from major global mining operations, including the key Cobre Panamá asset.",
-       "event": "Franco-Nevada is receiving gold/copper ounces solely from processed stockpile ore following the prolonged closure of the Cobre Panamá mine.",
-       "why": "Regulatory and government negotiation failures in Panama forced the mine to halt primary extraction operations."
+       "strategy": "Franco-Nevada maintained a precious metals royalty portfolio anchored by key assets like the Cobre Panamá mine.",
+       "event": "Panama's government agreed to formal negotiations with First Quantum Minerals regarding a new agreement for the closed Cobre Panamá mine.",
+       "why": "Protests and court rulings halted operations, restricting Franco-Nevada's revenue to processing stockpiled ore."
       },
       "jargon": [
        {
+        "term": "royalty and streaming company",
+        "plain": "A firm providing upfront cash to miners in exchange for rights to buy future production."
+       },
+       {
         "term": "ore",
-        "plain": "Naturally occurring rock or sediment containing valuable metals or minerals that can be extracted and processed for profit."
+        "plain": "Natural rock containing valuable minerals or metals that can be extracted."
        }
       ],
       "url": "https://finance.yahoo.com/markets/stocks/articles/bad-failed-panama-talks-franco-005327530.html",
@@ -3171,21 +3173,109 @@
       }
      },
      {
-      "headline": "PPG Generates $1.2 Billion in Operating Cash Flow to Accelerate Debt Paydown",
+      "headline": "Air Products Faces $2B Project Capex Straining Post-Investment Cash Flow",
+      "company": "Air Products and Chemicals, Inc.",
+      "ticker": "APD",
+      "country": "United States",
+      "profile": "Air Products and Chemicals, Inc. is an industrial gas supplier providing atmospheric and process gases globally.",
+      "why_it_matters": "Substantial capital commitments competing with dividend funding highlight capital allocation risks in industrial gas megaprojects.",
+      "what_happened": {
+       "strategy": "Air Products committed capital to large hydrogen and energy projects while supporting a growing dividend.",
+       "event": "Air Products faces over $2 billion in remaining commitments for legacy energy projects, exceeding post-investment cash flow.",
+       "why": "Heavy capital expenditures on large energy infrastructure projects temporarily strained free cash flow relative to dividend obligations."
+      },
+      "jargon": [
+       {
+        "term": "free cash flow",
+        "plain": "The cash left over after paying for operating costs and physical assets."
+       }
+      ],
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bill-still-facing-air-products-121539666.html",
+      "source": "Trefis",
+      "image": "https://media.zenfs.com/en/trefis_142/c7a59571ab9813ea68bd1e390c96db38.jpg",
+      "published": "2026-12-30",
+      "related": [
+       "APD",
+       "^GSPC",
+       "ECL",
+       "ALB"
+      ],
+      "link_verified": true,
+      "symbol": "APD",
+      "growth": {
+       "w1": -2.39,
+       "y1": 17.03,
+       "y5": -4.99,
+       "as_of": "2026-12-31"
+      },
+      "facts": {
+       "name": "Air Products and Chemicals, Inc.",
+       "currency": "USD",
+       "price": 289.08,
+       "market_cap": 64376434688,
+       "country": "United States",
+       "industry": "Specialty Chemicals",
+       "website": "https://www.airproducts.com",
+       "logo": "https://www.google.com/s2/favicons?domain=airproducts.com&sz=128",
+       "exchange": "NYSE",
+       "partial": false,
+       "consensus": {
+        "rating": "Buy",
+        "mean": 1.88,
+        "analysts": 22,
+        "target_mean": 344.86,
+        "upside": 19.3,
+        "breakdown": {
+         "buy": 16,
+         "hold": 8,
+         "sell": 0
+        }
+       },
+       "ratings_ticker": "APD",
+       "ratings": [
+        {
+         "firm": "Citigroup",
+         "grade": "Neutral",
+         "rating": "hold",
+         "action": "main",
+         "date": "2026-11-09",
+         "target": 335.0
+        },
+        {
+         "firm": "RBC Capital",
+         "grade": "Outperform",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-06",
+         "target": 359.0
+        },
+        {
+         "firm": "Barclays",
+         "grade": "Overweight",
+         "rating": "buy",
+         "action": "main",
+         "date": "2026-11-06",
+         "target": 346.0
+        }
+       ]
+      }
+     },
+     {
+      "headline": "PPG Generates $1.2B Operating Cash Flow to Support Debt Reduction",
       "company": "PPG Industries, Inc.",
       "ticker": "PPG",
       "country": "United States",
-      "profile": "PPG Industries, Inc. is a global supplier of paints, coatings, and specialty materials based in Pittsburgh, Pennsylvania.",
-      "why_it_matters": "Strong cash generation provides a buffer against end-market volatility in industrial coatings and reduces interest expense burdens in high-rate environments.",
+      "profile": "PPG Industries, Inc. is a global manufacturer of paints, coatings, and specialty materials for industrial and consumer markets.",
+      "why_it_matters": "Consistent cash generation gives chemical and coating producers necessary balance sheet strength during unpredictable macroeconomic cycles.",
       "what_happened": {
-       "strategy": "Focus on pricing discipline, volume growth, and structural cost reduction to optimize cash generation and pay down outstanding corporate debt.",
-       "event": "The company generated $1.2 billion in operating cash flow through September to support faster balance sheet deleveraging.",
-       "why": "Execution of price increases, manufacturing cost cuts, and selective volume growth expanded operating cash flow."
+       "strategy": "PPG implemented price increases and cost reductions to expand margins and boost operational cash generation.",
+       "event": "PPG generated $1.2 billion in operating cash flow through September 2026, targeting accelerated balance sheet debt paydown.",
+       "why": "Volume growth, pricing power, and cost efficiency initiatives drove strong operating cash performance."
       },
       "jargon": [
        {
         "term": "operating cash flow",
-        "plain": "The net cash generated by a company's normal daily business operations over a specific period."
+        "plain": "Cash generated from day-to-day business operations, excluding outside investments or loans."
        }
       ],
       "url": "https://finance.yahoo.com/markets/stocks/articles/strong-cash-flow-accelerate-ppgs-131700820.html",
@@ -3256,94 +3346,8 @@
         }
        ]
       }
-     },
-     {
-      "headline": "Steel Dynamics Expected to Report Double-Digit Q4 EPS Growth",
-      "company": "Steel Dynamics, Inc.",
-      "ticker": "STLD",
-      "country": "United States",
-      "profile": "Steel Dynamics, Inc. is one of the largest steel producers and metal recyclers in the United States, headquartered in Fort Wayne, Indiana.",
-      "why_it_matters": "Double-digit earnings expansion underlines the operational resilience of scrap-fed mini-mills compared to traditional integrated steelmakers entering 2027.",
-      "what_happened": {
-       "strategy": "Operate low-cost electric arc furnace steel mills to capture market share and deliver strong earnings growth across economic cycles.",
-       "event": "Wall Street analysts forecasted strong double-digit year-over-year EPS growth for the company's upcoming Q4 2026 earnings release.",
-       "why": "Solid underlying demand for recycled steel products and disciplined cost controls supported robust profit margins."
-      },
-      "jargon": [
-       {
-        "term": "EPS",
-        "plain": "Earnings Per Share, calculated as a company's total net profit divided by its number of outstanding common shares."
-       }
-      ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/expect-steel-dynamics-q4-2026-133305455.html",
-      "source": "Barchart",
-      "image": "https://media.zenfs.com/en/barchart_com_477/3c91df14630769830e603ae8e0317551.jpg",
-      "published": "2026-12-30",
-      "related": [
-       "STLD"
-      ],
-      "link_verified": true,
-      "symbol": "STLD",
-      "growth": {
-       "w1": -0.22,
-       "y1": 31.17,
-       "y5": 258.08,
-       "as_of": "2026-12-31"
-      },
-      "facts": {
-       "name": "Steel Dynamics, Inc.",
-       "currency": "USD",
-       "price": 222.26,
-       "market_cap": 31609257984,
-       "country": "United States",
-       "industry": "Steel",
-       "website": "https://www.steeldynamics.com",
-       "logo": "https://www.google.com/s2/favicons?domain=steeldynamics.com&sz=128",
-       "exchange": "NasdaqGS",
-       "partial": false,
-       "consensus": {
-        "rating": "Buy",
-        "mean": 2.0,
-        "analysts": 14,
-        "target_mean": 266.82,
-        "upside": 20.0,
-        "breakdown": {
-         "buy": 9,
-         "hold": 4,
-         "sell": 1
-        }
-       },
-       "ratings_ticker": "STLD",
-       "ratings": [
-        {
-         "firm": "Barclays",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-11-12",
-         "target": 300.0
-        },
-        {
-         "firm": "Keybanc",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-23",
-         "target": 265.0
-        },
-        {
-         "firm": "Wells Fargo",
-         "grade": "Overweight",
-         "rating": "buy",
-         "action": "main",
-         "date": "2026-10-21",
-         "target": 271.0
-        }
-       ]
-      }
      }
-    ],
-    "stale": true
+    ]
    },
    "XLE": {
     "name": "Energy",
@@ -4353,5 +4357,6 @@
    "gemini-3.8-flash-tts",
    "gemini-3.8-flash-lite-tts"
   ]
- }
+ },
+ "catchup_at": "2027-01-02T11:19:30Z"
 }
