@@ -3,12 +3,11 @@
  "debug": {
   "census": {
    "key": "set",
-   "2026-12": "exports 503 'Sorry, the system is currently undergoing maintenance or is busy. Please try again later.' | imports 503 'Sorry, the system is currently undergoing maintenance or is busy. Please try aga'",
-   "2026-11": "exports 204 '' | imports 503 'Sorry, the system is currently undergoing maintenance or is busy. Please try aga'",
-   "2026-10": "exports 503 'Sorry, the system is currently undergoing maintenance or is busy. Please try again later.' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"47482156'",
-   "2026-09": "exports 503 'Sorry, the system is currently undergoing maintenance or is busy. Please try again later.' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"41980632'",
-   "2026-08": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"1639475190589\",\"2026-08\"], [\"0003\",\"EUROPEAN UNION\",\"304877621879\",\"2026-08\"], [\"0' | imports 503 'Sorry, the system is currently undergoing maintenance or is busy. Please try aga'",
-   "2026-07": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"1434726529843\",\"2026-07\"], [\"0003\",\"EUROPEAN UNION\",\"265309247637\",\"2026-07\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"31927587'",
+   "2026-12": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
+   "2026-11": "exports 503 'Sorry, the system is currently undergoing maintenance or is busy. Please try again later.' | imports 204 ''",
+   "2026-10": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"2074689660709\",\"2026-10\"], [\"0003\",\"EUROPEAN UNION\",\"387961066801\",\"2026-10\"], [\"0' | imports 503 'Sorry, the system is currently undergoing maintenance or is busy. Please try aga'",
+   "2026-09": " | error HTTPSConnectionPool(host='api.census.gov', port=443): Read timed out. (read timeout=60)",
+   "2026-08": "exports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"ALL_VAL_YR\",\"time\"], [\"-\",\"TOTAL FOR ALL COUNTRIES\",\"1639475190589\",\"2026-08\"], [\"0003\",\"EUROPEAN UNION\",\"304877621879\",\"2026-08\"], [\"0' | imports 200 '[[\"CTY_CODE\",\"CTY_NAME\",\"GEN_VAL_YR\",\"time\"], [\"0003\",\"EUROPEAN UNION\",\"36825068'",
    "rows": "249 export rows / 249 names"
   },
   "tic": {
@@ -42,12 +41,12 @@
   {
    "code": "eu",
    "name": "European Union",
-   "score": 89.2,
+   "score": 88.9,
    "numbers": {
-    "us_exports_b": 265.3,
-    "us_imports_b": 319.3,
-    "trade_b": 584.6,
-    "balance_b": -54.0,
+    "us_exports_b": 304.9,
+    "us_imports_b": 368.3,
+    "trade_b": 673.1,
+    "balance_b": -63.4,
     "treasuries_b": 1694.9,
     "gdp_b": 21325.0
    },
@@ -101,8 +100,19 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Europe experienced surging gas prices and supply pressures amid fresh Middle East strike reports, while Wall Street faced oil and Treasury yield pressures.",
+    "links": [
+     {
+      "title": "Oil Prices, Treasury Yields Pressure Wall Street Pre-Bell; Asia Off, Europe Flat",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/oil-prices-treasury-yields-pressure-111524330.html",
+      "publisher": "MT Newswires"
+     },
+     {
+      "title": "Europe gas jumps on fresh Iran strike reports, capping 130% annual surge",
+      "url": "https://finance.yahoo.com/energy/articles/europe-gas-jumps-fresh-iran-102447431.html",
+      "publisher": "Investing.com"
+     }
+    ]
    }
   },
   {
@@ -110,10 +120,10 @@
    "name": "China",
    "score": 59.3,
    "numbers": {
-    "us_exports_b": 65.2,
-    "us_imports_b": 156.4,
-    "trade_b": 221.6,
-    "balance_b": -91.2,
+    "us_exports_b": 73.9,
+    "us_imports_b": 183.5,
+    "trade_b": 257.4,
+    "balance_b": -109.6,
     "treasuries_b": 558.7,
     "gdp_b": 19498.0
    },
@@ -166,17 +176,17 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Trump signed a 15-year U.S. ban on Chinese cars as trade tensions contributed to lower U.S. equity markets amid rising oil prices.",
+    "line": "US chip curbs on China are set to become law alongside congressional targeting of China sales, risking renewed trade tensions and supply chain shifts.",
     "links": [
      {
-      "title": "Trump signs 15-year US ban on Chinese cars as Beijing puts GM on notice",
-      "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-15-us-ban-035124996.html",
-      "publisher": "IntelliNews"
+      "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "url": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html",
+      "publisher": "Reuters"
      },
      {
-      "title": "US Equity Markets End Lower Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-211152322.html",
-      "publisher": "MT Newswires"
+      "title": "ASML gets $7 billion cushion as Congress targets China sales",
+      "url": "https://finance.yahoo.com/technology/articles/asml-gets-7-billion-cushion-150700762.html",
+      "publisher": "TheStreet"
      }
     ]
    }
@@ -186,10 +196,10 @@
    "name": "Mexico",
    "score": 53.9,
    "numbers": {
-    "us_exports_b": 229.8,
-    "us_imports_b": 358.7,
-    "trade_b": 588.5,
-    "balance_b": -128.9,
+    "us_exports_b": 263.5,
+    "us_imports_b": 419.3,
+    "trade_b": 682.8,
+    "balance_b": -155.9,
     "treasuries_b": null,
     "gdp_b": 1835.0
    },
@@ -241,19 +251,30 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Mexico pushed to revive Cuba oil shipments despite US threats, while regional trade routes faced tensions and various energy projects advanced.",
+    "links": [
+     {
+      "title": "Mexico Pushes to Revive Cuba Oil Shipments Despite Trump Threat",
+      "url": "https://finance.yahoo.com/energy/articles/mexico-pushes-revive-cuba-oil-192222307.html",
+      "publisher": "Bloomberg"
+     },
+     {
+      "title": "Embraer Stock And Mexico REITs In Focus As Cuba Tensions Hit Trade Routes",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/embraer-stock-mexico-reits-focus-042159191.html",
+      "publisher": "Simply Wall St."
+     }
+    ]
    }
   },
   {
    "code": "ca",
    "name": "Canada",
-   "score": 50.2,
+   "score": 50.0,
    "numbers": {
-    "us_exports_b": 203.9,
-    "us_imports_b": 233.7,
-    "trade_b": 437.6,
-    "balance_b": -29.8,
+    "us_exports_b": 234.2,
+    "us_imports_b": 269.6,
+    "trade_b": 503.8,
+    "balance_b": -35.5,
     "treasuries_b": 429.9,
     "gdp_b": 2321.0
    },
@@ -306,17 +327,17 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Trump hiked tariffs on Canadian cars and auto parts to 35%, drawing sharp industry pushback and boosting the U.S. dollar against the loonie.",
+    "line": "President Trump hiked tariffs on Canadian cars and auto parts to 35%, drawing sharp industry and political backlash as Americans face higher costs.",
     "links": [
+     {
+      "title": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike",
+      "url": "https://finance.yahoo.com/economy/policy/articles/wrong-direction-industry-democrats-slam-020926019.html",
+      "publisher": "Detroit Free Press"
+     },
      {
       "title": "Trump hikes tariffs on cars, auto parts from Canada",
       "url": "https://finance.yahoo.com/economy/policy/articles/trump-hikes-tariffs-cars-auto-232449837.html",
       "publisher": "Supply Chain Dive"
-     },
-     {
-      "title": "US Dollar Advances Against Canada's Loonie Amid Higher Rate Hike Expectations",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-advances-against-canada-182452617.html",
-      "publisher": "MT Newswires"
      }
     ]
    }
@@ -324,12 +345,12 @@
   {
    "code": "jp",
    "name": "Japan",
-   "score": 44.6,
+   "score": 44.4,
    "numbers": {
-    "us_exports_b": 58.1,
-    "us_imports_b": 84.5,
-    "trade_b": 142.6,
-    "balance_b": -26.5,
+    "us_exports_b": 66.7,
+    "us_imports_b": 96.5,
+    "trade_b": 163.2,
+    "balance_b": -29.8,
     "treasuries_b": 1094.0,
     "gdp_b": 4435.0
    },
@@ -382,8 +403,13 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "A stronger U.S. dollar hovered near a 22-month high ahead of Fed minutes while the yen firmed.",
+    "line": "Japan ETFs remained in the spotlight as Tokyo plans to sell $1 trillion of bonds in 2027 and a stronger dollar hovered near a 22-month high.",
     "links": [
+     {
+      "title": "Japan ETFs in Spotlight as Tokyo Plans to Sell $1 Trillion of Bonds in 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/japan-etfs-spotlight-tokyo-plans-142900814.html",
+      "publisher": "Zacks"
+     },
      {
       "title": "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms",
       "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-near-22-month-high-053729001.html",
@@ -395,12 +421,12 @@
   {
    "code": "tw",
    "name": "Taiwan",
-   "score": 42.6,
+   "score": 42.5,
    "numbers": {
-    "us_exports_b": 34.4,
-    "us_imports_b": 162.3,
-    "trade_b": 196.7,
-    "balance_b": -127.8,
+    "us_exports_b": 39.3,
+    "us_imports_b": 186.9,
+    "trade_b": 226.2,
+    "balance_b": -147.7,
     "treasuries_b": 293.4,
     "gdp_b": 860.0
    },
@@ -453,17 +479,17 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Broadcom and Marvell faced up to two-year customer waits for AI chips amid surging demand, while ARK raised its TSMC stake and halved Nvidia.",
+    "line": "Trump warned that the chip law could make a Chinese invasion of Taiwan inevitable, impacting TSMC holders as broader semiconductor earnings grow.",
     "links": [
      {
-      "title": "Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years",
-      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-t-keep-demand-154506116.html",
-      "publisher": "Benzinga Prediction Markets"
+      "title": "TSMC’s Taiwan Shares Beat Its U.S. Shares 39% to 12% in 2026",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-taiwan-shares-beat-u-153847868.html",
+      "publisher": "24/7 Wall St."
      },
      {
-      "title": "Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-ark-raises-tsmc-215902193.html",
-      "publisher": "GuruFocus.com"
+      "title": "Trump Warns the Chip Law Could Make a Chinese Invasion of Taiwan “Inevitable.” TSMC Holders Can’t Shrug That Off",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-warns-chip-law-could-133807732.html",
+      "publisher": "TIKR"
      }
     ]
    }
@@ -471,12 +497,12 @@
   {
    "code": "gb",
    "name": "United Kingdom",
-   "score": 34.4,
+   "score": 34.2,
    "numbers": {
-    "us_exports_b": 67.4,
-    "us_imports_b": 38.6,
-    "trade_b": 106.0,
-    "balance_b": 28.8,
+    "us_exports_b": 75.6,
+    "us_imports_b": 44.1,
+    "trade_b": 119.7,
+    "balance_b": 31.5,
     "treasuries_b": 944.9,
     "gdp_b": 4009.0
    },
@@ -527,8 +553,19 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Britain is facing the highest debt costs in the G7 alongside significant spending on wasted wind energy relative to winter fuel payments.",
+    "links": [
+     {
+      "title": "Britain spends more on wasted wind than winter fuel payments",
+      "url": "https://finance.yahoo.com/energy/articles/britain-spends-more-wasted-wind-070000561.html",
+      "publisher": "The Telegraph"
+     },
+     {
+      "title": "Britain facing highest debt costs in the G7",
+      "url": "https://finance.yahoo.com/economy/policy/articles/britain-facing-highest-debt-costs-063000665.html",
+      "publisher": "The Telegraph"
+     }
+    ]
    }
   },
   {
@@ -536,10 +573,10 @@
    "name": "India",
    "score": 24.8,
    "numbers": {
-    "us_exports_b": 30.4,
-    "us_imports_b": 58.9,
-    "trade_b": 89.3,
-    "balance_b": -28.4,
+    "us_exports_b": 34.6,
+    "us_imports_b": 68.0,
+    "trade_b": 102.6,
+    "balance_b": -33.5,
     "treasuries_b": 222.6,
     "gdp_b": 3909.0
    },
@@ -593,8 +630,19 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "India advanced its tech and energy infrastructure with a new data centre pipeline, quantum system delivery, and oil refiners returning to the dollar market.",
+    "links": [
+     {
+      "title": "Rigetti Completes Delivery of 108-Qubit Quantum System in India",
+      "url": "https://finance.yahoo.com/technology/ai/articles/rigetti-completes-delivery-108-qubit-134500403.html",
+      "publisher": "Zacks"
+     },
+     {
+      "title": "Tata Power builds India data centre pipeline ahead of 2027",
+      "url": "https://finance.yahoo.com/news/tata-power-builds-india-data-110228314.html",
+      "publisher": "Power Technology"
+     }
+    ]
    }
   },
   {
@@ -602,10 +650,10 @@
    "name": "Saudi Arabia",
    "score": 24.0,
    "numbers": {
-    "us_exports_b": 10.1,
-    "us_imports_b": 5.8,
-    "trade_b": 15.9,
-    "balance_b": 4.4,
+    "us_exports_b": 11.3,
+    "us_imports_b": 6.5,
+    "trade_b": 17.8,
+    "balance_b": 4.8,
     "treasuries_b": 122.0,
     "gdp_b": 1274.0
    },
@@ -657,8 +705,19 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "Quiet week for US-relevant news.",
-    "links": []
+    "line": "Saudi Aramco cut January propane and butane prices, while Saudi Arabia's patience with Lucid wavered amid the EV maker's $1.1 billion loss.",
+    "links": [
+     {
+      "title": "Saudi Arabia's Patience With Lucid May Be Wearing Thin as EV Maker Battles $1.1 Billion Loss",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/saudi-arabias-patience-lucid-may-105932402.html",
+      "publisher": "GuruFocus.com"
+     },
+     {
+      "title": "Saudi Aramco cuts January propane, butane prices after five months of increases",
+      "url": "https://finance.yahoo.com/energy/articles/saudi-aramco-cuts-january-propane-082253017.html",
+      "publisher": "Investing.com"
+     }
+    ]
    }
   },
   {
@@ -666,10 +725,10 @@
    "name": "Russia",
    "score": 19.4,
    "numbers": {
-    "us_exports_b": 0.3,
-    "us_imports_b": 2.0,
-    "trade_b": 2.3,
-    "balance_b": -1.6,
+    "us_exports_b": 0.4,
+    "us_imports_b": 2.2,
+    "trade_b": 2.6,
+    "balance_b": -1.8,
     "treasuries_b": null,
     "gdp_b": 2561.0
    },
@@ -722,12 +781,12 @@
    },
    "profile_as_of": "2026-12-29T05:16:53Z",
    "week": {
-    "line": "RTX landed a massive defense contract from the U.S. Navy, while Delta Air Lines rose on Ukraine peace hopes.",
+    "line": "RTX landed a massive defense contract from the US Navy, while broader aerospace and defense stocks saw ongoing market focus amid geopolitical tensions.",
     "links": [
      {
-      "title": "Delta Air Lines (DAL) Rises On Ukraine Peace Hopes But Is The Valuation Already Priced In",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-rises-100731088.html",
-      "publisher": "Simply Wall St."
+      "title": "Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-10-000-split-across-142002855.html",
+      "publisher": "Motley Fool"
      },
      {
       "title": "RTX lands another massive defense contract from the US Navy",
@@ -758,23 +817,23 @@
   },
   "gdp_b": 30770.0,
   "week": {
-   "line": "President Trump hiked tariffs on Canadian cars and auto parts to 35%, driving up copper prices and raising costs for American consumers and manufacturers.",
+   "line": "President Trump raised tariffs on Canadian autos to 35% following a ban on Chinese vehicles, while the 10-year Treasury suffered a historic New Year's Eve slump.",
    "links": [
     {
-     "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
-     "url": "https://finance.yahoo.com/economy/policy/articles/us-says-tariffs-canadian-vehicles-222222006.html",
-     "publisher": "AFP"
+     "title": "Tariffs Strike Again: Trump Raises Canadian Auto Tariffs to 35%. So Where Does That Leave Ford?",
+     "url": "https://finance.yahoo.com/economy/policy/articles/tariffs-strike-again-trump-raises-234631013.html",
+     "publisher": "TIKR"
     },
     {
-     "title": "Copper Price Alert: Copper Is on Track for Its Best Day in History as Trump Levies New Tariffs",
-     "url": "https://finance.yahoo.com/markets/commodities/articles/copper-price-alert-copper-track-194719732.html",
-     "publisher": "Barchart"
+     "title": "The 10-Year Treasury Just Had Its Worst New Year’s Eve Since Records Began in 1962",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/10-treasury-just-had-worst-183252196.html",
+     "publisher": "24/7 Wall St."
     }
    ]
   }
  },
  "data_as_of": {
-  "trade": "Jan-Jul 2026",
+  "trade": "Jan-Aug 2026",
   "treasuries": "2026-10",
   "gdp": "World Bank 2025 (Taiwan approx.)"
  },
@@ -785,8 +844,8 @@
   "strategic": 30
  },
  "profiles_updated_at": "2026-12-29T05:16:53Z",
- "week_updated_at": "2027-01-01T12:48:21Z",
- "generated_at": "2027-01-01T12:48:21Z",
+ "week_updated_at": "2027-01-02T05:23:46Z",
+ "generated_at": "2027-01-02T05:23:46Z",
  "gemini": {
   "ok_calls": {
    "gemini-3.5-flash-lite": 1
@@ -797,47 +856,47 @@
  },
  "raw": {
   "trade": {
-   "as_of": "Jan-Jul 2026",
+   "as_of": "Jan-Aug 2026",
    "values": {
     "cn": {
-     "exports": 65172478536.0,
-     "imports": 156390183294.0
+     "exports": 73903183636.0,
+     "imports": 183523999196.0
     },
     "ca": {
-     "exports": 203886634357.0,
-     "imports": 233665409486.0
+     "exports": 234176187252.0,
+     "imports": 269645449436.0
     },
     "mx": {
-     "exports": 229816800536.0,
-     "imports": 358707000658.0
+     "exports": 263473127690.0,
+     "imports": 419344410481.0
     },
     "eu": {
-     "exports": 265309247637.0,
-     "imports": 319275870299.0
+     "exports": 304877621879.0,
+     "imports": 368250682537.0
     },
     "jp": {
-     "exports": 58067555261.0,
-     "imports": 84523764873.0
+     "exports": 66701658989.0,
+     "imports": 96516614021.0
     },
     "tw": {
-     "exports": 34433824804.0,
-     "imports": 162281879187.0
+     "exports": 39270524994.0,
+     "imports": 186935677919.0
     },
     "gb": {
-     "exports": 67355242597.0,
-     "imports": 38596975507.0
+     "exports": 75616297485.0,
+     "imports": 44067840681.0
     },
     "in": {
-     "exports": 30437949210.0,
-     "imports": 58876340225.0
+     "exports": 34561278043.0,
+     "imports": 68041402872.0
     },
     "sa": {
-     "exports": 10126363620.0,
-     "imports": 5750809701.0
+     "exports": 11306157369.0,
+     "imports": 6539473123.0
     },
     "ru": {
-     "exports": 346062215.0,
-     "imports": 1956090761.0
+     "exports": 393529742.0,
+     "imports": 2215695326.0
     }
    }
   },
